@@ -1,5 +1,6 @@
 .env
 .env.*
+*_auth.json
 __pycache__/
 *.py[cod]
 *.log
