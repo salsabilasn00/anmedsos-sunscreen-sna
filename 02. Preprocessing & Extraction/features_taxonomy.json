@@ -1,0 +1,431 @@
+{
+  "description": "Fine-grained lexical & semantic features of sunscreen products for Opinion-based Co-occurrence Network Analysis (with Negation-Antonym & Implicit Meaning Equivalents)",
+  "total_features": 55,
+  "categories": {
+    "sensory_and_texture": [
+      {
+        "feature_name": "Tekstur Watery / Cair",
+        "keywords": [
+          "cair", "watery", "runny", "encer", "tekstur air", "liquid", "milk", "seringan air", "tekstur cair", "watery based",
+          "sunscreen cair", "kind watery", "teksturnya cair", "cair banget", "encer banget", "milky",
+          "gak kental", "ga kental", "enggak kental", "nggak kental", "tidak kental", "gak kentel", "ga kentel", "enggak kentel", "kayak air", "seperti air"
+        ]
+      },
+      {
+        "feature_name": "Tekstur Gel",
+        "keywords": [
+          "gel", "water gel", "jelly", "tekstur gel", "gel cair", "hydrasoothe gel",
+          "moisturizer gel", "gel based", "teksturnya gel", "gel bening", "kayak gel", "seperti gel"
+        ]
+      },
+      {
+        "feature_name": "Tekstur Creamy / Lotion",
+        "keywords": [
+          "krim", "creamy", "cream", "thick lotion", "lotion", "tekstur cream", "tekstur krim",
+          "teksturnya creamy", "kental", "kentel", "gak cair", "ga cair", "enggak cair", "tidak cair", "gak encer", "ga encer", "enggak encer", "padat", "padet", "kayak moisturizer", "kayak pelembab"
+        ]
+      },
+      {
+        "feature_name": "Tekstur Serum",
+        "keywords": [
+          "sunscreen serum", "serum sunscreen", "tekstur serum", "uv serum", "serum",
+          "sunscreen rasa serum", "rasa serum", "serum-like", "kayak serum", "seperti serum"
+        ]
+      },
+      {
+        "feature_name": "Ringan / Lightweight",
+        "keywords": [
+          "ringan", "enteng", "lightweight", "light", "airy", "gak berasa", "ga berasa", "enggak berasa", "nggak berasa", "tidak terasa berat", "feather-light", "kaya tidak pakai apa",
+          "tidak berat", "gak berat", "ga berat", "enggak berat", "nggak berat", "ngga berat", "gak tebel", "ga tebel", "enggak tebal", "tidak tebal", "gak dempul", "ga dempul", "enggak dempul", "gak sumpek", "ga sumpek", "enggak sumpek",
+          "tanpa complexion berat", "ultra-light", "very lightweight", "super lightweight", "teksturnya ringan", "teksturnya ringan banget", "tekstur super ringan", "ringan banget", "ringan di wajah", "ringan seperti tidak pakai apa-apa", "kayak tidak pakai apa2", "tidak pakai apa-apa", "teksturnya lebih light", "formula ringan", "tipis di kulit"
+        ]
+      },
+      {
+        "feature_name": "Berat / Dempul",
+        "keywords": [
+          "berat", "thick", "dempul", "tebel", "tebal", "sumpek",
+          "complexion berat", "stuffy", "feel stuffy", "layer of cement", "foundation tebel", "medok", "ketebelan",
+          "gak ringan", "ga ringan", "enggak ringan", "nggak ringan", "tidak ringan", "kurang ringan", "gak enteng", "ga enteng", "berasa tebel", "terasa berat", "bikin sumpek", "nutup pori banget"
+        ]
+      },
+      {
+        "feature_name": "Mudah Meresap / Cepat Meresap",
+        "keywords": [
+          "mudah meresap", "cepat meresap", "gampang meresap", "mudah menyerap", "cepat menyerap", "langsung meresap", "langsung menyerap", "cepet nyerep", "meresap", "menyerap", "nyerap", "nyerep", "absorb", "fast-absorbing", "fast absorbing", "set cepet", "cepat set",
+          "meresap cepat", "absorbs quickly", "absorbs quickly into the skin", "quick setting", "langsung ngeset", "cepet ngeset",
+          "cepat kering", "cepet kering", "langsung kering", "gak lama meresap", "ga lama nyerep", "enggak lama meresap", "gak butuh waktu lama", "langsung nyatu"
+        ]
+      },
+      {
+        "feature_name": "Lama Meresap",
+        "keywords": [
+          "susah nyerep", "lama nyerap", "lama meresap", "susah meresap", "lama menyerap", "basah terus", "lama nunggu", "nunggu lama", "ditungguin lama", "lama buat set", "lama ngeset",
+          "nunggu bener2 kering", "nunggu benar kering", "lumayan lama", "lama kering",
+          "gak meresap", "ga meresap", "enggak meresap", "nggak meresap", "tidak meresap", "kurang meresap", "gak nyerep", "ga nyerep", "enggak nyerep", "gak nyerap", "ga nyerap", "gak kering-kering", "ga kering-kering", "enggak kering-kering", "numpang di kulit", "ngambang di kulit"
+        ]
+      },
+      {
+        "feature_name": "Mudah Diblend / Diratakan",
+        "keywords": [
+          "mudah diblend", "gampang diblend", "mudah di blend", "gampang di blend", "enak diblend", "diblend", "mudah diratakan", "gampang diratakan", "diratakan", "easy to blend", "langsung melted", "melted", "halus", "smooth",
+          "smoother", "make it smoother", "gampang diratain", "mudah diratain", "blendable",
+          "gak seret", "ga seret", "enggak seret", "nggak seret", "tidak seret", "gak susah diblend", "ga susah diblend", "enggak susah diblend", "gampang rata", "mudah rata", "gampang nyatu"
+        ]
+      },
+      {
+        "feature_name": "Susah Diblend / Seret",
+        "keywords": [
+          "susah diblend", "susah di blend", "sulit diblend", "susah rata", "seret", "keset",
+          "susah diratain", "sulit diratakan", "hard to blend",
+          "gak gampang diblend", "ga gampang diblend", "enggak gampang diblend", "tidak mudah diblend", "kurang mudah diblend", "gak mudah diratakan", "ga rata", "gak rata", "enggak rata", "susah nyatu"
+        ]
+      },
+      {
+        "feature_name": "Melembapkan / Hydrating",
+        "keywords": [
+          "melembapkan", "melembabkan", "lembab", "lembap", "moist", "moisturizing", "hydrating", "menghidrasi", "hidrasi", "plumpy", "pulen", "bikin lembab", "membuat lembab",
+          "hydrates the skin", "hydrate kulit", "hydrate the skin", "hydration", "hydration's on point", "moisturized", "moisturize", "kulitnya pulen", "don't make it dry",
+          "gak bikin kering", "ga bikin kering", "enggak bikin kering", "nggak bikin kering", "tidak bikin kering", "tidak membuat kering", "gak kering di kulit", "ga bikin ketarik", "gak bikin ketarik", "enggak ketarik", "kenyal", "bikin kenyal"
+        ]
+      },
+      {
+        "feature_name": "Tidak Lengket",
+        "keywords": [
+          "tidak lengket", "gak lengket", "ga lengket", "engga lengket", "enggak lengket", "nggak lengket", "ngga lengket", "anti lengket", "bebas lengket", "non sticky", "non-sticky", "tidak pliket", "gak pliket", "ga pliket", "enggak pliket",
+          "no lengket", "tanpa lengket", "tanpa lengket sama sekali", "not sticky", "doesn't feel sticky",
+          "kering di kulit", "hasilnya kering", "langsung kering", "gak becek", "ga becek", "enggak becek", "tidak becek", "gak basah", "ga basah"
+        ]
+      },
+      {
+        "feature_name": "Sticky / Lengket",
+        "keywords": [
+          "lengket", "tacky", "pliket", "sticky",
+          "heavy and sticky", "berasa lengket", "agak lengket", "bikin lengket", "membuat lengket",
+          "kurang kering", "masih basah", "nyisa di tangan", "tempel di rambut", "nempel di rambut"
+        ]
+      },
+      {
+        "feature_name": "Berminyak / Greasy",
+        "keywords": [
+          "berminyak", "greasy", "ladang minyak", "kilang minyak", "minyak berlebih", "tambah oily", "makin oily", "bikin oily", "membuat minyak", "licin", "becek", "mengkilap",
+          "membuat berminyak", "bkin berminyak", "bikin berminyak", "still feel oily", "feel oily", "make you oily", "oily banget", "wajah berminyak", "kulit berminyak", "minyakan", "bikin minyakan",
+          "gak nahan minyak", "ga nahan minyak", "enggak nahan minyak", "nggak nahan minyak", "tidak menahan minyak", "oil control kurang", "kurang nahan minyak", "gak matte", "ga matte", "bisa buat goreng"
+        ]
+      },
+      {
+        "feature_name": "Pilling / Peeling",
+        "keywords": [
+          "pilling", "peeling", "menggumpal", "gumpal", "dakian", "daki-an", "daki", "rontok", "ngelotok", "serbuk",
+          "tidak pilling", "gak pilling", "ga pilling", "enggak pilling", "no pilling", "membuat sunscreen pilling", "bikin pilling", "ngeroll", "brudul", "nge-pill", "ngepill", "kayak daki", "keluar daki"
+        ]
+      },
+      {
+        "feature_name": "Nyaman di Kulit",
+        "keywords": [
+          "nyaman", "nyaman di kulit", "nyaman dipakai", "enak dipakai", "enak dipake", "enak di kulit", "comfortable",
+          "comfortable to use", "most comfortable", "comfy to wear", "comfy", "super comfy", "feel nice to use", "nice to use", "really nice to use", "benar benar enak dipake", "enak banget feels pakai nya", "feels pakai nya", "nyaman banget", "dipake seharian nyaman", "uncomfortable",
+          "gak ganggu", "ga ganggu", "enggak ganggu", "tidak mengganggu", "betah pakai", "betah dipake"
+        ]
+      }
+    ],
+    "skin_finish_and_visual": [
+      {
+        "feature_name": "White Cast",
+        "keywords": [
+          "whitecast", "white cast", "white case", "abu-abu", "abu abu", "topeng", "belang", "keputihan", "wc parah", "ada wc", "bikin wc",
+          "ashy", "membuat ashy", "white cast cemong", "cemong", "keliatan abu-abu", "white streaks", "slight white cast", "bikin abu", "membuat abu",
+          "kayak dempul", "kayak topeng", "kayak bedak dingin", "putih banget di muka", "gak transparan", "ga transparan"
+        ]
+      },
+      {
+        "feature_name": "No White Cast",
+        "keywords": [
+          "gak ada whitecast", "ga ada whitecast", "enggak ada whitecast", "nggak ada whitecast", "gak whitecast", "ga whitecast", "enggak whitecast", "nggak whitecast", "tidak whitecast",
+          "gak ada wc", "ga ada wc", "enggak ada wc", "no wc", "bebas wc", "tanpa wc", "gak wc", "ga wc",
+          "no white cast", "tidak white cast", "tidak ada white cast", "minim white cast", "tanpa white cast", "transparan", "clear", "blend seamless",
+          "tidak ada white case", "gak ada white case", "ga ada white case", "no white cast at all", "doesn't cause white cast", "tidak membuat white cast", "transparent sunscreen", "invisible sunscreen", "invisible",
+          "not ashy", "tidak membuat ashy", "gak ashy", "ga ashy", "enggak ashy", "tidak keliatan abu-abu", "gak abu-abu", "ga abu-abu", "enggak abu-abu", "gak bikin abu-abu", "ga bikin abu-abu", "enggak bikin abu", "gak bikin belang", "ga belang", "doesn't leave white streaks", "tidak dempul", "gak keputihan", "ga keputihan"
+        ]
+      },
+      {
+        "feature_name": "Tone-Up Effect",
+        "keywords": [
+          "tone up", "tone-up", "toneup", "naikin tone", "cerah instan", "cerah", "mencerahkan", "membuat cerah", "bikin cerah", "brightening", "auto cerah",
+          "tone-up effects", "tone-up effect", "tone up dikit", "slight tone up", "tone-upnya natural", "tone up nya tidak lebay", "brightens", "brightens skin tone", "brighten", "looks brighter", "bright booster", "brightning", "efek cerah", "naikin skintone"
+        ]
+      },
+      {
+        "feature_name": "Tinted / Coverage",
+        "keywords": [
+          "tinted", "tinted sunscreen", "skin tint", "skintint", "coverage", "blurring", "nutup pori", "nutup dark spot", "pengganti foundation",
+          "complexion", "complexion makeup", "complexion base", "base makeup", "matches my skin color", "match banget sama kulit", "skinlike", "skinlike parah", "blur pores", "pore-blurring", "blurring finish", "conceals dark spots", "fade acne scars", "acne scars", "dark spots", "uv tint", "ada warnanya", "ada coverage", "nyatu sama warna kulit"
+        ]
+      },
+      {
+        "feature_name": "Matte Finish / Oil Control",
+        "keywords": [
+          "matte", "matte finish", "powdery finish", "powdery", "velvet", "satin", "airy smooth", "bebas kilap", "oil control", "nahan minyak", "menahan minyak",
+          "tidak berminyak", "gak berminyak", "ga berminyak", "enggak berminyak", "nggak berminyak", "ngga berminyak", "anti minyak", "bebas minyak", "kering bebas minyak",
+          "oily control", "velvet finish", "soft-matte finish", "soft-matte", "tidak membuat berminyak", "tidak bkin berminyak", "gak bikin berminyak", "ga bikin berminyak", "enggak bikin berminyak", "gak bikin oily", "ga bikin oily", "enggak bikin oily", "gak bikin minyakan", "ga bikin minyakan", "gak mengkilap", "ga mengkilap", "doesn't make you oily"
+        ]
+      },
+      {
+        "feature_name": "Dewy / Glowing Finish",
+        "keywords": [
+          "dewy", "glowing", "healthy glow", "glass skin", "becek sehat", "flawless", "glow",
+          "glowing finish", "glows dikit", "glows", "membuat glowing", "bikin glowing", "membuat glowing seharian", "finish nya membuat glowing", "glowing moisturized", "fresh natural", "radiant", "staying radiant", "healthier", "dewy finish", "berkilau sehat", "tampak segar"
+        ]
+      },
+      {
+        "feature_name": "Kusam / Oksidasi",
+        "keywords": [
+          "kusam", "kusem", "bikin kusam", "membuat kusam", "kusam pas sore", "oxidize", "oksidasi", "menggelap", "gelap", "dekil", "butek", "auto kucel", "kucel",
+          "dull", "look dull", "looking dull", "doesn't make you look dull", "doesn't make your skin dull", "dull skin", "dull and dirty", "3 tingkat lebih kusam", "malah jadi kusam",
+          "tetep tidak kusam", "tidak kusam", "gak kusam", "ga kusam", "enggak kusam", "nggak kusam", "gak bikin kusam", "ga bikin kusam", "enggak bikin kusam", "nggak bikin kusam", "gak bikin kusem", "ga bikin kusem", "anti kusam", "bebas kusam", "gak oksidasi", "ga oksidasi", "enggak oksidasi", "tidak oksidasi",
+          "mudah kusam", "kulit tidak kusem", "tidak membuat wajah kusem", "doesn't oxidize", "minim oksidasi", "sering membuat oksidasi", "darkening", "turun tone", "bikin muka gelap"
+        ]
+      }
+    ],
+    "skin_reaction_and_tolerance": [
+      {
+        "feature_name": "Jerawatan / Breakout",
+        "keywords": [
+          "jerawatan", "jerawat", "berjerawat", "breakout", "bo parah", "bikin bo", "langsung bo", "jerawat mendem", "jerawat batu", "muncul jerawat", "memicu jerawat", "bikin jerawat",
+          "breaking out", "breakouts", "don't cause breakouts", "acne-prone", "acne prone", "acne skin", "oily acne", "sisa jerawat", "bebas jerawat", "safe for acne prone skin",
+          "gak bikin jerawatan", "ga bikin jerawatan", "enggak bikin jerawatan", "nggak bikin jerawatan", "tidak bikin jerawatan", "gak bikin breakout", "ga bikin breakout", "enggak bikin breakout", "gak bikin bo", "ga bikin bo", "aman buat jerawat"
+        ]
+      },
+      {
+        "feature_name": "Bruntusan / Fungal Acne",
+        "keywords": [
+          "bruntusan", "bruntus", "beruntusan", "beruntus", "fungal acne", "fa safe", "fungal acne safe", "bintik", "membuat beruntusan", "bikin bruntusan",
+          "tidak buat bruntusannya makin banyak", "gak bikin bruntusan", "ga bikin bruntusan", "enggak bikin bruntusan", "nggak bikin bruntusan", "tidak bikin bruntusan", "bebas bruntusan", "bruntusannya", "buat bruntusan", "tekstur kasar"
+        ]
+      },
+      {
+        "feature_name": "Komedo / Pore Clogging",
+        "keywords": [
+          "komedo", "komedoan", "komedogenik", "comedogenic", "close comedo", "clog pores", "clogged pores", "clog", "clogged", "clogging", "pori tersumbat", "menyumbat pori", "nyumbat pori", "bikin komedo", "blackhead", "whitehead",
+          "clogs my pores", "gives me all these blackheads", "blackheads"
+        ]
+      },
+      {
+        "feature_name": "Non-Comedogenic / Aman Pori",
+        "keywords": [
+          "non comedogenic", "non-comedogenic", "non-comedogenik", "tidak menyumbat pori", "gak nyumbat pori", "ga nyumbat pori", "enggak nyumbat pori", "nggak nyumbat pori", "tidak membuat komedo", "gabikin komedo", "gak bikin komedo", "ga bikin komedo", "enggak bikin komedo", "nggak bikin komedo", "gak bikin komedoan", "ga bikin komedoan",
+          "tidak bikin komedo", "aman di pori", "poremizing", "bebas komedo", "doesn't clog pores"
+        ]
+      },
+      {
+        "feature_name": "Iritasi / Kemerahan & Gatal",
+        "keywords": [
+          "iritasi", "kemerahan", "merah-merah", "merah", "redness", "gatal", "gatel", "alergi", "ruam", "radang", "meradang",
+          "sisa jerawat kemerahan", "merah seperti udang rebus", "udang rebus", "panas memerah", "memerah", "gets super dry and red", "kulit iritasi", "recovery iritasi", "anti-inflammatory", "kulit sensitif", "sensitive skin",
+          "gak bikin iritasi", "ga bikin iritasi", "enggak bikin iritasi", "nggak bikin iritasi", "tidak bikin iritasi", "gak bikin gatal", "ga bikin gatel", "enggak gatal", "gak bikin merah", "ga bikin kemerahan", "aman untuk kulit sensitif"
+        ]
+      },
+      {
+        "feature_name": "Sensasi Panas / Sunburn",
+        "keywords": [
+          "perih di muka", "perih di kulit", "perih di wajah", "panas di kulit", "panas di muka", "tingling", "cekit", "cekit-cekit", "nyelekit", "terbakar", "sunburn",
+          "ketampar matahari", "prevents burning", "sunburned", "easily sunburned", "kena sunburn", "perih banget", "kaga kebakar", "tidak gosong", "gak gosong", "ga gosong", "enggak gosong", "nggak gosong", "gak bikin gosong", "ga bikin gosong", "gak belang", "ga belang", "gosong", "wajah jadi panas", "panas memerah bleg", "tan lines"
+        ]
+      },
+      {
+        "feature_name": "Perih di Mata / Eye Stinging",
+        "keywords": [
+          "perih di mata", "perih dimata", "perih di mataku", "perih dimataku", "mata perih", "pedih mata", "pedih di mata", "pedih", "bikin nangis", "mata kebakar", "stinging", "area deket mata",
+          "doesn't sting the eyes", "sting the eyes", "my eyes don't sting", "eyes don't sting", "eyes don't sting at all",
+          "tidak perih di mata", "gak perih di mata", "ga perih di mata", "enggak perih di mata", "nggak perih di mata", "gak pedih di mata", "ga pedih di mata", "enggak pedih di mata", "gak bikin mata perih", "ga bikin mata perih", "aman di mata", "aman buat mata"
+        ]
+      },
+      {
+        "feature_name": "Kulit Kering Ketarik / Mengelupas",
+        "keywords": [
+          "kering ketarik", "bikin kering", "membuat kering", "ketarik", "mengelupas", "ngelupas", "patchy", "crack", "cracking",
+          "don't make it dry", "gets super dry", "kulit kering", "dry skin", "dry facial skin",
+          "kurang lembab", "kurang melembapkan", "gak lembab", "ga lembab", "enggak lembab", "tidak lembab", "dehidrasi", "kering kerontang", "kulit jadi kering"
+        ]
+      },
+      {
+        "feature_name": "Soothing / Calming",
+        "keywords": [
+          "adem", "sejuk", "sensasi dingin", "dingin", "cooling", "calming", "soothing", "menenangkan", "bikin tenang", "hydrasoothe",
+          "efek calmingnya", "acne calming", "really cooling", "gentle", "gentle formula", "skin-friendly", "bikin adem", "ngeredain kemerahan", "meredakan kemerahan"
+        ]
+      }
+    ],
+    "wearability_and_performance": [
+      {
+        "feature_name": "Luntur / Meleleh",
+        "keywords": [
+          "luntur", "luntur kena keringat", "luntur keringat", "leleh", "meleleh", "longsor", "geser", "mudah hilang",
+          "rubs off", "white streaks when it rubs off", "staining the collar", "yellow stain di baju", "yellow stain", "noda kuning",
+          "gak tahan keringat", "ga tahan keringat", "enggak tahan keringat", "tidak tahan keringat", "gak tahan air", "ga tahan air", "enggak tahan air", "tidak tahan air", "gampang luntur", "kena keringat luntur"
+        ]
+      },
+      {
+        "feature_name": "Sweatproof / Tahan Keringat",
+        "keywords": [
+          "sweatproof", "sweat resistant", "sweat-resistant", "tahan keringat", "tahan panas", "tidak luntur", "gak luntur", "ga luntur", "enggak luntur", "nggak luntur", "anti luntur", "outdoor", "olahraga",
+          "sweat-proof", "di bawa olahraga tidak longsor", "tidak longsor", "gak longsor", "ga longsor", "enggak longsor", "gak meleleh", "ga meleleh", "enggak meleleh", "sports friendly", "sport sunscreen", "sweating buckets", "outdoor activities", "kegiatan lapangan panas", "anti panas", "tahan lama seharian", "sunbathing", "extreme weather", "scorching heat"
+        ]
+      },
+      {
+        "feature_name": "Waterproof / Tahan Air",
+        "keywords": [
+          "waterproof", "water resistant", "water-resistant", "tahan air", "aman wudhu", "wudhu friendly", "aman renang",
+          "for the beach", "pantai", "kena air aman", "gak hilang kena air", "ga luntur kena air"
+        ]
+      },
+      {
+        "feature_name": "Under-Makeup Friendly",
+        "keywords": [
+          "under makeup", "buat makeup", "ditimpa make up", "ditimpa makeup", "gak geser makeup", "ga geser makeup", "enggak geser makeup", "tidak geser makeup", "makeup longsor", "bagus jadi primer", "primer", "crack makeup", "nempel makeup",
+          "anti-melt", "anti-crack", "makeup sticks better", "don't cake up", "layered under makeup", "mudah dipadukan dengan makeup", "2-in-1 sunscreen + primer", "works great as a makeup base", "makeup base", "base makeup", "membuat makeup lebih tahan lama", "anti crack / cakey", "gak cakey", "ga cakey", "enggak cakey", "cakey", "makeup-friendly", "safe to layer with makeup", "di timpa make up", "dipakaiin cushion", "diset bedak", "gak ngerusak makeup", "ga ngerusak makeup"
+        ]
+      },
+      {
+        "feature_name": "Reapply Friendly",
+        "keywords": [
+          "reapply", "re-apply", "enak buat reapply", "ditimpa ulang", "gampang touch up", "touch up", "retouch",
+          "reaply", "re-applying", "reapply diligently", "buat reaply", "hate re-applying", "gampang reapply", "mudah reapply", "gak ribet reapply", "ga ribet reapply"
+        ]
+      },
+      {
+        "feature_name": "Efek Gerah / Sumuk",
+        "keywords": [
+          "gerah", "bikin gerah", "membuat gerah", "sumuk", "membuat sumuk", "keringetan parah", "pengap",
+          "tidak membuat gerah", "gak bikin gerah", "ga bikin gerah", "enggak bikin gerah", "nggak bikin gerah", "gak gerah", "ga gerah", "enggak gerah", "gak sumuk", "ga sumuk", "enggak sumuk", "tidak membuat gerah/sumuk", "gerah/sumuk", "stuffy", "feel stuffy"
+        ]
+      }
+    ],
+    "protection_and_ingredients": [
+      {
+        "feature_name": "SPF & PA Rating",
+        "keywords": [
+          "spf 30", "spf 35", "spf 45", "spf 50", "spf50", "spf30", "spf35", "spf45", "pa++++", "pa+++", "pa++", "uji lab spf", "uji in vivo", "in-vivo", "proteksi uv", "perlindungan", "melindungi", "broad spectrum", "uva", "uvb",
+          "spf 33", "spf 40", "spf 50+", "spf45+", "spf 50++++", "pa ++++", "spf tinggi", "passed in vivo testing", "in vivo testing", "spf is definitely legit", "proteksinya paket lengkap", "nahan dari sinar uv", "sinar uv", "uv rays", "blue light", "uva uvb blue light", "tabir surya", "lip spf", "proteksi maksimal", "proteksi tinggi"
+        ]
+      },
+      {
+        "feature_name": "Tipe UV Filter",
+        "keywords": [
+          "physical", "physical sunscreen", "mineral", "mineral sunscreen", "chemical", "chemical sunscreen", "hybrid", "hybrid sunscreen", "uv filter", "zinc oxide", "titanium dioxide",
+          "hybrid sun shield", "ada uv filternya", "uv filternya", "vegan"
+        ]
+      },
+      {
+        "feature_name": "Kandungan Alkohol",
+        "keywords": [
+          "alkohol", "alcohol", "bau alkohol", "alcohol-free", "alcohol free", "bebas alkohol", "tanpa alkohol", "alkohol kenceng",
+          "no alcohol", "tidak ada alkohol", "gak ada alkohol", "ga ada alkohol", "enggak ada alkohol", "nggak ada alkohol", "non alkohol", "non-alcohol"
+        ]
+      },
+      {
+        "feature_name": "Kandungan Parfum / Fragrance",
+        "keywords": [
+          "wangi nyengat", "wangi menyengat", "bau menyengat", "bau floral", "bau kimia", "fragrance-free", "fragrance free", "no perfume", "tanpa parfum", "parfum", "fragrance", "perfume", "aroma",
+          "baunya enak", "baunya", "wangi", "bubble gum", "tidak berbau", "gak ada bau", "ga ada bau", "enggak ada bau", "nggak berbau", "gak wangi", "ga wangi", "enggak pakai parfum", "bebas parfum", "no fragrance", "bau obat", "bau aneh", "enggak menyengat", "gak menyengat", "ga nyengat"
+        ]
+      },
+      {
+        "feature_name": "Active Skincare Ingredients",
+        "keywords": [
+          "niacinamide", "ceramide", "centella", "cica", "hyaluronic acid", "hyaluronic", "vitamin c", "vit c", "mugwort", "salicylic", "panthenol", "bakuchiol", "heartleaf", "allantoin", "aloe", "collagen", "tranexamic", "peptide", "squalane", "ectoin", "antioksidan", "skin barrier", "barrier",
+          "salicylic acid", "retinal", "retinol", "calendula", "probiotics", "probiotic", "hyalu cica", "rice", "yuja", "growth factor", "amino", "uv barrier", "memperbaiki skin barrier"
+        ]
+      }
+    ],
+    "packaging_and_value": [
+      {
+        "feature_name": "Kemasan Pump",
+        "keywords": [
+          "pump", "botol pump", "airless pump", "1 pump", "pencet",
+          "kemasan pump", "pump nya"
+        ]
+      },
+      {
+        "feature_name": "Kemasan Tube / Botol",
+        "keywords": [
+          "tube", "tubes", "tubee", "setube", "kemasan tube", "botol", "botolnya", "tutup", "packaging",
+          "habis 3 tubes", "tube sunscreen", "packaging barunya", "repackaging", "repackaging barunya", "upgrade packaging", "eye catching"
+        ]
+      },
+      {
+        "feature_name": "Kemasan Spray / Mist",
+        "keywords": [
+          "spray", "sunscreen spray", "sun spray", "versi spray", "mist", "semprot",
+          "setting spray", "spray buat reaply", "spray opsional"
+        ]
+      },
+      {
+        "feature_name": "Kemasan Stick / Roll On",
+        "keywords": [
+          "stick", "sunscreen stick", "stik", "roll on", "balm",
+          "suncscreen stick", "bentukannya stick", "bentukannya kaya stick", "lip sunscreen", "lip balm", "pomade sunscreen"
+        ]
+      },
+      {
+        "feature_name": "Kemasan Cushion / Compact",
+        "keywords": [
+          "cushion", "compact", "powder", "puff",
+          "puf", "loose powder", "setting powder", "dipakaiin cushion", "diset bedak"
+        ]
+      },
+      {
+        "feature_name": "Higienis",
+        "keywords": [
+          "higienis", "steril", "bersih", "aplikator", "tinggal semprot", "tinggal spray", "tinggal oles", "tanpa harus hapus", "tidak kotor", "gak kotor", "ga kotor", "enggak kotor", "gak belepotan", "ga belepotan", "enggak belepotan", "gak tumpah", "ga bocor", "gak bocor",
+          "sealed", "anti ribet", "nggak perlu cuci tangan", "tanpa sentuh muka"
+        ]
+      },
+      {
+        "feature_name": "Kebocoran / Kerusakan Kemasan",
+        "keywords": [
+          "bocor", "meluber", "belepotan", "bleber", "tutup longgar", "tumpah", "rusak", "patah", "macet",
+          "rembes", "meleber", "kemasan rusak", "kurang higienis", "gak higienis", "ga higienis", "enggak higienis", "gampang tumpah", "rawan bocor"
+        ]
+      },
+      {
+        "feature_name": "Travel Friendly / Praktis",
+        "keywords": [
+          "travel friendly", "travel size", "travel", "ringkas", "kantong", "pocket", "praktis", "simpel", "simple", "sat set", "sat-set", "tidak ribet", "gak ribet", "ga ribet", "enggak ribet", "nggak ribet", "mudah dibawa", "gampang dibawa", "dibawa kemana", "tidak makan tempat", "gak makan tempat", "ga makan tempat", "enggak makan tempat", "mini",
+          "keluar sat set", "lebih mudah dibawa kemana2", "dibawa kemana2", "anti ribet", "muat hp", "kecil", "gak bulky", "ga bulky"
+        ]
+      },
+      {
+        "feature_name": "Harga Murah / Terjangkau",
+        "keywords": [
+          "murah", "murmer", "murce", "terjangkau", "affordable", "kantong pelajar", "ramah di kantong", "worth it", "worth", "promo", "diskon",
+          "gak mahal", "ga mahal", "enggak mahal", "nggak mahal", "ngga mahal", "tidak mahal", "gak kemahalan", "ga kemahalan", "gak menguras kantong", "ga bikin kantong kering", "enggak bikin kantong bolong", "aman di kantong", "bersahabat di kantong",
+          "student-budget friendly", "murah budget", "on promo", "tidak terlalu mahal", "gak terlalu mahal", "ga terlalu mahal", "under 50k", "di bawah 50 rban", "under 30k", "under 40k", "under 70k", "under 100k", "60rban", "rp 23.000", "serba 10k", "rp10.000", "murah banget", "murah meriah", "murah tapi bagus", "pretty affordable", "cheap", "best deals", "super best deals", "total steal", "in this economy", "ekonomis", "worth-it", "worth to try", "valuenya harus sepadan", "don't waste money"
+        ]
+      },
+      {
+        "feature_name": "Harga Mahal / Overpriced",
+        "keywords": [
+          "mahal", "kemahalan", "pricey", "overpriced", "mehong", "menguras kantong", "banyak duit",
+          "gak murah", "ga murah", "enggak murah", "nggak murah", "ngga murah", "tidak murah", "kurang terjangkau", "gak terjangkau", "ga terjangkau", "enggak ramah di kantong", "gak ramah di kantong", "ga worth it", "gak worth it", "enggak worth it", "tidak worth it", "bikin kantong kering", "kantong jebol", "boncos", "bikin boncos", "lumayan menguras", "agak pricey", "lumayan pricey",
+          "super expensive", "expensive", "way more expensive", "100k+", "400k", "gaji janggal"
+        ]
+      },
+      {
+        "feature_name": "Isi Hemat / Awet & Ukuran Besar",
+        "keywords": [
+          "hemat", "irit", "awet", "tahan lama habis", "lama banget abisnya", "lama abisnya", "isi banyak", "isinya banyak", "ukuran besar", "packaging gede", "besar", "gede", "jumbo",
+          "gak cepet abis", "ga cepet abis", "enggak cepat habis", "nggak cepat habis", "tidak cepat habis", "gak boros", "ga boros", "enggak boros", "tidak boros",
+          "sunscreen besar", "cukup besar", "berbulan-bulan pemakaian", "100ml", "300ml", "60ml", "50ml", "50gr", "size this huge", "huge", "ukuran besar-sized", "super ukuran besar", "super long-lasting", "long-lasting", "upsize"
+        ]
+      },
+      {
+        "feature_name": "Cepat Habis / Boros",
+        "keywords": [
+          "isinya dikit", "isi dikit", "isinya sedikit", "cepet abis", "cepat habis", "cepet habis", "ml dikit", "boros", "kecil banget",
+          "gak awet", "ga awet", "enggak awet", "nggak awet", "tidak awet", "gak hemat", "ga hemat", "enggak hemat", "kurang banyak isinya", "sebentar udah habis", "angin doang",
+          "almost gone soon", "almost gone", "sudah habis"
+        ]
+      }
+    ]
+  }
+}

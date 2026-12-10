@@ -1,0 +1,22 @@
+period,sentiment_node,community_id,shares_community_with,n_feature_members,top_members_by_edge_weight
+2026-04,Positif,0,-,22,Ringan / Lightweight; Harga Murah / Terjangkau; Tone-Up Effect; Dewy / Glowing Finish; No White Cast; Jerawatan / Breakout; Mudah Meresap / Cepat Meresap; Matte Finish / Oil Control
+2026-04,Netral,2,-,15,SPF & PA Rating; Tipe UV Filter; Active Skincare Ingredients; Tinted / Coverage; Kemasan Tube / Botol; Tekstur Serum; Tekstur Creamy / Lotion; Melembapkan / Hydrating
+2026-04,Negatif,1,-,18,Kusam / Oksidasi; Harga Mahal / Overpriced; Berminyak / Greasy; Bruntusan / Fungal Acne; Luntur / Meleleh; Sticky / Lengket; Cepat Habis / Boros; Kebocoran / Kerusakan Kemasan
+2026-05,Positif,1,-,20,Ringan / Lightweight; No White Cast; Harga Murah / Terjangkau; Tone-Up Effect; Dewy / Glowing Finish; Matte Finish / Oil Control; Mudah Meresap / Cepat Meresap; Melembapkan / Hydrating
+2026-05,Netral,0,-,20,SPF & PA Rating; Tipe UV Filter; Active Skincare Ingredients; Tinted / Coverage; Kemasan Tube / Botol; Tekstur Serum; Iritasi / Kemerahan & Gatal; Tekstur Watery / Cair
+2026-05,Negatif,2,-,15,Harga Mahal / Overpriced; Jerawatan / Breakout; Berminyak / Greasy; Berat / Dempul; Cepat Habis / Boros; Bruntusan / Fungal Acne; Komedo / Pore Clogging; Sticky / Lengket
+2026-06,Positif,1,-,19,Ringan / Lightweight; Harga Murah / Terjangkau; No White Cast; Mudah Meresap / Cepat Meresap; Tone-Up Effect; Berminyak / Greasy; Nyaman di Kulit; Matte Finish / Oil Control
+2026-06,Netral,0,-,19,Melembapkan / Hydrating; SPF & PA Rating; Jerawatan / Breakout; Tinted / Coverage; Tipe UV Filter; Active Skincare Ingredients; Kemasan Tube / Botol; Tekstur Serum
+2026-06,Negatif,2,-,15,Harga Mahal / Overpriced; White Cast; Iritasi / Kemerahan & Gatal; Berat / Dempul; Sticky / Lengket; Efek Gerah / Sumuk; Bruntusan / Fungal Acne; Cepat Habis / Boros
+2026-07,Positif,1,-,19,Ringan / Lightweight; No White Cast; Harga Murah / Terjangkau; Mudah Meresap / Cepat Meresap; Dewy / Glowing Finish; White Cast; Matte Finish / Oil Control; Nyaman di Kulit
+2026-07,Netral,0,-,20,Tinted / Coverage; Tipe UV Filter; SPF & PA Rating; Tone-Up Effect; Active Skincare Ingredients; Tekstur Serum; Melembapkan / Hydrating; Tekstur Creamy / Lotion
+2026-07,Negatif,2,-,11,Jerawatan / Breakout; Harga Mahal / Overpriced; Berminyak / Greasy; Kusam / Oksidasi; Komedo / Pore Clogging; Berat / Dempul; Pilling / Peeling; Bruntusan / Fungal Acne
+2026-08,Positif,0,-,23,Ringan / Lightweight; Tone-Up Effect; Dewy / Glowing Finish; No White Cast; Harga Murah / Terjangkau; Berminyak / Greasy; Mudah Meresap / Cepat Meresap; Jerawatan / Breakout
+2026-08,Netral,1,-,17,Tipe UV Filter; SPF & PA Rating; Tinted / Coverage; Active Skincare Ingredients; Tekstur Serum; Tekstur Gel; Waterproof / Tahan Air; Kulit Kering Ketarik / Mengelupas
+2026-08,Negatif,2,-,15,Harga Mahal / Overpriced; Kusam / Oksidasi; Kemasan Tube / Botol; Komedo / Pore Clogging; Berat / Dempul; Efek Gerah / Sumuk; Sticky / Lengket; Luntur / Meleleh
+2026-09,Positif,1,-,21,Ringan / Lightweight; No White Cast; Dewy / Glowing Finish; Harga Murah / Terjangkau; Mudah Meresap / Cepat Meresap; Berminyak / Greasy; White Cast; Nyaman di Kulit
+2026-09,Netral,0,-,23,SPF & PA Rating; Tinted / Coverage; Tipe UV Filter; Active Skincare Ingredients; Tekstur Serum; Melembapkan / Hydrating; Tone-Up Effect; Tekstur Creamy / Lotion
+2026-09,Negatif,2,-,11,Jerawatan / Breakout; Berat / Dempul; Kusam / Oksidasi; Harga Mahal / Overpriced; Iritasi / Kemerahan & Gatal; Bruntusan / Fungal Acne; Komedo / Pore Clogging; Sensasi Panas / Sunburn
+2026-10,Positif,0,-,24,Ringan / Lightweight; No White Cast; Tone-Up Effect; Mudah Meresap / Cepat Meresap; Dewy / Glowing Finish; Harga Murah / Terjangkau; White Cast; Matte Finish / Oil Control
+2026-10,Netral,1,-,17,SPF & PA Rating; Tinted / Coverage; Active Skincare Ingredients; Tipe UV Filter; Tekstur Serum; Melembapkan / Hydrating; Tekstur Watery / Cair; Tekstur Gel
+2026-10,Negatif,2,-,13,Jerawatan / Breakout; Berminyak / Greasy; Iritasi / Kemerahan & Gatal; Harga Mahal / Overpriced; Komedo / Pore Clogging; Bruntusan / Fungal Acne; Sticky / Lengket; Higienis

@@ -1,0 +1,842 @@
+Source,Target,Type,Weight,edge_type,distance,period
+Harga Murah / Terjangkau,SPF & PA Rating,Undirected,7,feature-feature,0.142857,2026-05
+Harga Murah / Terjangkau,Dewy / Glowing Finish,Undirected,3,feature-feature,0.333333,2026-05
+Harga Murah / Terjangkau,Kusam / Oksidasi,Undirected,5,feature-feature,0.2,2026-05
+Harga Murah / Terjangkau,Melembapkan / Hydrating,Undirected,6,feature-feature,0.166667,2026-05
+Harga Murah / Terjangkau,Tone-Up Effect,Undirected,4,feature-feature,0.25,2026-05
+Harga Murah / Terjangkau,Sweatproof / Tahan Keringat,Undirected,2,feature-feature,0.5,2026-05
+Harga Murah / Terjangkau,Active Skincare Ingredients,Undirected,8,feature-feature,0.125,2026-05
+Harga Murah / Terjangkau,Non-Comedogenic / Aman Pori,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Tekstur Creamy / Lotion,Undirected,4,feature-feature,0.25,2026-05
+Harga Murah / Terjangkau,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Travel Friendly / Praktis,Undirected,3,feature-feature,0.333333,2026-05
+Harga Murah / Terjangkau,Sensasi Panas / Sunburn,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Isi Hemat / Awet & Ukuran Besar,Undirected,9,feature-feature,0.111111,2026-05
+Harga Murah / Terjangkau,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Mudah Diblend / Diratakan,Undirected,5,feature-feature,0.2,2026-05
+Harga Murah / Terjangkau,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Harga Murah / Terjangkau,Tidak Lengket,Undirected,2,feature-feature,0.5,2026-05
+Harga Murah / Terjangkau,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Mudah Meresap / Cepat Meresap,Undirected,2,feature-feature,0.5,2026-05
+Harga Murah / Terjangkau,Ringan / Lightweight,Undirected,7,feature-feature,0.142857,2026-05
+Harga Murah / Terjangkau,Matte Finish / Oil Control,Undirected,2,feature-feature,0.5,2026-05
+Harga Murah / Terjangkau,Susah Diblend / Seret,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Harga Mahal / Overpriced,Undirected,5,feature-feature,0.2,2026-05
+Harga Murah / Terjangkau,Berminyak / Greasy,Undirected,3,feature-feature,0.333333,2026-05
+Harga Murah / Terjangkau,No White Cast,Undirected,6,feature-feature,0.166667,2026-05
+Harga Murah / Terjangkau,Jerawatan / Breakout,Undirected,4,feature-feature,0.25,2026-05
+Harga Murah / Terjangkau,Efek Gerah / Sumuk,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Nyaman di Kulit,Undirected,5,feature-feature,0.2,2026-05
+Harga Murah / Terjangkau,Under-Makeup Friendly,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Soothing / Calming,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Kemasan Tube / Botol,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Kemasan Pump,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Harga Murah / Terjangkau,Positif,Undirected,139,feature-sentiment,0.007194,2026-05
+Harga Murah / Terjangkau,Netral,Undirected,23,feature-sentiment,0.043478,2026-05
+Harga Murah / Terjangkau,Negatif,Undirected,6,feature-sentiment,0.166667,2026-05
+SPF & PA Rating,Kusam / Oksidasi,Undirected,12,feature-feature,0.083333,2026-05
+SPF & PA Rating,Sensasi Panas / Sunburn,Undirected,6,feature-feature,0.166667,2026-05
+SPF & PA Rating,Isi Hemat / Awet & Ukuran Besar,Undirected,17,feature-feature,0.058824,2026-05
+SPF & PA Rating,Berat / Dempul,Undirected,4,feature-feature,0.25,2026-05
+SPF & PA Rating,Iritasi / Kemerahan & Gatal,Undirected,14,feature-feature,0.071429,2026-05
+SPF & PA Rating,Tipe UV Filter,Undirected,21,feature-feature,0.047619,2026-05
+SPF & PA Rating,White Cast,Undirected,4,feature-feature,0.25,2026-05
+SPF & PA Rating,Nyaman di Kulit,Undirected,7,feature-feature,0.142857,2026-05
+SPF & PA Rating,Ringan / Lightweight,Undirected,52,feature-feature,0.019231,2026-05
+SPF & PA Rating,Dewy / Glowing Finish,Undirected,15,feature-feature,0.066667,2026-05
+SPF & PA Rating,Tone-Up Effect,Undirected,23,feature-feature,0.043478,2026-05
+SPF & PA Rating,Berminyak / Greasy,Undirected,19,feature-feature,0.052632,2026-05
+SPF & PA Rating,No White Cast,Undirected,17,feature-feature,0.058824,2026-05
+SPF & PA Rating,Mudah Diblend / Diratakan,Undirected,9,feature-feature,0.111111,2026-05
+SPF & PA Rating,Melembapkan / Hydrating,Undirected,14,feature-feature,0.071429,2026-05
+SPF & PA Rating,Tekstur Gel,Undirected,9,feature-feature,0.111111,2026-05
+SPF & PA Rating,Matte Finish / Oil Control,Undirected,16,feature-feature,0.0625,2026-05
+SPF & PA Rating,Tekstur Serum,Undirected,19,feature-feature,0.052632,2026-05
+SPF & PA Rating,Mudah Meresap / Cepat Meresap,Undirected,17,feature-feature,0.058824,2026-05
+SPF & PA Rating,Tekstur Watery / Cair,Undirected,8,feature-feature,0.125,2026-05
+SPF & PA Rating,Kandungan Alkohol,Undirected,6,feature-feature,0.166667,2026-05
+SPF & PA Rating,Non-Comedogenic / Aman Pori,Undirected,6,feature-feature,0.166667,2026-05
+SPF & PA Rating,Soothing / Calming,Undirected,19,feature-feature,0.052632,2026-05
+SPF & PA Rating,Travel Friendly / Praktis,Undirected,4,feature-feature,0.25,2026-05
+SPF & PA Rating,Active Skincare Ingredients,Undirected,30,feature-feature,0.033333,2026-05
+SPF & PA Rating,Tidak Lengket,Undirected,5,feature-feature,0.2,2026-05
+SPF & PA Rating,Tekstur Creamy / Lotion,Undirected,8,feature-feature,0.125,2026-05
+SPF & PA Rating,Kemasan Tube / Botol,Undirected,7,feature-feature,0.142857,2026-05
+SPF & PA Rating,Tinted / Coverage,Undirected,7,feature-feature,0.142857,2026-05
+SPF & PA Rating,Jerawatan / Breakout,Undirected,18,feature-feature,0.055556,2026-05
+SPF & PA Rating,Sticky / Lengket,Undirected,4,feature-feature,0.25,2026-05
+SPF & PA Rating,Sweatproof / Tahan Keringat,Undirected,3,feature-feature,0.333333,2026-05
+SPF & PA Rating,Kemasan Spray / Mist,Undirected,2,feature-feature,0.5,2026-05
+SPF & PA Rating,Waterproof / Tahan Air,Undirected,5,feature-feature,0.2,2026-05
+SPF & PA Rating,Reapply Friendly,Undirected,3,feature-feature,0.333333,2026-05
+SPF & PA Rating,Kemasan Stick / Roll On,Undirected,1,feature-feature,1.0,2026-05
+SPF & PA Rating,Kemasan Cushion / Compact,Undirected,4,feature-feature,0.25,2026-05
+SPF & PA Rating,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+SPF & PA Rating,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+SPF & PA Rating,Efek Gerah / Sumuk,Undirected,1,feature-feature,1.0,2026-05
+SPF & PA Rating,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+SPF & PA Rating,Pilling / Peeling,Undirected,6,feature-feature,0.166667,2026-05
+SPF & PA Rating,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+SPF & PA Rating,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+SPF & PA Rating,Under-Makeup Friendly,Undirected,3,feature-feature,0.333333,2026-05
+SPF & PA Rating,Positif,Undirected,135,feature-sentiment,0.007407,2026-05
+SPF & PA Rating,Netral,Undirected,91,feature-sentiment,0.010989,2026-05
+SPF & PA Rating,Negatif,Undirected,6,feature-sentiment,0.166667,2026-05
+Kusam / Oksidasi,Berminyak / Greasy,Undirected,8,feature-feature,0.125,2026-05
+Kusam / Oksidasi,Dewy / Glowing Finish,Undirected,10,feature-feature,0.1,2026-05
+Kusam / Oksidasi,Melembapkan / Hydrating,Undirected,5,feature-feature,0.2,2026-05
+Kusam / Oksidasi,Tone-Up Effect,Undirected,15,feature-feature,0.066667,2026-05
+Kusam / Oksidasi,Sensasi Panas / Sunburn,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Sweatproof / Tahan Keringat,Undirected,2,feature-feature,0.5,2026-05
+Kusam / Oksidasi,Kemasan Tube / Botol,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Kusam / Oksidasi,Ringan / Lightweight,Undirected,13,feature-feature,0.076923,2026-05
+Kusam / Oksidasi,Mudah Diblend / Diratakan,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Efek Gerah / Sumuk,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,White Cast,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,No White Cast,Undirected,5,feature-feature,0.2,2026-05
+Kusam / Oksidasi,Tidak Lengket,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Active Skincare Ingredients,Undirected,7,feature-feature,0.142857,2026-05
+Kusam / Oksidasi,Tipe UV Filter,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Under-Makeup Friendly,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Soothing / Calming,Undirected,4,feature-feature,0.25,2026-05
+Kusam / Oksidasi,Tekstur Gel,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Jerawatan / Breakout,Undirected,8,feature-feature,0.125,2026-05
+Kusam / Oksidasi,Iritasi / Kemerahan & Gatal,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Berat / Dempul,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Mudah Meresap / Cepat Meresap,Undirected,2,feature-feature,0.5,2026-05
+Kusam / Oksidasi,Harga Mahal / Overpriced,Undirected,3,feature-feature,0.333333,2026-05
+Kusam / Oksidasi,Matte Finish / Oil Control,Undirected,2,feature-feature,0.5,2026-05
+Kusam / Oksidasi,Bruntusan / Fungal Acne,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Kusam / Oksidasi,Negatif,Undirected,12,feature-sentiment,0.083333,2026-05
+Kusam / Oksidasi,Positif,Undirected,64,feature-sentiment,0.015625,2026-05
+Kusam / Oksidasi,Netral,Undirected,7,feature-sentiment,0.142857,2026-05
+Berminyak / Greasy,Dewy / Glowing Finish,Undirected,6,feature-feature,0.166667,2026-05
+Berminyak / Greasy,Tone-Up Effect,Undirected,6,feature-feature,0.166667,2026-05
+Berminyak / Greasy,White Cast,Undirected,5,feature-feature,0.2,2026-05
+Berminyak / Greasy,Tekstur Gel,Undirected,8,feature-feature,0.125,2026-05
+Berminyak / Greasy,Matte Finish / Oil Control,Undirected,11,feature-feature,0.090909,2026-05
+Berminyak / Greasy,Mudah Meresap / Cepat Meresap,Undirected,11,feature-feature,0.090909,2026-05
+Berminyak / Greasy,Active Skincare Ingredients,Undirected,8,feature-feature,0.125,2026-05
+Berminyak / Greasy,Jerawatan / Breakout,Undirected,23,feature-feature,0.043478,2026-05
+Berminyak / Greasy,No White Cast,Undirected,13,feature-feature,0.076923,2026-05
+Berminyak / Greasy,Ringan / Lightweight,Undirected,29,feature-feature,0.034483,2026-05
+Berminyak / Greasy,Nyaman di Kulit,Undirected,5,feature-feature,0.2,2026-05
+Berminyak / Greasy,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Berminyak / Greasy,Isi Hemat / Awet & Ukuran Besar,Undirected,7,feature-feature,0.142857,2026-05
+Berminyak / Greasy,Melembapkan / Hydrating,Undirected,4,feature-feature,0.25,2026-05
+Berminyak / Greasy,Sweatproof / Tahan Keringat,Undirected,4,feature-feature,0.25,2026-05
+Berminyak / Greasy,Soothing / Calming,Undirected,7,feature-feature,0.142857,2026-05
+Berminyak / Greasy,Efek Gerah / Sumuk,Undirected,3,feature-feature,0.333333,2026-05
+Berminyak / Greasy,Tidak Lengket,Undirected,2,feature-feature,0.5,2026-05
+Berminyak / Greasy,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Sticky / Lengket,Undirected,8,feature-feature,0.125,2026-05
+Berminyak / Greasy,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Tipe UV Filter,Undirected,4,feature-feature,0.25,2026-05
+Berminyak / Greasy,Kemasan Cushion / Compact,Undirected,4,feature-feature,0.25,2026-05
+Berminyak / Greasy,Tekstur Watery / Cair,Undirected,3,feature-feature,0.333333,2026-05
+Berminyak / Greasy,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Reapply Friendly,Undirected,2,feature-feature,0.5,2026-05
+Berminyak / Greasy,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Kandungan Alkohol,Undirected,4,feature-feature,0.25,2026-05
+Berminyak / Greasy,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+Berminyak / Greasy,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Berminyak / Greasy,Pilling / Peeling,Undirected,3,feature-feature,0.333333,2026-05
+Berminyak / Greasy,Under-Makeup Friendly,Undirected,1,feature-feature,1.0,2026-05
+Berminyak / Greasy,Negatif,Undirected,13,feature-sentiment,0.076923,2026-05
+Berminyak / Greasy,Positif,Undirected,92,feature-sentiment,0.01087,2026-05
+Berminyak / Greasy,Netral,Undirected,37,feature-sentiment,0.027027,2026-05
+Tipe UV Filter,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Iritasi / Kemerahan & Gatal,Undirected,18,feature-feature,0.055556,2026-05
+Tipe UV Filter,White Cast,Undirected,6,feature-feature,0.166667,2026-05
+Tipe UV Filter,Mudah Meresap / Cepat Meresap,Undirected,9,feature-feature,0.111111,2026-05
+Tipe UV Filter,No White Cast,Undirected,8,feature-feature,0.125,2026-05
+Tipe UV Filter,Ringan / Lightweight,Undirected,8,feature-feature,0.125,2026-05
+Tipe UV Filter,Soothing / Calming,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Bruntusan / Fungal Acne,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Kemasan Tube / Botol,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Active Skincare Ingredients,Undirected,6,feature-feature,0.166667,2026-05
+Tipe UV Filter,Efek Gerah / Sumuk,Undirected,3,feature-feature,0.333333,2026-05
+Tipe UV Filter,Tekstur Serum,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Jerawatan / Breakout,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Tekstur Gel,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Tone-Up Effect,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Waterproof / Tahan Air,Undirected,3,feature-feature,0.333333,2026-05
+Tipe UV Filter,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Tekstur Creamy / Lotion,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Luntur / Meleleh,Undirected,3,feature-feature,0.333333,2026-05
+Tipe UV Filter,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Tipe UV Filter,Tekstur Watery / Cair,Undirected,5,feature-feature,0.2,2026-05
+Tipe UV Filter,Melembapkan / Hydrating,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Non-Comedogenic / Aman Pori,Undirected,4,feature-feature,0.25,2026-05
+Tipe UV Filter,Tidak Lengket,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Matte Finish / Oil Control,Undirected,2,feature-feature,0.5,2026-05
+Tipe UV Filter,Tinted / Coverage,Undirected,3,feature-feature,0.333333,2026-05
+Tipe UV Filter,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Tipe UV Filter,Netral,Undirected,77,feature-sentiment,0.012987,2026-05
+Tipe UV Filter,Negatif,Undirected,5,feature-sentiment,0.2,2026-05
+Tipe UV Filter,Positif,Undirected,70,feature-sentiment,0.014286,2026-05
+Melembapkan / Hydrating,Dewy / Glowing Finish,Undirected,9,feature-feature,0.111111,2026-05
+Melembapkan / Hydrating,Tone-Up Effect,Undirected,13,feature-feature,0.076923,2026-05
+Melembapkan / Hydrating,Active Skincare Ingredients,Undirected,8,feature-feature,0.125,2026-05
+Melembapkan / Hydrating,Non-Comedogenic / Aman Pori,Undirected,4,feature-feature,0.25,2026-05
+Melembapkan / Hydrating,Pilling / Peeling,Undirected,6,feature-feature,0.166667,2026-05
+Melembapkan / Hydrating,Tekstur Creamy / Lotion,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,Tekstur Serum,Undirected,12,feature-feature,0.083333,2026-05
+Melembapkan / Hydrating,Kemasan Stick / Roll On,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Isi Hemat / Awet & Ukuran Besar,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Ringan / Lightweight,Undirected,19,feature-feature,0.052632,2026-05
+Melembapkan / Hydrating,Matte Finish / Oil Control,Undirected,11,feature-feature,0.090909,2026-05
+Melembapkan / Hydrating,Efek Gerah / Sumuk,Undirected,4,feature-feature,0.25,2026-05
+Melembapkan / Hydrating,Mudah Meresap / Cepat Meresap,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,Soothing / Calming,Undirected,6,feature-feature,0.166667,2026-05
+Melembapkan / Hydrating,Kulit Kering Ketarik / Mengelupas,Undirected,8,feature-feature,0.125,2026-05
+Melembapkan / Hydrating,No White Cast,Undirected,8,feature-feature,0.125,2026-05
+Melembapkan / Hydrating,Susah Diblend / Seret,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Tekstur Gel,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,Lama Meresap,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Sensasi Panas / Sunburn,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Sticky / Lengket,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Jerawatan / Breakout,Undirected,5,feature-feature,0.2,2026-05
+Melembapkan / Hydrating,Kemasan Tube / Botol,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Waterproof / Tahan Air,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,White Cast,Undirected,3,feature-feature,0.333333,2026-05
+Melembapkan / Hydrating,Sweatproof / Tahan Keringat,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Melembapkan / Hydrating,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Under-Makeup Friendly,Undirected,4,feature-feature,0.25,2026-05
+Melembapkan / Hydrating,Tinted / Coverage,Undirected,1,feature-feature,1.0,2026-05
+Melembapkan / Hydrating,Positif,Undirected,89,feature-sentiment,0.011236,2026-05
+Melembapkan / Hydrating,Netral,Undirected,16,feature-sentiment,0.0625,2026-05
+Melembapkan / Hydrating,Negatif,Undirected,8,feature-sentiment,0.125,2026-05
+Tone-Up Effect,Dewy / Glowing Finish,Undirected,18,feature-feature,0.055556,2026-05
+Tone-Up Effect,Active Skincare Ingredients,Undirected,15,feature-feature,0.066667,2026-05
+Tone-Up Effect,Non-Comedogenic / Aman Pori,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Tekstur Creamy / Lotion,Undirected,4,feature-feature,0.25,2026-05
+Tone-Up Effect,Tekstur Serum,Undirected,14,feature-feature,0.071429,2026-05
+Tone-Up Effect,Sweatproof / Tahan Keringat,Undirected,4,feature-feature,0.25,2026-05
+Tone-Up Effect,Isi Hemat / Awet & Ukuran Besar,Undirected,6,feature-feature,0.166667,2026-05
+Tone-Up Effect,Ringan / Lightweight,Undirected,20,feature-feature,0.05,2026-05
+Tone-Up Effect,Matte Finish / Oil Control,Undirected,10,feature-feature,0.1,2026-05
+Tone-Up Effect,No White Cast,Undirected,7,feature-feature,0.142857,2026-05
+Tone-Up Effect,Soothing / Calming,Undirected,6,feature-feature,0.166667,2026-05
+Tone-Up Effect,Mudah Meresap / Cepat Meresap,Undirected,4,feature-feature,0.25,2026-05
+Tone-Up Effect,White Cast,Undirected,10,feature-feature,0.1,2026-05
+Tone-Up Effect,Tidak Lengket,Undirected,3,feature-feature,0.333333,2026-05
+Tone-Up Effect,Kemasan Cushion / Compact,Undirected,3,feature-feature,0.333333,2026-05
+Tone-Up Effect,Iritasi / Kemerahan & Gatal,Undirected,7,feature-feature,0.142857,2026-05
+Tone-Up Effect,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Jerawatan / Breakout,Undirected,5,feature-feature,0.2,2026-05
+Tone-Up Effect,Higienis,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Tinted / Coverage,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Kemasan Tube / Botol,Undirected,5,feature-feature,0.2,2026-05
+Tone-Up Effect,Harga Mahal / Overpriced,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Mudah Diblend / Diratakan,Undirected,5,feature-feature,0.2,2026-05
+Tone-Up Effect,Kemasan Spray / Mist,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Tekstur Watery / Cair,Undirected,3,feature-feature,0.333333,2026-05
+Tone-Up Effect,Bruntusan / Fungal Acne,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Sensasi Panas / Sunburn,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Tekstur Gel,Undirected,2,feature-feature,0.5,2026-05
+Tone-Up Effect,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Under-Makeup Friendly,Undirected,1,feature-feature,1.0,2026-05
+Tone-Up Effect,Positif,Undirected,135,feature-sentiment,0.007407,2026-05
+Tone-Up Effect,Netral,Undirected,28,feature-sentiment,0.035714,2026-05
+Tone-Up Effect,Negatif,Undirected,6,feature-sentiment,0.166667,2026-05
+Dewy / Glowing Finish,Matte Finish / Oil Control,Undirected,13,feature-feature,0.076923,2026-05
+Dewy / Glowing Finish,No White Cast,Undirected,6,feature-feature,0.166667,2026-05
+Dewy / Glowing Finish,Ringan / Lightweight,Undirected,16,feature-feature,0.0625,2026-05
+Dewy / Glowing Finish,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Tidak Lengket,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Sweatproof / Tahan Keringat,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Mudah Meresap / Cepat Meresap,Undirected,8,feature-feature,0.125,2026-05
+Dewy / Glowing Finish,Active Skincare Ingredients,Undirected,4,feature-feature,0.25,2026-05
+Dewy / Glowing Finish,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Susah Diblend / Seret,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Tinted / Coverage,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Mudah Diblend / Diratakan,Undirected,4,feature-feature,0.25,2026-05
+Dewy / Glowing Finish,Kemasan Cushion / Compact,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Kemasan Tube / Botol,Undirected,3,feature-feature,0.333333,2026-05
+Dewy / Glowing Finish,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Jerawatan / Breakout,Undirected,7,feature-feature,0.142857,2026-05
+Dewy / Glowing Finish,Soothing / Calming,Undirected,4,feature-feature,0.25,2026-05
+Dewy / Glowing Finish,White Cast,Undirected,5,feature-feature,0.2,2026-05
+Dewy / Glowing Finish,Tekstur Serum,Undirected,3,feature-feature,0.333333,2026-05
+Dewy / Glowing Finish,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Efek Gerah / Sumuk,Undirected,2,feature-feature,0.5,2026-05
+Dewy / Glowing Finish,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Dewy / Glowing Finish,Positif,Undirected,102,feature-sentiment,0.009804,2026-05
+Dewy / Glowing Finish,Netral,Undirected,16,feature-sentiment,0.0625,2026-05
+Dewy / Glowing Finish,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Sweatproof / Tahan Keringat,Kemasan Stick / Roll On,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Matte Finish / Oil Control,Undirected,4,feature-feature,0.25,2026-05
+Sweatproof / Tahan Keringat,Tidak Lengket,Undirected,4,feature-feature,0.25,2026-05
+Sweatproof / Tahan Keringat,No White Cast,Undirected,3,feature-feature,0.333333,2026-05
+Sweatproof / Tahan Keringat,Ringan / Lightweight,Undirected,5,feature-feature,0.2,2026-05
+Sweatproof / Tahan Keringat,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Reapply Friendly,Undirected,2,feature-feature,0.5,2026-05
+Sweatproof / Tahan Keringat,Mudah Meresap / Cepat Meresap,Undirected,3,feature-feature,0.333333,2026-05
+Sweatproof / Tahan Keringat,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Sweatproof / Tahan Keringat,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Kemasan Cushion / Compact,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Kemasan Tube / Botol,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Kemasan Spray / Mist,Undirected,2,feature-feature,0.5,2026-05
+Sweatproof / Tahan Keringat,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Sweatproof / Tahan Keringat,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Sweatproof / Tahan Keringat,Positif,Undirected,47,feature-sentiment,0.021277,2026-05
+Sweatproof / Tahan Keringat,Netral,Undirected,15,feature-sentiment,0.066667,2026-05
+Sweatproof / Tahan Keringat,Negatif,Undirected,4,feature-sentiment,0.25,2026-05
+Ringan / Lightweight,Mudah Meresap / Cepat Meresap,Undirected,35,feature-feature,0.028571,2026-05
+Ringan / Lightweight,No White Cast,Undirected,48,feature-feature,0.020833,2026-05
+Ringan / Lightweight,Isi Hemat / Awet & Ukuran Besar,Undirected,7,feature-feature,0.142857,2026-05
+Ringan / Lightweight,Nyaman di Kulit,Undirected,10,feature-feature,0.1,2026-05
+Ringan / Lightweight,White Cast,Undirected,8,feature-feature,0.125,2026-05
+Ringan / Lightweight,Efek Gerah / Sumuk,Undirected,13,feature-feature,0.076923,2026-05
+Ringan / Lightweight,Soothing / Calming,Undirected,12,feature-feature,0.083333,2026-05
+Ringan / Lightweight,Tekstur Watery / Cair,Undirected,13,feature-feature,0.076923,2026-05
+Ringan / Lightweight,Tidak Lengket,Undirected,19,feature-feature,0.052632,2026-05
+Ringan / Lightweight,Matte Finish / Oil Control,Undirected,23,feature-feature,0.043478,2026-05
+Ringan / Lightweight,Mudah Diblend / Diratakan,Undirected,16,feature-feature,0.0625,2026-05
+Ringan / Lightweight,Cepat Habis / Boros,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Tekstur Gel,Undirected,11,feature-feature,0.090909,2026-05
+Ringan / Lightweight,Tekstur Serum,Undirected,9,feature-feature,0.111111,2026-05
+Ringan / Lightweight,Active Skincare Ingredients,Undirected,14,feature-feature,0.071429,2026-05
+Ringan / Lightweight,Kemasan Spray / Mist,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Sticky / Lengket,Undirected,7,feature-feature,0.142857,2026-05
+Ringan / Lightweight,Under-Makeup Friendly,Undirected,5,feature-feature,0.2,2026-05
+Ringan / Lightweight,Iritasi / Kemerahan & Gatal,Undirected,9,feature-feature,0.111111,2026-05
+Ringan / Lightweight,Jerawatan / Breakout,Undirected,22,feature-feature,0.045455,2026-05
+Ringan / Lightweight,Kemasan Tube / Botol,Undirected,6,feature-feature,0.166667,2026-05
+Ringan / Lightweight,Berat / Dempul,Undirected,4,feature-feature,0.25,2026-05
+Ringan / Lightweight,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Ringan / Lightweight,Travel Friendly / Praktis,Undirected,6,feature-feature,0.166667,2026-05
+Ringan / Lightweight,Komedo / Pore Clogging,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Sensasi Panas / Sunburn,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Kandungan Parfum / Fragrance,Undirected,4,feature-feature,0.25,2026-05
+Ringan / Lightweight,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Ringan / Lightweight,Kemasan Cushion / Compact,Undirected,3,feature-feature,0.333333,2026-05
+Ringan / Lightweight,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Pilling / Peeling,Undirected,6,feature-feature,0.166667,2026-05
+Ringan / Lightweight,Tinted / Coverage,Undirected,5,feature-feature,0.2,2026-05
+Ringan / Lightweight,Waterproof / Tahan Air,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Tekstur Creamy / Lotion,Undirected,2,feature-feature,0.5,2026-05
+Ringan / Lightweight,Positif,Undirected,270,feature-sentiment,0.003704,2026-05
+Ringan / Lightweight,Netral,Undirected,20,feature-sentiment,0.05,2026-05
+Ringan / Lightweight,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Matte Finish / Oil Control,Kemasan Stick / Roll On,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Tidak Lengket,Undirected,4,feature-feature,0.25,2026-05
+Matte Finish / Oil Control,Active Skincare Ingredients,Undirected,9,feature-feature,0.111111,2026-05
+Matte Finish / Oil Control,Tinted / Coverage,Undirected,4,feature-feature,0.25,2026-05
+Matte Finish / Oil Control,No White Cast,Undirected,23,feature-feature,0.043478,2026-05
+Matte Finish / Oil Control,Soothing / Calming,Undirected,8,feature-feature,0.125,2026-05
+Matte Finish / Oil Control,Kemasan Cushion / Compact,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Pilling / Peeling,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,White Cast,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Susah Diblend / Seret,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Jerawatan / Breakout,Undirected,12,feature-feature,0.083333,2026-05
+Matte Finish / Oil Control,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Tekstur Serum,Undirected,7,feature-feature,0.142857,2026-05
+Matte Finish / Oil Control,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Tekstur Gel,Undirected,5,feature-feature,0.2,2026-05
+Matte Finish / Oil Control,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Iritasi / Kemerahan & Gatal,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Non-Comedogenic / Aman Pori,Undirected,4,feature-feature,0.25,2026-05
+Matte Finish / Oil Control,Isi Hemat / Awet & Ukuran Besar,Undirected,3,feature-feature,0.333333,2026-05
+Matte Finish / Oil Control,Kemasan Tube / Botol,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Mudah Meresap / Cepat Meresap,Undirected,4,feature-feature,0.25,2026-05
+Matte Finish / Oil Control,Efek Gerah / Sumuk,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Sticky / Lengket,Undirected,2,feature-feature,0.5,2026-05
+Matte Finish / Oil Control,Kulit Kering Ketarik / Mengelupas,Undirected,5,feature-feature,0.2,2026-05
+Matte Finish / Oil Control,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Tekstur Watery / Cair,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Under-Makeup Friendly,Undirected,1,feature-feature,1.0,2026-05
+Matte Finish / Oil Control,Positif,Undirected,98,feature-sentiment,0.010204,2026-05
+Matte Finish / Oil Control,Netral,Undirected,19,feature-sentiment,0.052632,2026-05
+Matte Finish / Oil Control,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Kemasan Stick / Roll On,Tidak Lengket,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Stick / Roll On,Kemasan Cushion / Compact,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Stick / Roll On,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Stick / Roll On,Tekstur Creamy / Lotion,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Stick / Roll On,Tekstur Gel,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Stick / Roll On,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Stick / Roll On,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Stick / Roll On,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Stick / Roll On,Tinted / Coverage,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Stick / Roll On,Tekstur Watery / Cair,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Stick / Roll On,Positif,Undirected,5,feature-sentiment,0.2,2026-05
+Kemasan Stick / Roll On,Netral,Undirected,13,feature-sentiment,0.076923,2026-05
+Tidak Lengket,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Mudah Diblend / Diratakan,Undirected,3,feature-feature,0.333333,2026-05
+Tidak Lengket,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Tekstur Watery / Cair,Undirected,3,feature-feature,0.333333,2026-05
+Tidak Lengket,No White Cast,Undirected,10,feature-feature,0.1,2026-05
+Tidak Lengket,Soothing / Calming,Undirected,3,feature-feature,0.333333,2026-05
+Tidak Lengket,Efek Gerah / Sumuk,Undirected,3,feature-feature,0.333333,2026-05
+Tidak Lengket,Mudah Meresap / Cepat Meresap,Undirected,8,feature-feature,0.125,2026-05
+Tidak Lengket,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Nyaman di Kulit,Undirected,4,feature-feature,0.25,2026-05
+Tidak Lengket,Jerawatan / Breakout,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Tekstur Serum,Undirected,2,feature-feature,0.5,2026-05
+Tidak Lengket,Non-Comedogenic / Aman Pori,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Active Skincare Ingredients,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Tidak Lengket,Positif,Undirected,43,feature-sentiment,0.023256,2026-05
+Tidak Lengket,Netral,Undirected,7,feature-sentiment,0.142857,2026-05
+Efek Gerah / Sumuk,No White Cast,Undirected,13,feature-feature,0.076923,2026-05
+Efek Gerah / Sumuk,Under-Makeup Friendly,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Mudah Meresap / Cepat Meresap,Undirected,5,feature-feature,0.2,2026-05
+Efek Gerah / Sumuk,Soothing / Calming,Undirected,2,feature-feature,0.5,2026-05
+Efek Gerah / Sumuk,Mudah Diblend / Diratakan,Undirected,3,feature-feature,0.333333,2026-05
+Efek Gerah / Sumuk,White Cast,Undirected,2,feature-feature,0.5,2026-05
+Efek Gerah / Sumuk,Active Skincare Ingredients,Undirected,4,feature-feature,0.25,2026-05
+Efek Gerah / Sumuk,Jerawatan / Breakout,Undirected,6,feature-feature,0.166667,2026-05
+Efek Gerah / Sumuk,Berat / Dempul,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Efek Gerah / Sumuk,Tekstur Creamy / Lotion,Undirected,2,feature-feature,0.5,2026-05
+Efek Gerah / Sumuk,Perih di Mata / Eye Stinging,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Tekstur Watery / Cair,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Tinted / Coverage,Undirected,1,feature-feature,1.0,2026-05
+Efek Gerah / Sumuk,Positif,Undirected,37,feature-sentiment,0.027027,2026-05
+Efek Gerah / Sumuk,Netral,Undirected,2,feature-sentiment,0.5,2026-05
+Efek Gerah / Sumuk,Negatif,Undirected,11,feature-sentiment,0.090909,2026-05
+Under-Makeup Friendly,No White Cast,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Mudah Meresap / Cepat Meresap,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Lama Meresap,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Kemasan Cushion / Compact,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Under-Makeup Friendly,Harga Mahal / Overpriced,Undirected,2,feature-feature,0.5,2026-05
+Under-Makeup Friendly,Tekstur Gel,Undirected,4,feature-feature,0.25,2026-05
+Under-Makeup Friendly,Luntur / Meleleh,Undirected,2,feature-feature,0.5,2026-05
+Under-Makeup Friendly,Pilling / Peeling,Undirected,3,feature-feature,0.333333,2026-05
+Under-Makeup Friendly,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Mudah Diblend / Diratakan,Undirected,1,feature-feature,1.0,2026-05
+Under-Makeup Friendly,Positif,Undirected,34,feature-sentiment,0.029412,2026-05
+Under-Makeup Friendly,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Under-Makeup Friendly,Netral,Undirected,4,feature-sentiment,0.25,2026-05
+No White Cast,Mudah Meresap / Cepat Meresap,Undirected,21,feature-feature,0.047619,2026-05
+No White Cast,Tekstur Watery / Cair,Undirected,5,feature-feature,0.2,2026-05
+No White Cast,Soothing / Calming,Undirected,6,feature-feature,0.166667,2026-05
+No White Cast,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Jerawatan / Breakout,Undirected,6,feature-feature,0.166667,2026-05
+No White Cast,White Cast,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Mudah Diblend / Diratakan,Undirected,10,feature-feature,0.1,2026-05
+No White Cast,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Tekstur Creamy / Lotion,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Tekstur Gel,Undirected,2,feature-feature,0.5,2026-05
+No White Cast,Perih di Mata / Eye Stinging,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Pilling / Peeling,Undirected,6,feature-feature,0.166667,2026-05
+No White Cast,Kemasan Pump,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Kemasan Tube / Botol,Undirected,2,feature-feature,0.5,2026-05
+No White Cast,Nyaman di Kulit,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Sticky / Lengket,Undirected,7,feature-feature,0.142857,2026-05
+No White Cast,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Tinted / Coverage,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Iritasi / Kemerahan & Gatal,Undirected,2,feature-feature,0.5,2026-05
+No White Cast,Non-Comedogenic / Aman Pori,Undirected,2,feature-feature,0.5,2026-05
+No White Cast,Waterproof / Tahan Air,Undirected,3,feature-feature,0.333333,2026-05
+No White Cast,Active Skincare Ingredients,Undirected,10,feature-feature,0.1,2026-05
+No White Cast,Tekstur Serum,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+No White Cast,Kandungan Alkohol,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Kandungan Parfum / Fragrance,Undirected,4,feature-feature,0.25,2026-05
+No White Cast,Kemasan Cushion / Compact,Undirected,3,feature-feature,0.333333,2026-05
+No White Cast,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+No White Cast,Positif,Undirected,175,feature-sentiment,0.005714,2026-05
+No White Cast,Netral,Undirected,6,feature-sentiment,0.166667,2026-05
+Soothing / Calming,Mudah Meresap / Cepat Meresap,Undirected,10,feature-feature,0.1,2026-05
+Soothing / Calming,Jerawatan / Breakout,Undirected,13,feature-feature,0.076923,2026-05
+Soothing / Calming,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Soothing / Calming,Tekstur Gel,Undirected,8,feature-feature,0.125,2026-05
+Soothing / Calming,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Soothing / Calming,Kemasan Tube / Botol,Undirected,2,feature-feature,0.5,2026-05
+Soothing / Calming,Active Skincare Ingredients,Undirected,6,feature-feature,0.166667,2026-05
+Soothing / Calming,Tekstur Serum,Undirected,2,feature-feature,0.5,2026-05
+Soothing / Calming,Isi Hemat / Awet & Ukuran Besar,Undirected,4,feature-feature,0.25,2026-05
+Soothing / Calming,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,Non-Comedogenic / Aman Pori,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,Mudah Diblend / Diratakan,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Soothing / Calming,Netral,Undirected,19,feature-sentiment,0.052632,2026-05
+Soothing / Calming,Positif,Undirected,46,feature-sentiment,0.021739,2026-05
+Soothing / Calming,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Active Skincare Ingredients,Tinted / Coverage,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Non-Comedogenic / Aman Pori,Undirected,3,feature-feature,0.333333,2026-05
+Active Skincare Ingredients,Pilling / Peeling,Undirected,8,feature-feature,0.125,2026-05
+Active Skincare Ingredients,Tekstur Creamy / Lotion,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Tekstur Serum,Undirected,17,feature-feature,0.058824,2026-05
+Active Skincare Ingredients,Isi Hemat / Awet & Ukuran Besar,Undirected,4,feature-feature,0.25,2026-05
+Active Skincare Ingredients,Mudah Meresap / Cepat Meresap,Undirected,4,feature-feature,0.25,2026-05
+Active Skincare Ingredients,Jerawatan / Breakout,Undirected,16,feature-feature,0.0625,2026-05
+Active Skincare Ingredients,Kemasan Tube / Botol,Undirected,6,feature-feature,0.166667,2026-05
+Active Skincare Ingredients,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Kemasan Cushion / Compact,Undirected,4,feature-feature,0.25,2026-05
+Active Skincare Ingredients,Tekstur Watery / Cair,Undirected,3,feature-feature,0.333333,2026-05
+Active Skincare Ingredients,Iritasi / Kemerahan & Gatal,Undirected,8,feature-feature,0.125,2026-05
+Active Skincare Ingredients,Berat / Dempul,Undirected,1,feature-feature,1.0,2026-05
+Active Skincare Ingredients,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Active Skincare Ingredients,Sensasi Panas / Sunburn,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Active Skincare Ingredients,Kandungan Parfum / Fragrance,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Sticky / Lengket,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Cepat Habis / Boros,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Waterproof / Tahan Air,Undirected,2,feature-feature,0.5,2026-05
+Active Skincare Ingredients,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Active Skincare Ingredients,Netral,Undirected,39,feature-sentiment,0.025641,2026-05
+Active Skincare Ingredients,Positif,Undirected,70,feature-sentiment,0.014286,2026-05
+Active Skincare Ingredients,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Tekstur Creamy / Lotion,Kemasan Cushion / Compact,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Creamy / Lotion,Kemasan Spray / Mist,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Tekstur Gel,Undirected,4,feature-feature,0.25,2026-05
+Tekstur Creamy / Lotion,Non-Comedogenic / Aman Pori,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Creamy / Lotion,Pilling / Peeling,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Tekstur Serum,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Mudah Diblend / Diratakan,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Creamy / Lotion,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Kemasan Tube / Botol,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Creamy / Lotion,Mudah Meresap / Cepat Meresap,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Creamy / Lotion,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Creamy / Lotion,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Creamy / Lotion,Tinted / Coverage,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Creamy / Lotion,Netral,Undirected,20,feature-sentiment,0.05,2026-05
+Tekstur Creamy / Lotion,Positif,Undirected,18,feature-sentiment,0.055556,2026-05
+Tekstur Creamy / Lotion,Negatif,Undirected,3,feature-sentiment,0.333333,2026-05
+Kemasan Cushion / Compact,Kemasan Spray / Mist,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Cushion / Compact,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Cushion / Compact,Tinted / Coverage,Undirected,4,feature-feature,0.25,2026-05
+Kemasan Cushion / Compact,Travel Friendly / Praktis,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Cushion / Compact,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Mudah Meresap / Cepat Meresap,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Pilling / Peeling,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Sticky / Lengket,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Jerawatan / Breakout,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Cushion / Compact,Netral,Undirected,8,feature-sentiment,0.125,2026-05
+Kemasan Cushion / Compact,Positif,Undirected,18,feature-sentiment,0.055556,2026-05
+Kemasan Spray / Mist,Tekstur Gel,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Travel Friendly / Praktis,Undirected,5,feature-feature,0.2,2026-05
+Kemasan Spray / Mist,Tekstur Serum,Undirected,4,feature-feature,0.25,2026-05
+Kemasan Spray / Mist,Kemasan Tube / Botol,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Spray / Mist,Luntur / Meleleh,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Spray / Mist,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Reapply Friendly,Undirected,4,feature-feature,0.25,2026-05
+Kemasan Spray / Mist,Tinted / Coverage,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Kandungan Parfum / Fragrance,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Spray / Mist,Netral,Undirected,12,feature-sentiment,0.083333,2026-05
+Kemasan Spray / Mist,Positif,Undirected,15,feature-sentiment,0.066667,2026-05
+Kemasan Spray / Mist,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Tekstur Gel,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Mudah Meresap / Cepat Meresap,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Gel,Tekstur Watery / Cair,Undirected,7,feature-feature,0.142857,2026-05
+Tekstur Gel,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Jerawatan / Breakout,Undirected,4,feature-feature,0.25,2026-05
+Tekstur Gel,Kulit Kering Ketarik / Mengelupas,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Gel,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Mudah Diblend / Diratakan,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Gel,Netral,Undirected,16,feature-sentiment,0.0625,2026-05
+Tekstur Gel,Positif,Undirected,32,feature-sentiment,0.03125,2026-05
+Tinted / Coverage,Iritasi / Kemerahan & Gatal,Undirected,4,feature-feature,0.25,2026-05
+Tinted / Coverage,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Tinted / Coverage,Isi Hemat / Awet & Ukuran Besar,Undirected,2,feature-feature,0.5,2026-05
+Tinted / Coverage,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Tinted / Coverage,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Tinted / Coverage,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Tinted / Coverage,Mudah Diblend / Diratakan,Undirected,6,feature-feature,0.166667,2026-05
+Tinted / Coverage,Tekstur Watery / Cair,Undirected,1,feature-feature,1.0,2026-05
+Tinted / Coverage,Travel Friendly / Praktis,Undirected,5,feature-feature,0.2,2026-05
+Tinted / Coverage,Positif,Undirected,44,feature-sentiment,0.022727,2026-05
+Tinted / Coverage,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Tinted / Coverage,Netral,Undirected,37,feature-sentiment,0.027027,2026-05
+Harga Mahal / Overpriced,Kemasan Tube / Botol,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,Travel Friendly / Praktis,Undirected,3,feature-feature,0.333333,2026-05
+Harga Mahal / Overpriced,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Harga Mahal / Overpriced,Positif,Undirected,7,feature-sentiment,0.142857,2026-05
+Harga Mahal / Overpriced,Negatif,Undirected,24,feature-sentiment,0.041667,2026-05
+Harga Mahal / Overpriced,Netral,Undirected,3,feature-sentiment,0.333333,2026-05
+Kemasan Tube / Botol,Bruntusan / Fungal Acne,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Cepat Habis / Boros,Undirected,8,feature-feature,0.125,2026-05
+Kemasan Tube / Botol,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Tube / Botol,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Mudah Meresap / Cepat Meresap,Undirected,5,feature-feature,0.2,2026-05
+Kemasan Tube / Botol,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,White Cast,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Tube / Botol,Travel Friendly / Praktis,Undirected,6,feature-feature,0.166667,2026-05
+Kemasan Tube / Botol,Kemasan Pump,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Nyaman di Kulit,Undirected,4,feature-feature,0.25,2026-05
+Kemasan Tube / Botol,Luntur / Meleleh,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Tube / Botol,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Jerawatan / Breakout,Undirected,6,feature-feature,0.166667,2026-05
+Kemasan Tube / Botol,Tekstur Serum,Undirected,4,feature-feature,0.25,2026-05
+Kemasan Tube / Botol,Isi Hemat / Awet & Ukuran Besar,Undirected,3,feature-feature,0.333333,2026-05
+Kemasan Tube / Botol,Kebocoran / Kerusakan Kemasan,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Tube / Botol,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Kemasan Tube / Botol,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Kemasan Tube / Botol,Positif,Undirected,60,feature-sentiment,0.016667,2026-05
+Kemasan Tube / Botol,Netral,Undirected,35,feature-sentiment,0.028571,2026-05
+Kemasan Tube / Botol,Negatif,Undirected,7,feature-sentiment,0.142857,2026-05
+Non-Comedogenic / Aman Pori,Pilling / Peeling,Undirected,1,feature-feature,1.0,2026-05
+Non-Comedogenic / Aman Pori,Tekstur Serum,Undirected,3,feature-feature,0.333333,2026-05
+Non-Comedogenic / Aman Pori,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+Non-Comedogenic / Aman Pori,Mudah Meresap / Cepat Meresap,Undirected,2,feature-feature,0.5,2026-05
+Non-Comedogenic / Aman Pori,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Non-Comedogenic / Aman Pori,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Non-Comedogenic / Aman Pori,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Non-Comedogenic / Aman Pori,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Non-Comedogenic / Aman Pori,Netral,Undirected,3,feature-sentiment,0.333333,2026-05
+Non-Comedogenic / Aman Pori,Positif,Undirected,11,feature-sentiment,0.090909,2026-05
+Pilling / Peeling,Tekstur Serum,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,Perih di Mata / Eye Stinging,Undirected,4,feature-feature,0.25,2026-05
+Pilling / Peeling,Berat / Dempul,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Pilling / Peeling,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+Pilling / Peeling,Mudah Meresap / Cepat Meresap,Undirected,4,feature-feature,0.25,2026-05
+Pilling / Peeling,Sticky / Lengket,Undirected,3,feature-feature,0.333333,2026-05
+Pilling / Peeling,Jerawatan / Breakout,Undirected,4,feature-feature,0.25,2026-05
+Pilling / Peeling,Tekstur Watery / Cair,Undirected,2,feature-feature,0.5,2026-05
+Pilling / Peeling,Waterproof / Tahan Air,Undirected,2,feature-feature,0.5,2026-05
+Pilling / Peeling,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,Mudah Diblend / Diratakan,Undirected,1,feature-feature,1.0,2026-05
+Pilling / Peeling,Netral,Undirected,8,feature-sentiment,0.125,2026-05
+Pilling / Peeling,Positif,Undirected,15,feature-sentiment,0.066667,2026-05
+Pilling / Peeling,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Tekstur Serum,Mudah Meresap / Cepat Meresap,Undirected,4,feature-feature,0.25,2026-05
+Tekstur Serum,Mudah Diblend / Diratakan,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Serum,Isi Hemat / Awet & Ukuran Besar,Undirected,6,feature-feature,0.166667,2026-05
+Tekstur Serum,Jerawatan / Breakout,Undirected,8,feature-feature,0.125,2026-05
+Tekstur Serum,Travel Friendly / Praktis,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Serum,Berat / Dempul,Undirected,4,feature-feature,0.25,2026-05
+Tekstur Serum,Iritasi / Kemerahan & Gatal,Undirected,6,feature-feature,0.166667,2026-05
+Tekstur Serum,Sensasi Panas / Sunburn,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Serum,Netral,Undirected,33,feature-sentiment,0.030303,2026-05
+Tekstur Serum,Positif,Undirected,42,feature-sentiment,0.02381,2026-05
+Tekstur Serum,Negatif,Undirected,3,feature-sentiment,0.333333,2026-05
+Travel Friendly / Praktis,Kemasan Pump,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,White Cast,Undirected,2,feature-feature,0.5,2026-05
+Travel Friendly / Praktis,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Travel Friendly / Praktis,Kandungan Parfum / Fragrance,Undirected,2,feature-feature,0.5,2026-05
+Travel Friendly / Praktis,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Travel Friendly / Praktis,Isi Hemat / Awet & Ukuran Besar,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+Travel Friendly / Praktis,Positif,Undirected,47,feature-sentiment,0.021277,2026-05
+Travel Friendly / Praktis,Netral,Undirected,6,feature-sentiment,0.166667,2026-05
+Travel Friendly / Praktis,Negatif,Undirected,5,feature-sentiment,0.2,2026-05
+Sensasi Panas / Sunburn,Iritasi / Kemerahan & Gatal,Undirected,4,feature-feature,0.25,2026-05
+Sensasi Panas / Sunburn,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Sensasi Panas / Sunburn,Positif,Undirected,13,feature-sentiment,0.076923,2026-05
+Sensasi Panas / Sunburn,Netral,Undirected,2,feature-sentiment,0.5,2026-05
+Sensasi Panas / Sunburn,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Mudah Meresap / Cepat Meresap,White Cast,Undirected,5,feature-feature,0.2,2026-05
+Mudah Meresap / Cepat Meresap,Jerawatan / Breakout,Undirected,7,feature-feature,0.142857,2026-05
+Mudah Meresap / Cepat Meresap,Mudah Diblend / Diratakan,Undirected,6,feature-feature,0.166667,2026-05
+Mudah Meresap / Cepat Meresap,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Mudah Meresap / Cepat Meresap,Tekstur Watery / Cair,Undirected,9,feature-feature,0.111111,2026-05
+Mudah Meresap / Cepat Meresap,Kandungan Alkohol,Undirected,4,feature-feature,0.25,2026-05
+Mudah Meresap / Cepat Meresap,Sticky / Lengket,Undirected,6,feature-feature,0.166667,2026-05
+Mudah Meresap / Cepat Meresap,Isi Hemat / Awet & Ukuran Besar,Undirected,2,feature-feature,0.5,2026-05
+Mudah Meresap / Cepat Meresap,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Mudah Meresap / Cepat Meresap,Berat / Dempul,Undirected,1,feature-feature,1.0,2026-05
+Mudah Meresap / Cepat Meresap,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+Mudah Meresap / Cepat Meresap,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Mudah Meresap / Cepat Meresap,Positif,Undirected,90,feature-sentiment,0.011111,2026-05
+Mudah Meresap / Cepat Meresap,Netral,Undirected,3,feature-sentiment,0.333333,2026-05
+Mudah Meresap / Cepat Meresap,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Isi Hemat / Awet & Ukuran Besar,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Isi Hemat / Awet & Ukuran Besar,Mudah Diblend / Diratakan,Undirected,2,feature-feature,0.5,2026-05
+Isi Hemat / Awet & Ukuran Besar,Jerawatan / Breakout,Undirected,3,feature-feature,0.333333,2026-05
+Isi Hemat / Awet & Ukuran Besar,Tekstur Watery / Cair,Undirected,1,feature-feature,1.0,2026-05
+Isi Hemat / Awet & Ukuran Besar,Positif,Undirected,46,feature-sentiment,0.021739,2026-05
+Isi Hemat / Awet & Ukuran Besar,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Isi Hemat / Awet & Ukuran Besar,Netral,Undirected,15,feature-sentiment,0.066667,2026-05
+Mudah Diblend / Diratakan,Kulit Kering Ketarik / Mengelupas,Undirected,2,feature-feature,0.5,2026-05
+Mudah Diblend / Diratakan,Tekstur Watery / Cair,Undirected,4,feature-feature,0.25,2026-05
+Mudah Diblend / Diratakan,White Cast,Undirected,4,feature-feature,0.25,2026-05
+Mudah Diblend / Diratakan,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Mudah Diblend / Diratakan,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Mudah Diblend / Diratakan,Komedo / Pore Clogging,Undirected,2,feature-feature,0.5,2026-05
+Mudah Diblend / Diratakan,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Mudah Diblend / Diratakan,Positif,Undirected,46,feature-sentiment,0.021739,2026-05
+Mudah Diblend / Diratakan,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Mudah Diblend / Diratakan,Netral,Undirected,4,feature-sentiment,0.25,2026-05
+Tekstur Watery / Cair,Kulit Kering Ketarik / Mengelupas,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Nyaman di Kulit,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Watery / Cair,Reapply Friendly,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Waterproof / Tahan Air,Undirected,3,feature-feature,0.333333,2026-05
+Tekstur Watery / Cair,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Tekstur Watery / Cair,White Cast,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Iritasi / Kemerahan & Gatal,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Jerawatan / Breakout,Undirected,1,feature-feature,1.0,2026-05
+Tekstur Watery / Cair,Positif,Undirected,37,feature-sentiment,0.027027,2026-05
+Tekstur Watery / Cair,Netral,Undirected,20,feature-sentiment,0.05,2026-05
+Kulit Kering Ketarik / Mengelupas,Susah Diblend / Seret,Undirected,1,feature-feature,1.0,2026-05
+Kulit Kering Ketarik / Mengelupas,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Kulit Kering Ketarik / Mengelupas,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Kulit Kering Ketarik / Mengelupas,Iritasi / Kemerahan & Gatal,Undirected,4,feature-feature,0.25,2026-05
+Kulit Kering Ketarik / Mengelupas,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+Kulit Kering Ketarik / Mengelupas,White Cast,Undirected,3,feature-feature,0.333333,2026-05
+Kulit Kering Ketarik / Mengelupas,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Kulit Kering Ketarik / Mengelupas,Positif,Undirected,24,feature-sentiment,0.041667,2026-05
+Kulit Kering Ketarik / Mengelupas,Netral,Undirected,15,feature-sentiment,0.066667,2026-05
+Kulit Kering Ketarik / Mengelupas,Negatif,Undirected,4,feature-sentiment,0.25,2026-05
+Iritasi / Kemerahan & Gatal,Berat / Dempul,Undirected,2,feature-feature,0.5,2026-05
+Iritasi / Kemerahan & Gatal,White Cast,Undirected,3,feature-feature,0.333333,2026-05
+Iritasi / Kemerahan & Gatal,Jerawatan / Breakout,Undirected,5,feature-feature,0.2,2026-05
+Iritasi / Kemerahan & Gatal,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Iritasi / Kemerahan & Gatal,Kandungan Parfum / Fragrance,Undirected,2,feature-feature,0.5,2026-05
+Iritasi / Kemerahan & Gatal,Komedo / Pore Clogging,Undirected,2,feature-feature,0.5,2026-05
+Iritasi / Kemerahan & Gatal,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Iritasi / Kemerahan & Gatal,Negatif,Undirected,7,feature-sentiment,0.142857,2026-05
+Iritasi / Kemerahan & Gatal,Netral,Undirected,21,feature-sentiment,0.047619,2026-05
+Iritasi / Kemerahan & Gatal,Positif,Undirected,42,feature-sentiment,0.02381,2026-05
+White Cast,Berat / Dempul,Undirected,5,feature-feature,0.2,2026-05
+White Cast,Kandungan Alkohol,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Kandungan Parfum / Fragrance,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Nyaman di Kulit,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Jerawatan / Breakout,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+White Cast,Negatif,Undirected,19,feature-sentiment,0.052632,2026-05
+White Cast,Positif,Undirected,67,feature-sentiment,0.014925,2026-05
+White Cast,Netral,Undirected,13,feature-sentiment,0.076923,2026-05
+Berat / Dempul,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Berat / Dempul,Kandungan Parfum / Fragrance,Undirected,2,feature-feature,0.5,2026-05
+Berat / Dempul,Negatif,Undirected,9,feature-sentiment,0.111111,2026-05
+Berat / Dempul,Positif,Undirected,17,feature-sentiment,0.058824,2026-05
+Berat / Dempul,Netral,Undirected,8,feature-sentiment,0.125,2026-05
+Nyaman di Kulit,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Nyaman di Kulit,Reapply Friendly,Undirected,2,feature-feature,0.5,2026-05
+Nyaman di Kulit,Kemasan Pump,Undirected,1,feature-feature,1.0,2026-05
+Nyaman di Kulit,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Nyaman di Kulit,Sticky / Lengket,Undirected,1,feature-feature,1.0,2026-05
+Nyaman di Kulit,Positif,Undirected,47,feature-sentiment,0.021277,2026-05
+Nyaman di Kulit,Netral,Undirected,3,feature-sentiment,0.333333,2026-05
+Nyaman di Kulit,Negatif,Undirected,2,feature-sentiment,0.5,2026-05
+Bruntusan / Fungal Acne,Komedo / Pore Clogging,Undirected,1,feature-feature,1.0,2026-05
+Bruntusan / Fungal Acne,Cepat Habis / Boros,Undirected,1,feature-feature,1.0,2026-05
+Bruntusan / Fungal Acne,Jerawatan / Breakout,Undirected,6,feature-feature,0.166667,2026-05
+Bruntusan / Fungal Acne,Positif,Undirected,6,feature-sentiment,0.166667,2026-05
+Bruntusan / Fungal Acne,Negatif,Undirected,6,feature-sentiment,0.166667,2026-05
+Bruntusan / Fungal Acne,Netral,Undirected,1,feature-sentiment,1.0,2026-05
+Komedo / Pore Clogging,Jerawatan / Breakout,Undirected,3,feature-feature,0.333333,2026-05
+Komedo / Pore Clogging,Positif,Undirected,12,feature-sentiment,0.083333,2026-05
+Komedo / Pore Clogging,Negatif,Undirected,5,feature-sentiment,0.2,2026-05
+Komedo / Pore Clogging,Netral,Undirected,4,feature-sentiment,0.25,2026-05
+Cepat Habis / Boros,Jerawatan / Breakout,Undirected,2,feature-feature,0.5,2026-05
+Cepat Habis / Boros,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Cepat Habis / Boros,Positif,Undirected,11,feature-sentiment,0.090909,2026-05
+Cepat Habis / Boros,Negatif,Undirected,6,feature-sentiment,0.166667,2026-05
+Sticky / Lengket,Jerawatan / Breakout,Undirected,3,feature-feature,0.333333,2026-05
+Sticky / Lengket,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Sticky / Lengket,Kandungan Parfum / Fragrance,Undirected,3,feature-feature,0.333333,2026-05
+Sticky / Lengket,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Sticky / Lengket,Positif,Undirected,20,feature-sentiment,0.05,2026-05
+Sticky / Lengket,Negatif,Undirected,3,feature-sentiment,0.333333,2026-05
+Sticky / Lengket,Netral,Undirected,1,feature-sentiment,1.0,2026-05
+Jerawatan / Breakout,Higienis,Undirected,2,feature-feature,0.5,2026-05
+Jerawatan / Breakout,Kandungan Alkohol,Undirected,3,feature-feature,0.333333,2026-05
+Jerawatan / Breakout,Kandungan Parfum / Fragrance,Undirected,2,feature-feature,0.5,2026-05
+Jerawatan / Breakout,Perih di Mata / Eye Stinging,Undirected,2,feature-feature,0.5,2026-05
+Jerawatan / Breakout,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Jerawatan / Breakout,Positif,Undirected,93,feature-sentiment,0.010753,2026-05
+Jerawatan / Breakout,Netral,Undirected,33,feature-sentiment,0.030303,2026-05
+Jerawatan / Breakout,Negatif,Undirected,21,feature-sentiment,0.047619,2026-05
+Susah Diblend / Seret,Positif,Undirected,2,feature-sentiment,0.5,2026-05
+Lama Meresap,Positif,Undirected,1,feature-sentiment,1.0,2026-05
+Lama Meresap,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Kandungan Alkohol,Kandungan Parfum / Fragrance,Undirected,11,feature-feature,0.090909,2026-05
+Kandungan Alkohol,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Kandungan Alkohol,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Kandungan Alkohol,Positif,Undirected,17,feature-sentiment,0.058824,2026-05
+Kandungan Parfum / Fragrance,Perih di Mata / Eye Stinging,Undirected,3,feature-feature,0.333333,2026-05
+Kandungan Parfum / Fragrance,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Kandungan Parfum / Fragrance,Positif,Undirected,14,feature-sentiment,0.071429,2026-05
+Reapply Friendly,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Reapply Friendly,Waterproof / Tahan Air,Undirected,1,feature-feature,1.0,2026-05
+Reapply Friendly,Higienis,Undirected,1,feature-feature,1.0,2026-05
+Reapply Friendly,Netral,Undirected,9,feature-sentiment,0.111111,2026-05
+Reapply Friendly,Positif,Undirected,14,feature-sentiment,0.071429,2026-05
+Reapply Friendly,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Perih di Mata / Eye Stinging,Luntur / Meleleh,Undirected,1,feature-feature,1.0,2026-05
+Perih di Mata / Eye Stinging,Positif,Undirected,16,feature-sentiment,0.0625,2026-05
+Perih di Mata / Eye Stinging,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Perih di Mata / Eye Stinging,Netral,Undirected,3,feature-sentiment,0.333333,2026-05
+Waterproof / Tahan Air,Positif,Undirected,9,feature-sentiment,0.111111,2026-05
+Waterproof / Tahan Air,Netral,Undirected,4,feature-sentiment,0.25,2026-05
+Waterproof / Tahan Air,Negatif,Undirected,1,feature-sentiment,1.0,2026-05
+Higienis,Positif,Undirected,6,feature-sentiment,0.166667,2026-05
+Higienis,Netral,Undirected,2,feature-sentiment,0.5,2026-05
+Luntur / Meleleh,Negatif,Undirected,4,feature-sentiment,0.25,2026-05
+Luntur / Meleleh,Positif,Undirected,14,feature-sentiment,0.071429,2026-05
+Luntur / Meleleh,Netral,Undirected,1,feature-sentiment,1.0,2026-05
+Kemasan Pump,Positif,Undirected,2,feature-sentiment,0.5,2026-05
+Kebocoran / Kerusakan Kemasan,Negatif,Undirected,2,feature-sentiment,0.5,2026-05

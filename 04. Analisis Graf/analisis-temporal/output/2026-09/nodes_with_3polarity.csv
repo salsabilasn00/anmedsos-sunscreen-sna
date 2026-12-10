@@ -1,0 +1,59 @@
+Id,Label,node_type,community,mention_count,weighted_degree,dominant_polarity,avg_polarity_score,period
+Cepat Habis / Boros,Cepat Habis / Boros,feature,1,22,39,Positif,0.2273,2026-09
+Kulit Kering Ketarik / Mengelupas,Kulit Kering Ketarik / Mengelupas,feature,3,206,494,Positif,0.4272,2026-09
+Luntur / Meleleh,Luntur / Meleleh,feature,3,37,92,Positif,0.3784,2026-09
+Sensasi Panas / Sunburn,Sensasi Panas / Sunburn,feature,1,50,118,Positif,0.34,2026-09
+Waterproof / Tahan Air,Waterproof / Tahan Air,feature,2,71,174,Positif,0.7887,2026-09
+Sweatproof / Tahan Keringat,Sweatproof / Tahan Keringat,feature,0,133,260,Positif,0.6842,2026-09
+Tipe UV Filter,Tipe UV Filter,feature,2,319,942,Positif,0.5298,2026-09
+Tone-Up Effect,Tone-Up Effect,feature,2,419,1058,Positif,0.7232,2026-09
+Harga Murah / Terjangkau,Harga Murah / Terjangkau,feature,0,275,559,Positif,0.8473,2026-09
+White Cast,White Cast,feature,0,215,481,Positif,0.6093,2026-09
+Isi Hemat / Awet & Ukuran Besar,Isi Hemat / Awet & Ukuran Besar,feature,2,115,393,Positif,0.7478,2026-09
+Mudah Meresap / Cepat Meresap,Mudah Meresap / Cepat Meresap,feature,0,239,785,Positif,0.9582,2026-09
+Melembapkan / Hydrating,Melembapkan / Hydrating,feature,2,431,1099,Positif,0.6845,2026-09
+Active Skincare Ingredients,Active Skincare Ingredients,feature,2,408,1157,Positif,0.6324,2026-09
+Berminyak / Greasy,Berminyak / Greasy,feature,3,289,745,Positif,0.5675,2026-09
+Tekstur Serum,Tekstur Serum,feature,2,199,563,Netral,0.3719,2026-09
+Kusam / Oksidasi,Kusam / Oksidasi,feature,3,218,586,Positif,0.5367,2026-09
+Dewy / Glowing Finish,Dewy / Glowing Finish,feature,2,323,811,Positif,0.8824,2026-09
+Tinted / Coverage,Tinted / Coverage,feature,1,362,683,Positif,0.4779,2026-09
+Travel Friendly / Praktis,Travel Friendly / Praktis,feature,1,124,250,Positif,0.6774,2026-09
+Soothing / Calming,Soothing / Calming,feature,2,174,592,Positif,0.8276,2026-09
+Jerawatan / Breakout,Jerawatan / Breakout,feature,3,416,1061,Positif,0.524,2026-09
+Ringan / Lightweight,Ringan / Lightweight,feature,0,735,2057,Positif,0.9184,2026-09
+Mudah Diblend / Diratakan,Mudah Diblend / Diratakan,feature,0,127,374,Positif,0.9528,2026-09
+Perih di Mata / Eye Stinging,Perih di Mata / Eye Stinging,feature,0,73,166,Positif,0.8219,2026-09
+Under-Makeup Friendly,Under-Makeup Friendly,feature,1,61,185,Positif,0.8197,2026-09
+Nyaman di Kulit,Nyaman di Kulit,feature,0,173,434,Positif,0.8671,2026-09
+Efek Gerah / Sumuk,Efek Gerah / Sumuk,feature,0,124,314,Positif,0.7419,2026-09
+Matte Finish / Oil Control,Matte Finish / Oil Control,feature,2,173,521,Positif,0.7341,2026-09
+No White Cast,No White Cast,feature,0,390,1245,Positif,0.9128,2026-09
+Tekstur Watery / Cair,Tekstur Watery / Cair,feature,0,137,355,Positif,0.5839,2026-09
+Tidak Lengket,Tidak Lengket,feature,0,141,454,Positif,0.9574,2026-09
+Tekstur Gel,Tekstur Gel,feature,2,124,478,Positif,0.6613,2026-09
+Bruntusan / Fungal Acne,Bruntusan / Fungal Acne,feature,3,55,143,Positif,0.2,2026-09
+Kebocoran / Kerusakan Kemasan,Kebocoran / Kerusakan Kemasan,feature,3,16,51,Positif,0.25,2026-09
+Tekstur Creamy / Lotion,Tekstur Creamy / Lotion,feature,1,170,480,Netral,0.3471,2026-09
+Non-Comedogenic / Aman Pori,Non-Comedogenic / Aman Pori,feature,2,69,224,Positif,0.8261,2026-09
+SPF & PA Rating,SPF & PA Rating,feature,2,615,2031,Positif,0.6797,2026-09
+Iritasi / Kemerahan & Gatal,Iritasi / Kemerahan & Gatal,feature,3,248,676,Positif,0.5847,2026-09
+Kemasan Cushion / Compact,Kemasan Cushion / Compact,feature,1,56,103,Positif,0.5179,2026-09
+Kemasan Spray / Mist,Kemasan Spray / Mist,feature,1,54,163,Netral,0.3704,2026-09
+Berat / Dempul,Berat / Dempul,feature,1,104,253,Positif,0.3269,2026-09
+Komedo / Pore Clogging,Komedo / Pore Clogging,feature,3,84,190,Positif,0.4048,2026-09
+Kemasan Tube / Botol,Kemasan Tube / Botol,feature,1,125,217,Positif,0.536,2026-09
+Reapply Friendly,Reapply Friendly,feature,1,46,94,Positif,0.5435,2026-09
+Kemasan Stick / Roll On,Kemasan Stick / Roll On,feature,1,36,61,Netral,0.4444,2026-09
+Kandungan Alkohol,Kandungan Alkohol,feature,3,36,138,Positif,0.7778,2026-09
+Lama Meresap,Lama Meresap,feature,0,5,10,Positif,0.2,2026-09
+Sticky / Lengket,Sticky / Lengket,feature,0,44,105,Positif,0.5227,2026-09
+Harga Mahal / Overpriced,Harga Mahal / Overpriced,feature,1,53,79,Negatif,-0.3396,2026-09
+Kandungan Parfum / Fragrance,Kandungan Parfum / Fragrance,feature,3,44,127,Positif,0.6591,2026-09
+Pilling / Peeling,Pilling / Peeling,feature,0,34,79,Positif,0.5,2026-09
+Higienis,Higienis,feature,3,18,46,Positif,1.0,2026-09
+Susah Diblend / Seret,Susah Diblend / Seret,feature,3,3,5,Positif,1.0,2026-09
+Kemasan Pump,Kemasan Pump,feature,1,4,10,Netral,0.5,2026-09
+Negatif,Negatif,sentiment,-1,505,505,Negatif,,2026-09
+Netral,Netral,sentiment,-1,2028,2028,Netral,,2026-09
+Positif,Positif,sentiment,-1,6689,6689,Positif,,2026-09

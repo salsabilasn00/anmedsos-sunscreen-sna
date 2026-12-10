@@ -1,0 +1,1001 @@
+sample_id,clause_id,platform,content,extracted_features,pol_ase,pol_imbo,pol_fai,pol_agreement_status,ground_truth_polarity
+1,496a4a6036fd0eb8_c2,threads,"awal pakai sempat purging beberapa hari, habis itu kulit bersih total, bebas jerawat.",Jerawatan / Breakout; Higienis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+2,d0050e34085107e4_c1,threads,"compact powder underrated punya mop kak yang coa itu looh,",Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+3,b7115952c8d5cc6a_c2,threads,moist tapi tak cukup utk org dewasa yang kulit kering.,Kulit Kering Ketarik / Mengelupas; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+4,66187fd2e8b1a289_c1,x,"spill gue hanasui collagen water sunscreen spf 30, enak di kulit dan ringan.",Nyaman di Kulit; Active Skincare Ingredients; Ringan / Lightweight; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+5,478a2e79c7c3fb85_c1,threads,"baru menemukan sunscreen yang oily skin approve juara sih dia ringan tidak membuat sumuk,",Efek Gerah / Sumuk; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+6,e1d560032b056b7a_c3,x,"sebetulnya kalau dipake agak lama, ya masih berminyak kak.",Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+7,4b6a3b67a8c205a9_c1,threads,sejauh ini walaupun gonta ganti yang lain tapi selalu ada biore aqua rich watery essence harga affordable tapi bagus kadang aku suka pakai yang watery gel juga ini sedikit tone up dan sama2 aman di bawah make up.,Harga Murah / Terjangkau; Tone-Up Effect; Tekstur Watery / Cair; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+8,7fa36d86909d1c82_c6,threads,"no4, lightweight takde white cast.",Ringan / Lightweight; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+9,f05abf36731ce2f1_c1,x,"kalau kulit normal, coba facerina, bagus banget, ky ada tone up nya",Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+10,3fd43d33f262daf6_c1,threads,"aku pakai ini kak ringan banget tidak greasy, hidrasinya kyk ngelock lama tanpa terasa berminyak di kulit.",Ringan / Lightweight; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+11,915059ba2f28d5ef_c1,threads,pakai opt optimals daily glow multi-protector spf50 kak,SPF & PA Rating; Dewy / Glowing Finish,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+12,5ecdfa310643ba05_c1,threads,wardah ijo spf 35 aman banget buat acne prone skin.,Jerawatan / Breakout; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+13,b9430a5fcc2d780c_c3,x,kalau lagi pengen daily tidak berat pakai tinted sunscreen,Tinted / Coverage; Ringan / Lightweight,Positif,Positif,Netral,Mayoritas (2/3),Positif
+14,1b6c1bbf97d2dd2d_c1,threads,"kalau masih bingung pilih sunscreen untuk kulit kering, bisa lirik yang ini kak labore acne oil correct physical sunscreen spf50 pa 40ml - acne-sunscreen.",Tipe UV Filter; Kulit Kering Ketarik / Mengelupas; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+15,3d3435f5a441dede_c2,threads,kemarin aku sempet sepelein sunscreen gara-gara takut greasy dan membuat mudah beruntusan.,Bruntusan / Fungal Acne; Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+16,297e15ad943d7ef2_c2,threads,"alhamdulillah, since i pakai duo ni okay je skin i takde patchy or cacky.",Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+17,132ef7c9a2f7ba98_c1,x,aku pakai teratu hybrid sunscreen spf 35 pa+++.,Tipe UV Filter; SPF & PA Rating,Netral,Netral,Positif,Mayoritas (2/3),Netral
+18,f23441eb744dd0af_c6,threads,dan tidak membuat kilang minyak,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+19,2478cb3b4e9f46f9_c4,threads,"tenang, ada promo cgv spesial hari jum'at rp55.000 / 2 tiket",Harga Murah / Terjangkau,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+20,157fe76d8f1aef26_c1,threads,kan! pakai barrier cream je terus cantik lepas tu.,Active Skincare Ingredients; Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+21,0cdcd8ce697f0a76_c1,threads,aku pakai nya tinted n sunscreen kak,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+22,f6094f647e130302_c3,threads,"tapi karena lumayan pricey in this economy, jadi aku ganti sunscreen kak",Harga Murah / Terjangkau; Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+23,2f98fe9f2e614320_c3,threads,ini aroma banget.,Kandungan Parfum / Fragrance,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+24,6e4fc15b6e4e3be1_c3,threads,"harusnya liptint omg juga masuk, tapi packaging nya gembel.",Kemasan Tube / Botol,Netral,Netral,Negatif,Mayoritas (2/3),Netral
+25,2141eda1b9ae3080_c3,threads,jujur aku kurang cocok pakai sunscreen yang terlalu berat!,Berat / Dempul,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+26,a931b483f5fcdcac_c6,threads,5. mineral sunscreen heliocare.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+27,6e8d99b0fdae7ced_c4,threads,"test sendiri tau, bukan paid, and dia menang best tinted sunscreen 2026.",Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+28,c600b89fa45c1880_c1,threads,"pernah penasaran tidak, kenapa ada orang yang panas-panasan di luar tapi mukanya tetap kelihatan segar, glowing, dan tidak kusam?",Kusam / Oksidasi; Dewy / Glowing Finish,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+29,c11c7f1258b7cc78_c2,threads,1. physical sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+30,ff19b9eefed1fd75_c4,x,aku suka sama teksturnya yang pas di aplikasikan tidak membuat kaya kilang minyak dan menyerap di kulit.,Berminyak / Greasy; Mudah Meresap / Cepat Meresap,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+31,b77cd1ee032df1c1_c1,threads,dulu prnh ada kabar katanya dearme beauty tidak full physical ya.,Tipe UV Filter,Negatif,Negatif,Positif,Mayoritas (2/3),Negatif
+32,10f5f2b34e388627_c3,threads,"mana ringan banget lagi, tidak membuat white cast juga.",No White Cast; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+33,9220ecdd34830efd_c2,threads,"kalau ibu2 maunya yang sat set cocok pakai varian yang tone up ini, kaya sudah pakai makeup.",Tone-Up Effect; Travel Friendly / Praktis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+34,6258c86795fe6bb3_c2,threads,pakai yang mahal belum tentu cocok di aku,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+35,f497a53bd8eefde8_c5,threads,water resistant and fragrance-free.,Waterproof / Tahan Air; Kandungan Parfum / Fragrance,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+36,8fc011f00ab74546_c3,threads,ampe botolnya sudah copel2 saking seringnya dipake.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+37,974c62f8312fc109_c1,threads,hadir kak. cobain azzura aku pakai outdoor tiap hari.,Sweatproof / Tahan Keringat,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+38,f1a5fcafb86fb5a1_c1,threads,boro2 serum,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+39,7f6288eb414aab8c_c1,threads,surat terbuka untuk ini sudah banyak yang speak up loh kalau packaging sunscreen kalian tidak gunting friendly,Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+40,b3a62edaf145f3b4_c5,threads,tambah retouch yang spray jg ttp belang wakakka jadi menerima aja,Reapply Friendly; White Cast; Kemasan Spray / Mist,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+41,89a33165d9385af8_c1,x,"sunscreen azarine kak, dia bentuknya gel jadi tidak membuat wajah berminyak",Berminyak / Greasy; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+42,56f944d12e3e8ee6_c2,threads,"boleh cerahkan tona kulit, ada high protection, no white cast and tak oily",No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+43,7b9cb67b6e7be31d_c3,threads,"kenalin, ini calm my acne sunscreen packaging nailong by azarine!",Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+44,3e6da2f5b8ef919c_c6,x,bisa digoogling apa itu physical sunscreen,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+45,f5f34b0fc4c54f4c_c3,threads,beberapa pilihan kandungan yang bisa kamu pertimbangkan hyaluronic acid niacinamide retinol centella asiatica uv filter dan masih banyak pilihan kandungan lainnya yang bisa disesuaikan dengan konsep produkmu.,Active Skincare Ingredients; Tipe UV Filter,Netral,Positif,Netral,Mayoritas (2/3),Netral
+46,1fc83611dc3f13f4_c1,threads,rekomendasi sunscreen yang aman dan nyaman pas di reapply dong.,Reapply Friendly; Nyaman di Kulit,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+47,94a4a97d5a00fa59_c1,x,pakai ini ringan banget cocok buat kulit berminyak,Berminyak / Greasy; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+48,71de5f5c86d1359c_c1,threads,"19/08/2026 beli disini sudah ku konfirmasi ke admin nya, semua varian sunscreen wardah wudhu friendly tinggal sesuaikan aja dengan jenis kulit dan hasil finish nya.",Waterproof / Tahan Air,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+49,fc20e3b43066015b_c1,threads,skin aqua! ang ganda under makeup!,Under-Makeup Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+50,fea8621ed00c8342_c3,threads,kalau mau pakai make up aku biasanya pakai day cream viva.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+51,6e32b0acbd2443c1_c2,threads,tapi sekalian bisa sambil bantu ngurusin bekas2 jerawat.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+52,de684a92bbfabf73_c1,threads,13/07/2026 ini lengket tidak mom?,Sticky / Lengket,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+53,779c121eb321a600_c1,threads,"14/10/2026 pembuat aku spill disini kak galinmsnina 14/10/2026 membalas sunscreen pilihan dokter untuk perlindungan harian. teksturnya ringan, tanpa white cast, tidak lengket, dan nyaman untuk kulit berjerawat diperkaya 9 vitamin, hyaluronic acid, dan niacinamide untuk membantu menjaga kelembapan kulit. mengandung centella asiatica, green tea, broccoli extract, dan tea tree extract untuk membuat kulit tetap nyaman dan segar sepanjang hari. kalau kamu, pakai nya sunscreen apa nih? /.",Ringan / Lightweight; No White Cast; Active Skincare Ingredients; Tidak Lengket; SPF & PA Rating; Jerawatan / Breakout; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+54,871e8d6a5b89cc7d_c2,threads,kalau spray ada yang tidak kenak soalnya kak.,Kemasan Spray / Mist,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+55,952181b26b571582_c2,threads,"aku baru cobain yang gel,",Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+56,1df1659a756cb438_c2,threads,tapi membuat greasy kalau makeup.,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+57,b48f925371185163_c1,threads,aku dulu pas berjerawat d rekomendasiin ini sama dari spk bner2 ngcalming wajah ku kalau lagi rewel karena tipkul ku juga sensitif,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+58,341a7621a8e559f6_c6,threads,pa++ sedang.,SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+59,c9be60374bed9c29_c1,threads,"pakai tinted suncreen kak langsung glowing,",Dewy / Glowing Finish; Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+60,527ed20ee8ea9d85_c2,threads,tapi finish nya tidak terlalu greasy cobain azarine primer sunscreen ini kak konsepnya sunscreen + primer dan finish nya dibuat untuk membantu makeup lebih flawless dan pori tampak lebih blur.,Dewy / Glowing Finish; Berminyak / Greasy; Under-Makeup Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+61,52fac38eaad7475b_c1,x,"anessa perfect uv sunscreen skincare milk. benar-benar gold standard, teksturnya cair, cepat meresap, dan tidak berasa berat sama sekali di wajah.",Tekstur Watery / Cair; Mudah Meresap / Cepat Meresap; Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+62,ce51138d80b0c375_c1,threads,glow be lah kak,Dewy / Glowing Finish,Netral,Netral,Positif,Mayoritas (2/3),Netral
+63,e1549d2f19791695_c2,threads,ini buat kulit berjerawat + berminyak,Jerawatan / Breakout; Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+64,316c08eb41979805_c1,x,azzarine hydrashoothe sunscreen gel,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+65,d499ce4e98a6d9c0_c1,threads,use a mineral sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+66,c911d2a6be547bf1_c6,threads,"bisa dilihat teksturnya se-watery apa dan ini tidak lengket sama sekali yaa, sangking cintanya karena sudah mau habis aku langsung co yang isi 2",Tidak Lengket; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+67,0ecfda26734486b9_c1,threads,wardah ngeluarin produk yang packaging nya segemes ini sunscreen kerang wardah.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+68,3d3f74f90804ac76_c2,threads,sunscreen body lotion.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+69,1116867702d8d5fb_c2,threads,i have sensitive eyes and no white cast.,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+70,545f34036c19a481_c5,threads,kadang ada yang dipakai keringetan itu meleleh.,Luntur / Meleleh,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+71,4f00401bb94e9712_c2,threads,soalnya pakai biore membuat komedoan kak,Komedo / Pore Clogging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+72,94665e02087f0e1c_c2,threads,"karena mudah ditemuin, harganya murah.",Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+73,b69bad2398e8f8a5_c1,threads,pakai yang teksturnya ringan dan tidak komedogenik kak,Ringan / Lightweight; Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+74,bb70c9430ff4361a_c3,threads,kalau beli offline mahal banget ini 150-200rb,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+75,5a978549daae368d_c2,threads,kata mineral sunscreen lagi selamat untuk organ in the long run.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+76,fe1478382dd8d879_c1,threads,forebie hybrid sunscreen ka,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+77,5ad8ce8440fd6222_c4,threads,even time wajah berminyak or berpeluh tgh panas still ok tak bercapuk tak cair.,Berminyak / Greasy; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+78,6352af8b84c089f0_c1,threads,cobain ini kak aku pas beruntusan dan berjerawat so far yang aman dipake ini,Jerawatan / Breakout; Bruntusan / Fungal Acne,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+79,d86ba935f6d8cecf_c5,threads,sedangkan packaging?,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+80,54c41eb84f4196e8_c2,threads,yang packaging pink ijo.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+81,7a9c32518fc214e0_c2,threads,"yang best sunscreen ni nak blend senang, takde white cast and tak melekit.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+82,98d6ae3dec92bb2e_c2,threads,baru habis msg2 1 botol sudah lumayan ada hasil nya,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+83,0ce35b34b4b8d85d_c2,threads,"hindari kandungan alkohol, parfume/fragrance, sls pilih sunscreen jenis physical.",Kandungan Parfum / Fragrance; Tipe UV Filter; Kandungan Alkohol,Negatif,Negatif,Netral,Mayoritas (2/3),Negatif
+84,5559a1016686a42e_c2,x,terakhir tahun lalu mencoba pakai anessa setelah bertahun kulit iritasi mulu gegara sunscreen lokal.,Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+85,8df7eb2bb1c76c82_c2,x,"sunscreen ini bisa buat base makeup, no whitecase juga.",Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+86,b456d3aefa6305dd_c3,threads,hydrating toner torriden.,Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+87,0d6ba23535945f6e_c1,threads,tinted sunscreen nya apa qha?,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+88,4de5f2b86aaacb74_c1,threads,korang. tolong share sunscreen apa yang tak clogged pores! please.,Komedo / Pore Clogging,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+89,68f027565069f9e3_c4,threads,"senin kmrn dok, pertama kalinya ke spk karena berjerawat.",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+90,bed9800ae391f016_c4,x,tapi pasti brkhir gaa cocok dan jadi berjerawat,Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+91,7edffce25fbb98ce_c1,x,"karena aku berjerawat aman ya kak,",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+92,3238615061e16a17_c1,threads,"physical sunscreen axis-y kayaknya sudah tidak produksi lagi, ya.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+93,1d5502386eb1b402_c1,threads,"npure kak, benar minum oksidasi dia ada yang matte ada yang glow finish.",Kusam / Oksidasi; Matte Finish / Oil Control; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+94,313b4142ca1c32d3_c1,threads,"kalau di aku physical sunscreen sih kak yang membuat breakout,",Tipe UV Filter; Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+95,3008b24c621e576d_c1,threads,"sering banget yang membuat kusem, sunscreen biasa tidak cocok buat semua tipe kulit",Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+96,877e1979d287aaf7_c1,threads,yang lama yang physical sunscreen ka btolny putih ijo.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+97,d72e3c29b14f3ad9_c1,threads,"26/09/2026 pembuat iya benar, tipe kulit aku itu bukan yang berminyak bukan yang kering jg hmm ya ditengah tengah begitu deh.",Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+98,0168cd971f728608_c2,threads,aku pernah pakai d alba walaupun glowing tapi kalau di ouly ujungnya kya nyemek2 begitu.,Dewy / Glowing Finish,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+99,40fc7883415c1d9f_c2,threads,"cepat meresap, tiada white cast.",Mudah Meresap / Cepat Meresap; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+100,289c44db41bf9519_c2,x,teksturnya lembut dan cepat menyerap,Mudah Meresap / Cepat Meresap,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+101,436c310d0a827500_c3,threads,- wardah uv shield tone up sunscreen spf 50+,Tone-Up Effect; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+102,3401f5cfd7e949d3_c2,x,"tapi tu pricey di awal beli doang soalnya tahan lama sampe setahu loh tidak abis2 hiks, cinta banget sama sunscreen annesa ini",Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+103,7138eddbae4e2103_c1,threads,"09/09/2026 for skin's sake kak, paket bundling nya banyak dapat free produk bundling free gel cleanser, kapas pouch bundling free kapas tipis tebal, retinol cream, sama mesh bag.",Active Skincare Ingredients; Tekstur Creamy / Lotion; Berat / Dempul; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+104,3a8abb850176961a_c1,threads,"2. chemical sunscreen kulit oily, kombinasi, jerawat. skin1004. azarine.",Tipe UV Filter; Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+105,dcb4fa73b131b82f_c1,threads,22/09/2026 aku pakai sunscreen shinzui spf 30 enakeun daripada azarine spf 45.,SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+106,5ba6ceadf7bdeba6_c1,threads,"secara formulasi, konsep sih pink ini menggabungkan mineral sunscreen + pigmen warna, iron oxides dan pigmentary titanium dioxide.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+107,ebfbfac8b6ee1563_c1,threads,"04/09/2026 recomended pakai tinted kk,",Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+108,3238615061e16a17_c4,threads,kondisi wajah kombinasi berminyak dan kering.,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+109,fdec4774fe58212a_c1,threads,nah iya sebenernya sebelnya kalau lokal mahal dan sedikit isinya,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+110,4161eca0f593f5b1_c1,x,kalau tidak salah chemical deh.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+111,9abc947feb51e331_c1,threads,ini sudah ka best approve tasya farasya aku jga sering rekomendasiin ini buat tmn tmn aku yang lagi lepas etiker biru biar tidak breakout parah,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+112,76c5206149516c00_c2,threads,apakah dia chemical atau watery atau hybrid,Tipe UV Filter; Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+113,fdc522d82d158d21_c1,threads,kaa ini yaa amaterasun no belang-belang yaa kalau pakai ini walau di pantai,White Cast; Waterproof / Tahan Air,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+114,f1471bb79d1b475c_c2,threads,takde white cast n very lightweight.,Ringan / Lightweight; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+115,85d884276be8611e_c2,threads,fase trauma sunscreen lama banyak dari kita yang kapok pakai sunscreen karena formulasinya sering membuat kulit terasa heavy dan menyumbat pori-pori.,Komedo / Pore Clogging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+116,d6251b8feb795727_c3,x,- bantu hilangin bekas jerawat,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+117,4f8969bc59c92ad1_c1,x,ini kak cocok untuk kulit sensitif dijamin tidak bakal kering dan berjerawat kalau dikulitku,Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+118,b6745759d341d005_c3,threads,"sebelumnya pakai sun play baby spf 50, ini juga tidak ada masalah sih.",SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+119,5f584c9d92c33934_c4,threads,"yung finish niya fresh lang hindi sobrang greasy, hindi rin sobrang matte kaya parang healthy skin lang yung dating.",Berminyak / Greasy; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+120,fe013d32ff325065_c2,threads,padahal dia physical.,Tipe UV Filter,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+121,ac23717b8a4275c1_c1,threads,"wah gel ringan + tidak white cast apalagi sudah beli ulang, berarti sudah jadi sunscreen andalan nih wkwk.",No White Cast; Ringan / Lightweight; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+122,7e7b03b18396b300_c4,threads,"dilengkapi spf 50 pa++++, avocado dan chamomile extract",SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+123,26375d8997398d61_c1,threads,"hi, try skindough sunscreen perfect for oily and acne-prone skin.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+124,5ceb185e4c997430_c3,threads,"ternyata bagus banget engga dempul beb, kayak nyatu sama kulit aja begitu.",Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+125,4dfc31a7bb40ce0a_c2,x,"dimana lagi kalian bisa dapetin paket lengkap begini dan murah, yuk beli! fa-cover-you-sunscreen-spf-45-pa-60ml-plus-niacinamide-moisturizer-1733558105277892440? extparam whid%3d18836291%26src%3dshop aff unique id channel others chain key.",Active Skincare Ingredients; Harga Murah / Terjangkau; Isi Hemat / Awet & Ukuran Besar,Netral,Positif,Positif,Mayoritas (2/3),Positif
+126,247d5b5701b6f872_c4,x,habis pakai tu keliatan glowing sehat.,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+127,9bb96ff03ce06a64_c2,threads,"karena jujur ngerasa kerepotan huhu, selain harus pakai sunscreen spray yah.",Kemasan Spray / Mist,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+128,10216949dc3348e7_c2,threads,kecil dan mahal.,Travel Friendly / Praktis; Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+129,f2c89e7cd7a0ad48_c1,x,physical sunscreen ku satu satunya.,Tipe UV Filter,Positif,Netral,Netral,Mayoritas (2/3),Netral
+130,1a1d4fa655509576_c2,threads,ini masih jadi tahta tertinggi physical sunscreen aku kak,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+131,4f9eb1ec13ef5250_c2,threads,tidak white cast,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+132,b661de469344cdc9_c1,threads,29/04/2026 nah tiga tube sudah i guna.,Kemasan Tube / Botol,Positif,Netral,Netral,Mayoritas (2/3),Netral
+133,949aaafe546db41d_c3,x,btw produk juga non-comedogenic dan non-acnegenic,Non-Comedogenic / Aman Pori,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+134,a22989225726cf37_c2,threads,yang nyaman begitu dipakainya.,Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+135,e40c83c666eee30b_c1,threads,dmb! physical sunscreen,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+136,1a9ea40217ea003f_c2,threads,dia juga ringan dikulit dan mudah di blend kalau ditimpa make up juga cakep banget kak.,Under-Makeup Friendly; Mudah Diblend / Diratakan; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+137,2c9cebce6057db62_c1,threads,"tone up sunscreen facetology, tone upnya cerah cakep",Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+138,f856248978fb03aa_c1,x,fyne aqua barrier.,Active Skincare Ingredients,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+139,272a84c499b88a4d_c1,threads,di anakku white cast kak huhu.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+140,8040050d4197f442_c1,threads,boj kak cobain! no pilling ditiban makeup pun + formulanya ringan banget.,Ringan / Lightweight; Pilling / Peeling,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+141,67c64762b2ee193e_c1,threads,sering diskon brarti yaa kak,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+142,25a59281a896b321_c1,threads,beauty threads 28/06/2026 physical sunscreen sering dianggap membuat white cast dan berat di kulit?,Tipe UV Filter; White Cast; Berat / Dempul,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+143,6bf7d2df5a744ba3_c1,threads,"skin 1004 yang biru, tak makeup pun wajah nampak glowing tak kusam atau skintific pink dedua ni fav kita.",Dewy / Glowing Finish; Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+144,5bbc2abe89e57fa4_c2,threads,no white cast dan tidak membuat kering,Melembapkan / Hydrating; No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+145,ed83d096d14a79bc_c4,threads,"tak buat makeup nampak patchy, cepat absorb tak berminyak.",Under-Makeup Friendly; Berminyak / Greasy; Mudah Meresap / Cepat Meresap; Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+146,a31f1737589fdeba_c2,threads,akhirnya tetep pakai sunscreen 2 jari + tinted sunscreen tipis2.,Tinted / Coverage,Positif,Netral,Netral,Mayoritas (2/3),Netral
+147,1b4c56d238565c0d_c1,x,malah kusam njir di aku.,Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+148,688c650d5975fb5b_c2,threads,"ganti garnier serum, nempelnya cakep.",Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+149,b1121e565a93ec19_c1,threads,men to men coba spill sunscreen yang oke banget buat di pakai pas aktivitas olahraga.,Sweatproof / Tahan Keringat,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+150,a99ea5e56e753deb_c2,threads,"pas di pakai langsng meresap tanpa white cast, tekstur kaya serum ih best banget spf 50 lagi, aku sampe beli yang kiciknya buat dibawa kemana mana.",No White Cast; Travel Friendly / Praktis; Mudah Meresap / Cepat Meresap; SPF & PA Rating; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+151,187afb102ed0ee6c_c2,threads,dia tekstur mcm gel moisturizer.,Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+152,f3e2c7fb6825c25d_c1,x,"pakai ini kak, sudah tube kesekian kupakai.",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+153,692795ee800c7915_c3,x,membuat kusam oily parah.,Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+154,359fcdbd5bc0c378_c1,threads,"wah ini sih kak, aku acne prone skin, pakai ini alhamdulillah jerawat on off sudah jarang banget",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+155,8b2bcde1c42f85cc_c3,threads,better kk tiap wudhu bersihin dulu wajahnya walau tidak pk sunscreen ini khawatir ada krim yang masih ada dilapisan kulit qt.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+156,3f91f09ade54764e_c1,threads,itu termasuk jerawat hormon tidak sih kak aku jg begitu.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+157,f8c95c715407acd3_c2,x,paket hemat itu isi 4 dan lengkap.,Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+158,11957fb7141cbacf_c1,threads,memang sunscreen itu yang paling riskan kalau pakai format atau packaging unik,Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+159,d6de7541b0760b21_c2,threads,"i try pakai this new bio essence sunscreen this morning, surprisingly it has such a pretty dewy finish on my skin.",Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+160,8bcde1f24a0b2d37_c5,threads,tidak luntur walau keringetan,Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+161,c731abc84f3a0296_c1,threads,"aku sebelumnya oily banget kak huhu,",Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+162,10851c61e12082e4_c2,threads,sampai akhirnya menemukan tipe moisturizer sunscreen ini yang tidak membuat greasy sama sekali sungkem wardah.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+163,6dccbdb341044d1e_c2,threads,"cocok untuk semua jenis kulit normal - sensitif cepat menyerap, no white cast, tidak lengket sunscreen aman untuk.",Mudah Meresap / Cepat Meresap; Tidak Lengket; No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+164,a300f156a771dad2_c3,threads,ditambah ada tulisan gel juga di kemasannya.,Tekstur Gel,Positif,Netral,Netral,Mayoritas (2/3),Netral
+165,486fd71f4d8ec1c6_c2,threads,"jodohnya kulit kering, sensitif mudah ngamuk",Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+166,30fbbbcf89933bef_c3,threads,karena ada sunscreen yang sifatnya waterproof dan bisa menghalangi air menyentuh kulit langsung.,Waterproof / Tahan Air,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+167,9db1ee7a81e2ffad_c2,threads,"kebanyakan sunscreen membuat jerawat mendem di aku,",Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+168,a8c6353461bcea0c_c2,threads,kecuali kalau reapply banyak itupun msi ada kemungkinan belang hhi.,Reapply Friendly; White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+169,631ff3737e91a1a6_c3,threads,"habis itu 2 tahun pakai azarine ijo, sekarang pakai sunscreen hybrid nya teratu. sejauh ini mantep.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+170,79e23ac2ce2ef618_c2,threads,"aku sudah habis lebih dari 10 tube, amaterasun yang waterbarrier ini kak.",Cepat Habis / Boros; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+171,3e8d48416a3c1945_c2,threads,tapi kayak berminyak banget di aku,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+172,0815ce73356013f8_c1,threads,"sekarang2 ini yang lagi boros sudah pasti sunscreen, iya tidak sih?",Cepat Habis / Boros,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+173,27503d5ed2ed5703_c1,threads,aku kalau lari pagi pakai sunscreen nya skin 1004 yang biru gantian sama labore physical sunscreen nya.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+174,d3d028533d41d5cc_c1,threads,"16/05/2026 sy pakai yang ni sis, dia lightweight sesuai ntk dry and sensitive skin.",Iritasi / Kemerahan & Gatal; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+175,6a1da73390e72156_c3,threads,tipe hybrid sunscreen aman untuk segala tipe jenis kulit semoga cocok kaka.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+176,43f0a5ca4784238d_c1,threads,"kalau aktivitasmu 80% di luar ruangan, coba cari sunscreen yang minimal spf 50 pa++++ dan nyaman dipakai ulang.",Nyaman di Kulit; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+177,2b00bf5ddd16efb2_c3,threads,"kalau kulit mudah berjerawat, bisa pertimbangkan formula oil-free dan non-comedogenic.",Non-Comedogenic / Aman Pori; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+178,b394831565db765d_c1,threads,skincare 28/07/2026 warga threads tolong dong kasih aku rekomendasi skin tint / tinted sunscreen / day cream yang bagus buat normal - dry skin,Tinted / Coverage; Kulit Kering Ketarik / Mengelupas; Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+179,29a93afcc6167f29_c1,threads,"yang tengah cari sunscreen tone-up tu, tengok ni dulu.",Tone-Up Effect,Positif,Netral,Netral,Mayoritas (2/3),Netral
+180,c7e61086fcad7b92_c4,x,"ini agak oxidize sedikit, dan.",Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+181,aaf2977ea92b8e64_c1,threads,jadi praktis begitu ya kak.,Travel Friendly / Praktis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+182,e3a62a51cfc61719_c1,x,gaada white cast yaa?,White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+183,edde0bfcef4b072f_c4,threads,"takde white cast, ringan kt wajah senang nk blend",White Cast; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+184,ba2c15bef71fdd43_c2,threads,pure mineral sunscreen sya.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+185,e2ef80f288a06586_c2,threads,"packaging orange nya juga gemes banget, membuat semangat skincare-an!",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+186,87dc170375a131b0_c2,x,mahal tapi kualitasnya tidak main.,Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+187,65cc6153d8b39ad6_c1,threads,kak memang kulit berminyak tuh tricky cari sunscreen yang cocok biar makeup tidak longsor,Berminyak / Greasy; Sweatproof / Tahan Keringat,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+188,97ca7fc51a2eb0dd_c1,threads,"sy pakai yang ni sis, dia lightweight sesuai ntk dry and sensitive skin.",Iritasi / Kemerahan & Gatal; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+189,cd36ea2dfde6337f_c8,threads,selalu repeat order sebab stock cepat habis,Cepat Habis / Boros,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+190,e5eb644ab3c2b4e3_c2,threads,tapi yang aman untuk kulit sensitif.,Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+191,b177da0e02d61614_c3,threads,teksturnya benar kayak air water-fit.,Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+192,3bcead85449415f3_c1,threads,tadi sunscreen sekarang minta rekomendasi loose powder dan compact powder ya warga threads.,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+193,c9c0f2726606ab68_c4,threads,kalau link ini spf 50.,SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+194,577f28187e924a9c_c4,threads,"di dia jg tidak buat berminyak dan segeran sih kalau aku liatnya, tidak demek, dan juga tidak buat jerawatn.",Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+195,51d98e073016ae0e_c2,x,meskipun klaimnya untuk acne skin tapi aku tetep masih pakai meskipun lagi tidak berjerawat.,Jerawatan / Breakout,Positif,Positif,Netral,Mayoritas (2/3),Positif
+196,16ebbfda647ae6a2_c1,threads,"physical sunscreen cocok untuk kulit yang sensitif, mudah gatal, mudah merah dan mudah perih. contoh produk physical sunscreen amaterasun labore.",Tipe UV Filter; Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+197,b76547b9953f8e8f_c3,threads,eh tapi ternyata teksturnya ringan banget dan tidak ninggalin white cast sama sekali dong.,Ringan / Lightweight; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+198,d57df67463aaffd8_c3,threads,dicari titik tengahnya kitu sunscreen korea physical mah putih kyk topeng sudah pernah coba dari.,Tipe UV Filter; White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+199,95b4f45ec0e2ea69_c1,threads,"08/08/2026 pembuat aku pakai yang gold juga kak yang milk,",Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+200,d6d6673c2d8ff876_c1,threads,aku pakai moist perfect brigthnya wardah sudah ada spf 30nya,Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+201,94297eff9d8a31c0_c1,threads,here po skintific sunscreen ultra light serum spf50 pa++++ 25ml skincare sunscreen stick oily acne-prone skin.,Kemasan Stick / Roll On; Jerawatan / Breakout; SPF & PA Rating; Tekstur Serum; Ringan / Lightweight,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+202,04c5693e5e962260_c1,threads,"kak aku habis menemukan produk unik, hand cream ada spf nya,",Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+203,f497a53bd8eefde8_c8,threads,pero parang may certain glow pricey lang.,Harga Mahal / Overpriced; Dewy / Glowing Finish,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+204,5b213440f9434a5a_c6,threads,"jadi keringatan pun aman tidak longsor, tidak perih, tidak takut kurang proteksinya.",Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+205,c152886571dd2409_c2,threads,tapi. a bit pricey la juga.,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+206,5fd38ecd665e449f_c4,x,tidak membuat becek kalau pakai make up,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+207,f0f5048e847f0d53_c4,threads,bisa digunakan sebelum makeup tanpa membuat crack,Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+208,f06391701b71f781_c1,threads,kenapa ya aku selalu kusem kalau pakai sunscreen,Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+209,c1b9bfdddf11baa0_c1,threads,"rekomendasi sunscreen yang nampol dong, aku belang yang badai untuk motoran.",White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+210,92501847004b025e_c3,x,"watery, no white cast, aman banget buat kulit combi maupun oily",No White Cast; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+211,5f9eb1ced7d0bf3e_c1,threads,5. labore physical sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+212,487fa15a2bba37d7_c1,x,"biyu physical sunscreen spf 30 pa+++ kulit sensitif, jerawat.",Tipe UV Filter; Iritasi / Kemerahan & Gatal; Jerawatan / Breakout; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+213,7ebcffda6097b776_c2,threads,1. physical sunscreen,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+214,9360a68cf92053e4_c2,threads,"this one ada sebum-absorbing powder, so mmg direka utk control minyak and bg finishing yang lebih matte/smooth.",Mudah Diblend / Diratakan; Kemasan Cushion / Compact; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+215,9ebb3fb217224f1e_c5,threads,dipake dibawah makeup pun tidak membuat longsor /.,Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+216,6429aee9a627e9c3_c1,threads,lagi nyari sunscreen yang harganya masih ramah kantong karena yang sekarang aku punya sudah mau habis.,Travel Friendly / Praktis,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+217,dfc1119ce0d3ff60_c2,threads,"sunscreen apa yang best yang tak ada white cast, yang sesuai dengan oily skin, and tak melekit?",White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+218,98e91e6a809d8af4_c3,threads,"ini tuh vegan juga, jadi aman buat bayi usia diatas 6 bulan",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+219,58db2239dfe8f1c7_c2,threads,kalau yang tipe kulitnya kombinasi pakai yang tutup oren,Kemasan Tube / Botol,Netral,Positif,Netral,Mayoritas (2/3),Netral
+220,933530dca66dc121_c2,threads,kalau pakai yang tinted tidak harus pakai sunscreen yang lain dulu kan?,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+221,172127fdee98c754_c2,threads,"tekstur ringan dan ada efek tone up nya jadi membuat wajah lebih cerah,",Tone-Up Effect; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+222,dc2a5f9f775e39b6_c1,x,packaging nya lucu banget bentuknya kaya telor,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+223,e2840c98bcbf110d_c1,x,wardah tone up spf 50 kk.,Tone-Up Effect; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+224,e09d01a27ea76d94_c1,threads,"sudah coba punya temen, di aku afternya lengket dan jadi abu-abu wajah ku kak.",Sticky / Lengket; White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+225,ec3d63c9cb7f4ddf_c1,threads,"17/09/2026 kak kamu harus liat ini oleander. ner 17/09/2026 membalas nih kak, pakai banyak juga gabakal white cast.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+226,dff997a19ffd93d5_c1,threads,28/09/2026 aku pakai skin aqua whitening milk.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+227,a568ae3debf211d8_c2,threads,sekarang jerawat aku tinggal sisanya.,Jerawatan / Breakout,Positif,Positif,Netral,Mayoritas (2/3),Positif
+228,8c59176164c32fba_c1,x,"ini reall sbagai org yang punya fungal acne, brand indo tuh benar pr banget disini.",Bruntusan / Fungal Acne,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+229,897600c73c79a719_c1,threads,"halo dear avoshield kita termasuk hybrid sunscreen yaa no fragrance dan ada avocado extract, chamomile allantoin.",Tipe UV Filter; Kandungan Parfum / Fragrance; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+230,3d809985e6747ae1_c1,threads,"i guna ni, ada supervitamins utk repair skin barrier, kurangkan acne redness kurangkan redness.",Active Skincare Ingredients; Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+231,ce849b06f42edb24_c2,threads,lightweight,Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+232,0071c83d2ac8684a_c1,x,"terus ada niacef, sih spesialis mencerahkan hempas bekas jerawat/flek hitam",Tone-Up Effect; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+233,982231cea867835a_c1,threads,"hi sis, skin type dan situation kita sama saya guna skin aqua yang based milk tu sebab senang remove dan tak rasa berat bila apply yang paling penting mesra wudhuk tau.",Berat / Dempul; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+234,14da6498cf8001b6_c1,threads,"nekat pakai sunscreen matte beralkohol tinggi di kulit kering cuma membuat wajah makin kusam, bersisik, dan bergaris halus",Kulit Kering Ketarik / Mengelupas; Mudah Diblend / Diratakan; Matte Finish / Oil Control; Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+235,f0e8a5bb9bde2506_c5,x,tapi sekarang ada juga hybrid sunscreen jadi physical + chemical digabung contohnya facetology sunscreen.,Tipe UV Filter,Positif,Netral,Netral,Mayoritas (2/3),Netral
+236,d5f88152a604ccb2_c3,threads,lebih cocok yang tone up gel,Tone-Up Effect; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+237,d3e742b63fdc4749_c3,x,"jadi pas kulitku mulai kasih kode kering dan kemerahan, rasanya lebih cepat kalem dan tetap lembap",Iritasi / Kemerahan & Gatal; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+238,0018736952c04df5_c1,x,"aku pakai ini kak, gaada white cast, cocok untuk kulit sensitif bahkan bumil busui",Iritasi / Kemerahan & Gatal; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+239,c006c487c09ba685_c2,threads,"laci penuh dengan botol serum yang baru pakai dua kali, sunscreen tak habis tapi sudah beli baru sebab packaging cantik, atau moisturizer yang expired sebab beli banyak sangat waktu tengah sale",Kemasan Tube / Botol; Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+240,4261207292885bcc_c1,threads,"08/09/2026 lagi pakai facetology yang ungu kebetulan kulitku sempat kering, terkelupas, dan mudah iritasi karena salah pakai sabun wajah.",Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+241,f7f5b8ae069af35a_c2,threads,di kulit juga berasa menenangkan banget karena ada kandungan matcha yang bantu menenangkan kemerahan atau jerawat yang lagi rewel.,Soothing / Calming; Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+242,9c5285e045d8b821_c1,threads,"amaterasun yang water barrier kak. sudah habis 10 tube lebih aku. kulitku acne prone, oily, sensitif. pakai ini aman. sunscreen",Cepat Habis / Boros; Jerawatan / Breakout; Active Skincare Ingredients; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+243,947cce53c2d3b3c5_c2,threads,dan dia ringan tidak buat white cast juga.,White Cast; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+244,56b6c5185d5bb73c_c1,threads,aku pakai anessa kalau lagi aktivitas di outdoor karena nampol banget tidak membuat belang sama skali,Sweatproof / Tahan Keringat; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+245,a488899d780cdc24_c2,threads,wajah one tone up.,Tone-Up Effect,Positif,Positif,Netral,Mayoritas (2/3),Positif
+246,eafb36cdd0edcf7c_c1,threads,13/08/2026 done sunscreen terpaling mahal dia cakap.,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+247,20dd8c4974440bd1_c1,threads,"oh iya kak, aku menemukan moisturizer untuk kulit berminyak yang bagus nih erha acneact pore minimizer oil control gel cream 30g - pelembap kulit.",Berminyak / Greasy; Matte Finish / Oil Control; Tekstur Creamy / Lotion; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+248,b4964774701b1c32_c1,threads,serum aja ka,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+249,58a7e6f36cc513b2_c1,threads,"skin1004 tutup biru kak, buat daily + base make up bagus.",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+250,6c06b6187242e88a_c1,threads,"pakai skin1004 kaa yang biru mantep tidak membuat kusam dan spfnya 50++ yaa,",Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+251,f987de65368a0cc6_c4,threads,kasih glow tapi tidak jadi bola disco,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+252,7662adac85430315_c1,threads,kalau di outdoor sudah paling cocok ya pakai sunscreen ini.,Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+253,891b4bc59455fbee_c1,threads,"kak, ini sunscreen pria yang review pembelinya meyakinkan produknya cosrx ultra-light invisible sunscreen spf 50 pa++++ - 50 ml daily.",No White Cast; Ringan / Lightweight; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+254,c67803b1b0eee9f5_c2,threads,soalnya kalau pakai spf 50 wajah beruntusan.,Bruntusan / Fungal Acne; SPF & PA Rating,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+255,dbb4d476d6b18229_c1,threads,"cushion tirtir mak, beli yang size kecilnya dulu cocok atau engga",Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+256,0da783bc7c87fac3_c1,x,aku pakai wardah yang airy byy.,Ringan / Lightweight,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+257,76f625c091719eea_c2,threads,cuma 20rb an tapi mantep banget buat mengontrol kulit berminyak.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+258,e61f5ce0a26d83a0_c2,threads,sbb wajah i ada parut jerawat sangat kusam,Jerawatan / Breakout; Kusam / Oksidasi,Negatif,Negatif,Netral,Mayoritas (2/3),Negatif
+259,6e766a9efe213d67_c1,threads,cakep banget glowing kak.,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+260,ce9614e1852c6a69_c3,threads,maap shakap skin pun sudah nampak kusam tau.,Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+261,bd70c688d9a4de8d_c3,x,tipe kulitku berminyak,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+262,cc466006dfd5bfcd_c1,threads,sunscreen apa bagus and tak ada white cast.,White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+263,0851a084187e3ea6_c2,x,jadi gaperlu khawatir proteksinya sudah bagus buat dipakai berkegiatan outdoor tanpa membuat wajah jadi sumuk.,Sweatproof / Tahan Keringat; Efek Gerah / Sumuk,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+264,fbcf277c50c9460c_c1,threads,14/08/2026 sunscreen mk skin! jujur ini sudah holy grail aku ada pilihan spf 30 sama spf 50.,SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+265,ba377c90053fa3c5_c2,threads,"banyak cewe2 yang bilang, warna sawo matang tuh gelap banget di kulit mereka,",Kusam / Oksidasi,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+266,9c0c959a26e19a94_c1,threads,jenis physical.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+267,f843bfdc11851e7b_c2,threads,tapi aku memang sudah pakai ini setahunan gaada komedo baru samsek siih kak padahal selama setahun ini tidak pernah treatment,Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+268,e29f962afebe722e_c1,threads,spf 50 kak kalau sering aktifitas di luar rumah.,SPF & PA Rating,Positif,Positif,Netral,Mayoritas (2/3),Positif
+269,549555fe94b51035_c1,x,"aku pakai ini kak super ringan, tidak membuat makeup pilling, tidak ada white cast, cocok buat kulit normal atau sensitif",No White Cast; Pilling / Peeling; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+270,f8e1a58995429179_c4,threads,tapi tidak buat kulit kering.,Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+271,3c7a3faae2bad1ec_c2,threads,"dari tidak juga bagus, agak velvet finish aku dry skin ka.",Matte Finish / Oil Control; Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+272,39f1f045085255bd_c5,threads,"i pon combi acne prone, i pakai sunscreen physical yang ini best sgt2.",Jerawatan / Breakout; Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+273,f35dd4e011e76f26_c2,threads,kalau dipake lama tidak membuat berminyak,Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+274,cc21fe43da8586f2_c2,threads,"karena aku tidak bisa sembarang pakai sunscreen, ini ada kandungan calming dan ada serumnya jg.",Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+275,cfa4cb898243ffba_c1,threads,dulu smp liburan dipaksa pakai ini sama mamaku mukanya super dry alhasil wajah berminyak tidak suka banget pakai sunscreen,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+276,ab995c1e7dcbe5cd_c1,threads,suamiku pakai sunscreen spray kak yang ini,Kemasan Spray / Mist,Positif,Positif,Netral,Mayoritas (2/3),Positif
+277,8685f84ee7d6f857_c3,threads,"semua efek serum mereka keliatan kalau di aku, bahkan comparable sama brand2 korea yang aku pakai jg.",Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+278,7a025bcec1038cb1_c1,threads,15/09/2026 pembuat s. shopee. co. id jual viral collagen sunscreen hanasui collagen water sunscreen spf 30 pa+++ - mencerahkan melembapkan no white cast ringan cepat meresap collagen niacinamide wajah glowing tabir surya skincare bpom sunscreen anti uva uvb protection kulit,Mudah Meresap / Cepat Meresap; No White Cast; Melembapkan / Hydrating; Tone-Up Effect; SPF & PA Rating; Active Skincare Ingredients; Dewy / Glowing Finish; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+279,1d2a448149feb77a_c1,threads,my cleansing and sunscreen gentle,Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+280,d44ff0edbb592a9b_c1,threads,13/07/2026 aku salah dong beli anessa yang gel,Tekstur Gel,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+281,69f5347bfc02b68e_c1,threads,always pakai sunscreen skin aqua whitening tutup putih ka.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+282,71e6f2a97ebf9506_c1,threads,tone up sunscreen,Tone-Up Effect,Positif,Netral,Netral,Mayoritas (2/3),Netral
+283,d45b75c3bc758864_c1,threads,28/08/2026 carasun phsyical sunscreen atau wardah tutup ijo.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+284,1c473b1bf8a3e8d3_c2,x,face mist serba guna!,Kemasan Spray / Mist,Positif,Netral,Positif,Mayoritas (2/3),Positif
+285,6126541b5663ae8d_c1,threads,"26/09/2026 aku cocok sama anessa dari harga pas bayar, k k mahal ya.",Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+286,6f9342692a5c5b48_c1,x,kalau physical sunscreen dulu aku pakai labore kak.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+287,bc478935990fefef_c4,x,bagus buat kulit sensitif yang takut white cast.,Iritasi / Kemerahan & Gatal; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+288,d090fac385fe1301_c1,threads,"kak, aku pakai ini. jerawatnya tidak nambah. aku type wajah berjerawat,",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+289,93ca8c0f45a85ec8_c1,threads,31/07/2026 physical sunscreen lokal yang ampang diblend merk apa yee.,Tipe UV Filter; Mudah Diblend / Diratakan,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+290,a70771308f9399e3_c4,threads,tapi suka tekstur cair yang normal to oily.,Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+291,fe66d799f9dba583_c2,threads,btw i'm oily sensitive skin girl.,Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+292,8b2a2886c7c3f85c_c2,threads,tambahin setting spray nya yang satin finish. manteerp.,Kemasan Spray / Mist; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+293,0485ee50cea611df_c1,x,"enih, sunscreen yang oke banget gabikin wajah kusem.",Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+294,be78596e8ed30c98_c1,threads,aku selama hamil pakai tinted sunscreen azloe kak.,Tinted / Coverage,Positif,Positif,Netral,Mayoritas (2/3),Positif
+295,edf1ad5f5726e500_c1,x,"aku pakai ini nyaman banget d kulit, tidak oksidasi, aman juga dipake bumil busui",Kusam / Oksidasi; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+296,cca6800cb5b50c50_c1,threads,aku acne prone sudah bertahun tahun pakai sunscreen acnaway yang kuning ini aman dan membaik kak,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+297,93b92e63edaab0d5_c1,threads,teksturnya cream apa gel kak?,Tekstur Creamy / Lotion; Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+298,35a8703b223dce8b_c1,threads,gurlss punya rekomendasi sunscreen bagus dan sekaligus bisa mencerahkan kulit gasih?,Tone-Up Effect,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+299,060feb331141ecf4_c1,threads,"kulitku juga cenderung mudah kering, dan sejauh ini yang paling sering aku beli ulang itu di aku teksturnya creamy",Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+300,d7c2b1e4bfaf66f4_c5,threads,tidak ada sensasi panas dan perih di mata.,Perih di Mata / Eye Stinging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+301,77d20874e6f61086_c1,threads,"berkiblat sama dokter tompi soal basic skincare, akhirnya aku stuck diproduk ini, mulai dari cleanser, moist sampe sunscreen.",Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+302,9f465474da3f8a8d_c1,threads,"yah, azarine yang gel coba kak",Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+303,5cf1f267a3f45b11_c3,threads,kecuali ada tech baru yang pemakaian nya tidak perlu sebanyak itu misal mop nano gel itu bs lbh sedikit pakenya,Tekstur Gel,Positif,Positif,Netral,Mayoritas (2/3),Positif
+304,a368259f1d945d44_c2,threads,easy to blend dan tidak mudah geser.,Mudah Diblend / Diratakan; Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+305,7223ea79e8134f5a_c1,x,sunscreen tapi finish nya matte.,Matte Finish / Oil Control,Positif,Positif,Netral,Mayoritas (2/3),Positif
+306,754498cb62440199_c1,x,kebetulan kondisi wajah lagi mudah beruntusan jadi aku biasanya rutin pakai emina varian skinbarrier.,Bruntusan / Fungal Acne,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+307,921af262f2fc2b1a_c1,threads,"aku pke sunscreen ini kak no white case, cepat meresap ke kulit, tidak membuat sumuk.",Mudah Meresap / Cepat Meresap; Efek Gerah / Sumuk; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+308,dcaa0150fbc6d819_c1,threads,happy banget menemukan lagi sunscreen yang bisa di pakai di bawa makeup malah membuat makin cakep bukannya peeling.,Pilling / Peeling,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+309,90382d55de50df0b_c1,threads,coba sunscreen stick yang ringan,Kemasan Stick / Roll On; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+310,3b7d0c6a5f0577c3_c1,threads,sunscreen dari erha spf 50 tidak ada perih2nya dan tidak white cast kak.,No White Cast; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+311,0b1a5d0129fad8e1_c2,threads,"suka banget sampai buluk karena dibawa ke mana-mana teksturnya ringaan, finish nya matte powdery, sama sekali tidak berminyak",Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+312,2b245874d3aac4b1_c1,threads,moms kalian tim kasih anak physical sunscreen atau chemical sunscreen?,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+313,16d602c6b5081d46_c3,threads,tapi tiap abs pakai rasanya sumuk dan jadi kayak keringetan begitu terutama di area hidung dan bawahnya huhuhu cocok2an banget ya brand2 skincare ini.,Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+314,94c18a50e34d142a_c1,threads,seporsi kemenangan bisa punya sunscreen tapi rasa kayak punya serum.,Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+315,fe3e2fa2b304e879_c2,threads,btw parut2 jerawat yang merah ii kt wajah i pun slowly pudar dh skrg,Jerawatan / Breakout; Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+316,5125efb8ca5b0332_c3,threads,"ada perpaduan chamomile, avocado extract,, allantoin",Active Skincare Ingredients,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+317,f9ceeea7553dd92f_c1,x,sunscreen nya tuh ada 2 shade dengan fungsi yang beda natural green buat membantu menetralisir tampilan kulit kemerahan karena jerawat.,Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+318,b7391abf04a1256f_c4,threads,toner skin1004 hydrating ampoule,Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+319,bdd28ed286705c72_c4,threads,lightweight at walang white cast din.,Ringan / Lightweight; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+320,00a81585f9dfe1ca_c1,threads,mineral sunscreen lotion from young living.,Tipe UV Filter; Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+321,b9895d0d8191724b_c1,threads,aku suka banget lagi sama sunscreen yang after tastenya menenangkan makasih kak rekomendasinya.,Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+322,2a2219f065b449aa_c1,x,"tuh liat perbandingannya, cakep dan tidak abu-abu abu-abu, kan?",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+323,b9ea93d6fe6e743d_c1,x,"bantu kulit berjerawat dan mencerahkan, jadi minim oil juga.",Tone-Up Effect; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+324,24fc45ea441a0f58_c1,threads,anessa mild milk,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+325,818950c0fbc47c22_c1,threads,"17/09/2026 membalas nih kak, pakai banyak juga gabakal white cast.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+326,c98562dc94ba9942_c3,x,apalagi white cast.,White Cast,Negatif,Netral,Negatif,Mayoritas (2/3),Negatif
+327,705c0151025c243d_c2,x,kalau pakai sunscreen lain selalu beruntusan,Bruntusan / Fungal Acne,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+328,b5dabd91ebc02480_c1,threads,"sunscreen sangat vital dianjurkan buat melindungi kulit, tetapi disi lain justru begitu banyak pasien dm menunjukan fakta bahwa sunscreen ini produk yang bahan emulsi padat tendensi memicu komedo akibat oklusif tinggi terlihat inci nya, bahkan oxide mineral yang padat jika tidak optimal di bersihkan akan memicu lapisan oklusif fisik laksana komedo, jika cleanser nya lemah malah menimbulkan masalah akibat tidak tuntas bersihkan dan pemicu breakout, ini hasil analisa ke pasien langsung.",SPF & PA Rating; Jerawatan / Breakout; Tipe UV Filter; Komedo / Pore Clogging; Tekstur Creamy / Lotion,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+329,db62242aa6337564_c1,threads,dia tu ngeletek aku juga waktu keluar dari packaging masi segel masi baru pinggirannya ngeletek,Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+330,bc4d83c87a7b553a_c2,threads,"kebetulan banget nih, mk skin sunscreen spf 50 ini memang juara banget!",SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+331,20974e78affef4f9_c3,threads,go for it walang ka white cast white cast kahit pagpawisan ka malala,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+332,49cf3f9b731ab4df_c1,threads,"barrier revive cream labore package produk2nya dse sih nan,",Active Skincare Ingredients; Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+333,24a13027c2e61c02_c3,x,lebih mudah dibawa kemana2 dan lebih eye catching imo ya,Travel Friendly / Praktis; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+334,c389f1a3fa5baf89_c1,threads,skincare mahal tak banyak membantu kalau sunscreen selalu skip.,Harga Mahal / Overpriced,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+335,f90f88aaf8d5383e_c3,x,bnr2 tidak membuat kulit makin kusam karena dia no white cast.,No White Cast; Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+336,c95973f545c0ee0a_c1,threads,"baru aja aku share sunscreen yang biasa anakku pakai mom dari expertcare, typenya yang physical sunscreen begitu",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+337,18120804de71183a_c1,threads,amaterasun versi murah emina juga murah.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+338,26375d8997398d61_c2,threads,velvet finish and non-comedogenic so di ma-cclog yung pores at no white cast din!,Non-Comedogenic / Aman Pori; No White Cast; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+339,d9bcc5108b325112_c6,threads,"tak sticky, takde white cast lightweight kat skin",Ringan / Lightweight; White Cast; Sticky / Lengket,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+340,b158a816b7e1540d_c2,x,kalau utk yang berminyak bs pakai yang hijau.,Berminyak / Greasy,Netral,Positif,Netral,Mayoritas (2/3),Netral
+341,fc320e62a4f08371_c1,threads,28/09/2026 anyone tau tak sunscreen ape yang sesuai dengan skin yang senang sunburn?,Sensasi Panas / Sunburn,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+342,f2829943ae3b4821_c1,x,wah ini packaging barunya glamazing ya kak.,Kemasan Tube / Botol,Positif,Netral,Positif,Mayoritas (2/3),Positif
+343,80b507f154cf478c_c3,threads,walaupun nanti berminyak karena menurutku semua sunscreen pasti akan berminyak.,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+344,c6132c55545c8155_c1,x,murah meriah mantul omg sunscreen.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+345,d4af65d98db4d7ba_c2,threads,suitable for all skin type dan tak ada clog pores tak sticky,Komedo / Pore Clogging; Sticky / Lengket,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+346,e241d772a68b23dd_c1,threads,shiseido lotion sunscreen.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+347,b90435f3418d02ef_c1,threads,"aku lagi pakai moisturizer local punya dari cleryl karena claim nya selain melembapkan, itung-itung bisa bantu merawat bekas jerawat dan dark spot.",Melembapkan / Hydrating; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+348,dd2160dc4725aac9_c5,threads,dan pstinya tiap beli nnti saat promo.,Harga Murah / Terjangkau,Positif,Positif,Netral,Mayoritas (2/3),Positif
+349,912e7a64ce59b103_c5,threads,no alcohol,Kandungan Alkohol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+350,1e5a12409899c476_c2,threads,"gaada white cast trus juga nyerahin mudarin bekas jerawat dan flek,",White Cast; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+351,f7842ef5ca52c96b_c1,threads,aku sudah coba banyak brand dan lagi2 balik ke wardah harganya affordable terus cocok.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+352,a745396bb19f3123_c1,x,ada white cast tidak kak.,White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+353,933e7cad27ca232e_c1,threads,17/07/2026 btw ternyata lagi promo cek sekarang dapat harga berapa mom's?,Harga Murah / Terjangkau,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+354,89d2a929f5f2f2d9_c1,x,coba pakai skin aqua yang tutup putih.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+355,ef88ecad3d9e93bc_c1,threads,"19/09/2026 labore, dipake lari, dipake umroh aman, tidak belang.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+356,089308556cb31951_c2,threads,kandungan humektannya seperti glycerin dan sodium hyaluronate juga mendukung hidrasi.,Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+357,6429d67c590502da_c1,threads,fix no debat jangan hybrid apalagi chemical sunscreen anak wajib pakai physical sunscreen sudah pada tau kan buibu?.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+358,3c3ae2e6fe515ad7_c5,threads,"paling i suka its easy to blend, cover my redness and tak nampak tebal mcm pakai foundation",Mudah Diblend / Diratakan; Iritasi / Kemerahan & Gatal; Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+359,83250550f9848909_c1,threads,"cobain ini kak, oily skin friendly dan cocok buat kulit yang rawan berjerawat.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+360,67f024ff52774913_c2,threads,serius auto glow up kulit kering no more.,Kulit Kering Ketarik / Mengelupas; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+361,58c04af9fdf6b32e_c1,threads,"bisa pakai atomy fresh sun lotion, kak.",Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+362,d738ae4adb036692_c2,threads,alhamdulillah hampir semua sunscreen yang anakku coba adalah physical sunscreen.,Tipe UV Filter,Positif,Positif,Netral,Mayoritas (2/3),Positif
+363,2a4fb67dcac4bb26_c3,threads,"4x uv filter, spf 50+ pa++++ ada kandungan phytocelltec nunatak + daisy flower extract yang bs mencerahkan, non comedogenic sekaligus anti aging!",Non-Comedogenic / Aman Pori; Tone-Up Effect; Tipe UV Filter; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+364,6567a8d15f498efa_c1,threads,12/08/2026 kak sunscreen oil control selain labore apa ya?,Matte Finish / Oil Control,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+365,456e9ddd2b440dae_c1,threads,yang ni pricey sikit.,Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+366,4840c3c207738fb5_c1,threads,kak kalau berminyak + mau dipake sebelum makeup yang paling banyak cocok tuh azarine hydrasoothe sunscreen gel kak produk lokal.,Soothing / Calming; Berminyak / Greasy; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+367,5ce76432c2e90956_c1,x,sunscreen yang tidak membuat white cast nih!,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+368,21e8655ddbfc9f46_c1,x,"cobain ini kak aku pakai ini, kulitku sensitif dan ini tidak buat abu-abu. cosrx. unitary. facetology.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+369,fbfc172816dab7a6_c1,threads,"skintific kak, yang spary dijamin makin boros sudah",Cepat Habis / Boros,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+370,9cdf684bc4a556fa_c1,threads,"kak cobain sunscreen nya pixy yang orange for dry skin itu sudah ada primernya, jadi tidak membuat makeup longsor.",Under-Makeup Friendly; Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+371,f987de65368a0cc6_c7,threads,alcohol-free,Kandungan Alkohol,Positif,Netral,Positif,Mayoritas (2/3),Positif
+372,e98c3087679f9532_c2,x,terus dia tuh finish nya velvet ya guys!,Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+373,aca5ee31db955f75_c2,threads,"aman dipake di atas makeup lanjut, makeup this cushion benar goat ya ampun flawless dan makin lama makin nempel di kulit dewy finish nya cakep banget sudah membuat keliatan glowing segar kayak kulit sudah sehat dari sananya.",Dewy / Glowing Finish; Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+374,03bf2e27074aa53c_c1,threads,25/07/2026 takde white cast sis.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+375,24c8ab8b999aea6b_c2,threads,"kalau oily anessa milk, kalau kering to normal anessa gel.",Tekstur Watery / Cair; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+376,7d003dcda41e2bb0_c2,threads,tapi aku tetap merasa gerah setelah pakai sunscreen itu.,Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+377,25f833b6c5120e85_c2,threads,serum sunscreen ternyaman yang pernah aku pakai.,Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+378,7edffce25fbb98ce_c2,x,"aku lebih suka pakai yang hijau ini daripada yang orange, karena memang yang hijau cocok untuk yang berjerawat.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+379,254112bdacb8cd85_c1,threads,amaterasun atau azarine kids yang tube putih?,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+380,477919c5c89d0ae8_c2,threads,terus body lotion sunscreen juga bole banget spill please. tia.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+381,39d88ee6f90b6d58_c2,threads,tidak white case tapi di kulit kenyal begitu.,White Cast; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+382,3d56894cd52b8cce_c1,threads,jujurly cape banget tidak sih nyari sunscreen yang tidak membuat wajah kliatan seperti abu-abu-abu-abu monyet atau kerasa greasy banget?,White Cast; Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+383,f233abd78b23ffa6_c3,threads,aku lagi coba wardah uv shield physical sunscreen serum spf50+ pa++++ yang menggunakan zinc oxide dengan tekstur ringan dan water-based formula,Tipe UV Filter; Ringan / Lightweight; SPF & PA Rating; Tekstur Serum,Netral,Positif,Positif,Mayoritas (2/3),Positif
+384,03148bc061a802da_c1,threads,baru tau produk azarin ada juga sunscreen spray nya makasih kak infonya.,Kemasan Spray / Mist,Positif,Netral,Positif,Mayoritas (2/3),Positif
+385,cac8f86ccc9c90fd_c2,x,"kalian yang mukanya mudah kusam pakai sunscreen ini solusinya,",Kusam / Oksidasi,Netral,Netral,Positif,Mayoritas (2/3),Netral
+386,0b54d54130ad4424_c1,threads,"guys sunscreen apa ya yang mantul buat kulit kering,",Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+387,eaffd799ee9905ec_c1,threads,"hi! try dari s secret sunscreen lightweight, blend well into skin.",Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+388,b3e89639f8aca772_c7,threads,jadi alasan nonton mahal sudah tidak bisa dipakai lagi nih beb,Harga Mahal / Overpriced,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+389,14cecd02ffa434d5_c1,threads,"sunscreen 05/10/2026 hai ka paling gong nih ka gunain avo shield daily sunscreen sudah 3in1 dalam 1 produk dapat melembabkan, mencerahkan bahkan melindungi kulit dari paparan sinar matahari semoga cocok kaka.",Melembapkan / Hydrating; Tone-Up Effect; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+390,75a86056aa506e40_c1,threads,14/08/2026 pembuat pure physical sunscreen juga?,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+391,6ead89061217e5b8_c3,x,trs tidak tipe yang membuat berminyak begitu.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+392,8d8162c6d6bf78b6_c2,threads,baru pakai 1 tube sudah mereda,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+393,6b0edf7c285bfec7_c3,threads,"malah ada efek tone up nya tapi tidak membuat abu,",White Cast; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+394,816f20d018adcdfb_c2,threads,maju mundur kak cobainnya takut abu-abu abu-abu haha.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+395,0d9c33ab0173af1d_c2,threads,s. shopee. co. id jual anessa perfect uv sunscreen skincare milk 20ml sunscreen / sunscreen / tabir surya kulit berminyak normal shopee indonesia.,Berminyak / Greasy; SPF & PA Rating; Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+396,681c86c2cbb17672_c3,threads,"trs aku curiganya gara serumnya, nah jadi aku balik mau step by step lgi, ini baru sampe toner 4hr, kira serumnya ku pakai apa tidak usah serum dok?",Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+397,12f38527b79162f3_c3,threads,"teksturnya super ringan, mudah di-blend ke kulit, dan tidak ninggalin rasa lengket atau greasy sama sekali.",Sticky / Lengket; Ringan / Lightweight; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+398,ac9efc93723361e6_c2,x,dia packaging baru dan upgraded formula rupanya.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+399,0c115012ff74b785_c1,threads,iya jerawat aku cuma benzolac.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+400,92501847004b025e_c2,x,"aku menemukan gr gr kkn, ps kkn keabisan sunscreen, cm ada indomaret yang deket lokasi jadi asal beli karena ada embel2 watery, dan benar dong!",Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+401,3a399decfda5ecf4_c2,threads,dia jenis hybrid sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+402,82b24907db1aef51_c3,threads,yang lain masih ada sih yang runny watery burst begitu,Tekstur Watery / Cair,Positif,Positif,Netral,Mayoritas (2/3),Positif
+403,3673a522a0ec5d63_c1,threads,"cleansing oil teratu face wash, toner, serum, moist bundle npure sunscreen dear me beauty",Tekstur Serum; Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+404,8717544a45b77248_c3,threads,s. shopee. co. id jual la roche posay - anthelios uvmune 400 sunscreen spf 50+ pa++++ - invisible fluid / oil control fluid / invisible mist / tinted fluid shopee indonesia.,Matte Finish / Oil Control; No White Cast; SPF & PA Rating; Tinted / Coverage; Kemasan Spray / Mist,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+405,9a990beeb00a2ab9_c1,x,dia punya chemical nya juga kok,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+406,13799d3b683e78d1_c1,threads,aku pakai ffy yang physical sunscreen kadang gantian sama wardah yang physical sunscreen ka.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+407,1909582357265be8_c1,threads,"17/08/2026 aku seneng banget kalau disuruh re-apply sunscreen 2-3 jam sekali, soalnya membuat sunscreen cepat habis, jadi aku bisa belanja n icip sunscreen brand lain lagi.",Cepat Habis / Boros; Reapply Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+408,eb8c81d24f6c9df2_c2,threads,"cocok di kulit aku yang berjerawat, berminyakan dan sensitif ini kak.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+409,bab9995464882504_c1,threads,"01/09/2026 aku tipe kulit yang berjerawat dan berminyak, pakai azarine menenangkan banget ka enak s. shopee. co. id jual best seller azarine all sunscreen series sunscreen nailoong edition kulit berjerawat kulit kering kulit normal shopee indonesia.",Kulit Kering Ketarik / Mengelupas; Soothing / Calming; Jerawatan / Breakout; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+410,e706bdc6532ea73d_c2,threads,boleh beli time live selalu dapat murah je dalam rm20+,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+411,3cc885456707a9ae_c5,threads,"ckup pke cream ini aj, sya tidak pke bedak lain lagi,",Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+412,3f2c3bc5a417fc0c_c3,threads,"tapi akhir2 ini sering white cast, gamau ngebland diwajahku.",White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+413,3419c1180b3858e9_c1,threads,yang kulitnya sensitive acne prone boleh cobain labore physical sunscreen.,Tipe UV Filter; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+414,61ce49b3829c1a3a_c2,threads,"tapi kayak tidak dapat apa, packaging plastiknya doang yang skzo.",Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+415,9b11a502014553d5_c2,threads,rekomendasiin sunscreen untuk anak kelas 1 sd yang hasilnya tidak white cast di wajah anak dong.,No White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+416,9d77a1338d434108_c2,threads,aku mudah beruntusan dan jerawat di jidat dan kulit aku dry.,Bruntusan / Fungal Acne; Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+417,542ff495cb429f62_c1,threads,"if oily skin, choose something like gel, watery or serum like.",Tekstur Watery / Cair; Tekstur Serum; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+418,445dc62868b0a1f0_c1,threads,biore uv sunscreen tube warna biru.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+419,64f51930549118dd_c2,threads,"trus finishingnya matte, no white cast, sudah begitu tidak membuat lengket juga.",Sticky / Lengket; No White Cast; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+420,75235f46452630ea_c4,threads,"dia kalau pakai yang physical spf 50 pasti muncul jerawat gede2 kak,",Jerawatan / Breakout; Tipe UV Filter; SPF & PA Rating,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+421,3ab0f5141996caca_c1,threads,03/04/2026 mukanya membuat abu-abu tidak kak?,White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+422,e3944384a71355fa_c2,threads,it helped keep my skin balanced without feeling greasy.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+423,21b01aa81c2c788f_c1,threads,"sejauh ini yang aku pakai cocok buat makeup unitary kak, teksturnya ringan cepat meresap ke kulit ngak membuat berminyak.",Ringan / Lightweight; Berminyak / Greasy; Mudah Meresap / Cepat Meresap; Under-Makeup Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+424,8a2f196868257b47_c1,threads,"round lab, centella, joseon.",Active Skincare Ingredients,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+425,c1a3e5af7fcefff3_c3,threads,"waktu kemarin dipakai buat wisuda nyaman banget, tidak membuat make up longsor seharian.",Nyaman di Kulit; Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+426,35d271b5d077ce5c_c5,threads,"yung sunscreen naman, hindi greasy sa akin at hindi riin madaling mag-hulas.",Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+427,d2192c936d5ce744_c1,threads,aku pakai ini sudah habis banyk tube sangking bagus.,Cepat Habis / Boros; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+428,5ad8ce8440fd6222_c10,threads,sudah lah wajah tgh oily berpeluh pun tak bercapuk tak cair love lah /.,Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+429,18035525fa003054_c1,threads,aku pakai itu yang tutup putih ada toneupnya jg soalnya.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+430,38be2846c0a21de4_c4,threads,loose powder.,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+431,7afe85de372a3220_c1,threads,09/04/2026 pembuat tapi lrp lumayan pricey tidak sih kak?,Harga Mahal / Overpriced,Negatif,Netral,Negatif,Mayoritas (2/3),Negatif
+432,ad233032e54ae43f_c2,threads,kita physical sunscreen punya efek melindungi dari sinar uv dan mencerahkan kulit.,Tipe UV Filter; Tone-Up Effect; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+433,da1aa1e558b5e2f3_c2,x,kalau spf besar tidak cocok wajah gua.,Isi Hemat / Awet & Ukuran Besar,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+434,b56765e011b679a9_c3,threads,eto ung mga natry ko na can lessen the oiliness of my face and di ako nag-breakout.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+435,d2f737409e563e70_c3,x,tidak perlu pakai cushion atau foundation lagi karena imperfections kulit sudah tersamarkan.,Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+436,ed0b9eafe6600ff4_c1,threads,kak gercep nih ponds ada produk sunscreen baru lagi promo.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+437,389d0fa44b8ef603_c1,threads,"25/09/2026 aku pakai sunscreen yang ada moisturizer nya ini kak, tekstur gel ringan tidak white cast praktis",No White Cast; Tekstur Gel; Travel Friendly / Praktis; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+438,2e9ea541329f761f_c1,threads,sunscreen yang hybrid kak.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+439,dfcd0347e37c1eb7_c3,threads,aku suka efeknya tuh glow tapi masih aman banget di aku yang oily mukanya tidak jadi kayak kilang minyak.,Berminyak / Greasy; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+440,a1bda1163b6a9f8b_c3,threads,sedikit lembab dan tidak oily.,Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+441,fa80361cecaa5fb8_c3,threads,sunscreen nya ec termasuk physical sunscreen dan spfnya sudah 50++.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+442,b49724af49be1474_c2,threads,sudah ada tone up + moisturizer nya.,Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+443,8869d59b60800e59_c2,x,"coba azarine hydrasoothe, ini gel-based chemical sunscreen jadi tidak membuat kusam dan tetep ringan di oily skin. 6-1fp1l/.",Tipe UV Filter; Kusam / Oksidasi; Soothing / Calming; Ringan / Lightweight; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+444,026546c77b1c2de2_c1,threads,aku mixing dong. sunscreen + foundie andalan voila tinted sunscreen.,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+445,b700fc693d1c7ca0_c1,threads,"19/09/2026 pembuat yakan mana makin mahal juga,",Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+446,e101c6b9bdc298d4_c1,threads,"14/09/2026 kemarin pas yoga outdoor aku pakai moisturizer ini sebelum sunscreen kondisi kulit waktu olahraga cuma pakai sunscreen, bedak tabur tipis-tipis sama liptint aja, karena sudah tahu bakal keringetan ini review dari aku. / populer lihat aktivitas balas ke destriwns.",Sweatproof / Tahan Keringat,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+447,4a7ac239fbf2beb1_c1,threads,sunscreen andalan yang tidak membuat makeup geser atau pilling!,Pilling / Peeling; Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+448,8e662efabc2f3e69_c2,threads,yang benar melindungi dari matahari dan tidak membuat belang.,SPF & PA Rating; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+449,a5fd10e5e11a0533_c2,threads,"jadi 13.15 aku pakai, 13.45 berangkat, pulang sampe rumah 14.30. itu sudah belang.",White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+450,b456d3aefa6305dd_c5,threads,sunscreen thepastelsshop invisible lightweigh no white cast.,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+451,314aff50cb0c016f_c1,x,flawless banget kak nis,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+452,8f7ea3acf27f4de9_c2,threads,di jamin bagus banget nih ka kenalan sama avo shield daily sunscreen sudah spf 50 pa++++ no white cast cepat banget meresap ada kandungan dari avocado chamomile extract tipe hybrid sunscreen aman untuk segala tipe jenis kulit.,Tipe UV Filter; No White Cast; Mudah Meresap / Cepat Meresap; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+453,55c10f10a1179cd0_c1,x,paling suka physical sunscreen ka tidak mudah ilang,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+454,287591d983d424a4_c1,x,glow be jyujyur ok bingitz.,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+455,901ef9b0da83aaed_c3,threads,and sangat hydrating on my face,Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+456,c52e3ce2ad03ff94_c1,threads,"benar looh, aku pernah banget pakai sunscreen yang perih di mata.",Perih di Mata / Eye Stinging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+457,e3c7dbcdec74cd21_c4,threads,untuk dry skin? ada sunscreen khas yang ada probiotics / populer lihat aktivitas balas ke alyn ahamad.,Active Skincare Ingredients; Kulit Kering Ketarik / Mengelupas,Positif,Positif,Netral,Mayoritas (2/3),Positif
+458,98dd125bdee7a5db_c6,threads,packaging juga bagian dari strategi jualan.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+459,0ecd680e036a3551_c1,threads,acne-prone skin bukan bermaksud kena skip sunscreen tau,Jerawatan / Breakout,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+460,823e133b975f5edc_c1,threads,14/08/2026 orbis kak yang pink atau anessa yang day serum.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+461,e39b17249d88f421_c1,threads,30/09/2026 gue pribadi rasa yang worth banget secara harga kualitas itu sunscreen yang hasilnya sealep dan tidak putih.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+462,b0bff436bf776d34_c1,x,walah sih ukuran besar mah sudah ak stock banyak.,Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+463,d58f1482610138af_c3,threads,tapi kulit malah makin kusam atau berjerawat?,Jerawatan / Breakout; Kusam / Oksidasi,Netral,Negatif,Netral,Mayoritas (2/3),Netral
+464,3afd5dab5d093177_c1,x,aku pakai biore yang aqua rich watery essence.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+465,1de3b3c4fa2d6dca_c1,threads,"best ever this sunscreen, takder white cast, tak stiky n yang penting mesra poket ko.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+466,8df2e1afec876716_c3,threads,padahal sama-sama physical sunscreen.,Tipe UV Filter,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+467,d256548fcd8ba0d2_c2,threads,"dia chemical sunscreen yaa, cepat meresap, kasih glow tapi tidak jadi bola disco, tidak white cast, no fragrance, alcohol-free, ramah kulit sensitif aplg kalau kamu mudah iritasi.",Tipe UV Filter; No White Cast; Iritasi / Kemerahan & Gatal; Mudah Meresap / Cepat Meresap; Kandungan Alkohol; Kandungan Parfum / Fragrance; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+468,3e7a44dc37546285_c3,threads,"tapi sebagai orang yang hampir tiap hari naik motor, akhirnya aku ngerti kenapa anessa botol emas ini punya fans garis keras.",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+469,1fa9d8271fd0b9e5_c1,threads,ringan untuk sensitive skin.,Iritasi / Kemerahan & Gatal; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+470,78855e3a467af7dd_c1,threads,"belum pernah kak, yang airy smooth atau acne calming?",Soothing / Calming; Matte Finish / Oil Control,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+471,e958edfc41c0b020_c2,threads,"awalnya ragu karena takut greasy, tapi pas dipakai, kulitku berasa lembut banget dan tidak ada white cast sama sekali",No White Cast; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+472,5ba6ceadf7bdeba6_c3,threads,titanium dioxide uv protection.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+473,4c8c3f92271eee4c_c3,threads,bagus buat atasi beruntusan,Bruntusan / Fungal Acne,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+474,fd0eda9250b09606_c1,threads,"pernah pakai biore aqua rich, jadi kilang minyak",Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+475,64d62a513bc3097f_c1,threads,sama banget kayak aku kukit kombi berminyak di t zone,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+476,779db7c4766e018b_c5,threads,kalau 2 lainnya creamy berat.,Tekstur Creamy / Lotion; Berat / Dempul,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+477,4a5bf7c60157f7b5_c3,x,pdhl aku mudah berminyak dan keringetan tapi tidak selengket sunscreen lain kalau lagi keringetan,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+478,299b7ec5a159b95b_c2,x,"kalau wajah berminyak jngan pakai spf terlalu tinggi buat daily, max 45 aja.",Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+479,5e82cf2ed0da7e8a_c5,threads,wajah pun tak rasa berminyak tak kering even pakai seharian.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+480,4090c1258e480c61_c1,threads,guna tinted sunscreen je auto nampak bersiap.,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+481,063c8a32260a8a6f_c2,threads,ini rekomendasi dokterku karena katanya kalau kulit berminyak lebih cocok pakai yang gel.,Berminyak / Greasy; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+482,1a3c4aec6d600c5c_c1,threads,calling threads affiliator ada yang mau lip sunscreen dari carasun?,Kemasan Stick / Roll On,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+483,b347aa91a005458e_c2,x,padahal termasuk physical.,Tipe UV Filter,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+484,27503d5ed2ed5703_c3,threads,biasanya aku tambahin cream blush wardah.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+485,528eb3e99757819b_c2,threads,bedain mana waterproof mana yang non waterproof itu dari mananya,Waterproof / Tahan Air,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+486,5a177401106f0465_c1,threads,kk ada beruntusan sama close comedo tidak?,Komedo / Pore Clogging; Bruntusan / Fungal Acne,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+487,eab3d35899ecc62d_c1,threads,"kak pakai moisturizer somethinc calm down dulu, dia tidak berat, lengket, kayak air aja dan dia membuat calm down jerawat aku.",Ringan / Lightweight; Tekstur Watery / Cair; Sticky / Lengket; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+488,d25941fdd4f147c6_c1,threads,skinaqua yang tutup putih kak.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+489,815009511f840326_c1,x,aku pakai skin aqua tutup putih kak.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+490,f256f62c638689c2_c3,threads,tapi tidak berasa berat di wajah,Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+491,f85c93b5fd6e992f_c2,threads,"lumayan agak pricey sih,",Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+492,7f92ce55db8cf44f_c3,threads,harganya juga under 30k,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+493,598607dae7288e3e_c1,threads,03/09/2026 formulasi ini ada di wardah uv shield airy smooth sunscreen serum spf 50 pa ukuran 40ml.,Tekstur Serum; Matte Finish / Oil Control; SPF & PA Rating,Positif,Netral,Netral,Mayoritas (2/3),Netral
+494,64fbb277f263a98a_c2,threads,gaada white cast,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+495,9e6fa071e55563c8_c1,threads,"relate mom, aku juga kulit mudah berjerawat",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+496,f54dac7657e26d7d_c1,threads,"iseng beli sun serum merk innisfree di sociolla ternyata sebaguss itu dipake ringan banget, bakal repeat order pokona.",Ringan / Lightweight; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+497,f559f43adb0b8797_c1,x,ak awalnya pakw wardah yang physical,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+498,35008b51ad2487c0_c1,threads,"10/04/2026 nih guys dikasih tahu kenapa tiap pakai sunscreen kadang keliatan kusam terimakasih dok, sudah spill sunscreen anti kusam wajah bakal jadi auto glowing nih /.",Kusam / Oksidasi; Dewy / Glowing Finish,Positif,Netral,Positif,Mayoritas (2/3),Positif
+499,1a3c0f882808efa8_c2,threads,"cara pakai viva whitening simpel serum + moist + day cream+ totol whitening cream, pagi lanjut sunscreen.",Travel Friendly / Praktis; Tekstur Creamy / Lotion; Tekstur Serum; Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+500,18da4faf764dd7ad_c3,threads,lgi otw beli tube ke2.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+501,21031fe1aa5129e6_c4,x,kdg kalau lagi berjerawat pakai yang ijonya khusus acne.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+502,122dff34aa2b1905_c4,threads,"if u have dry skin to normal skin like me, blh try tau",Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+503,cfd7e35aed8edc88_c2,threads,too greasy di kulit aku,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+504,087a71167107c0d9_c2,threads,"gusto ko 'to kasi bukod sa lightweight, powder finish din siya.",Ringan / Lightweight; Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+505,5af350506f9c9f86_c1,threads,sunscreen 20/09/2026 hai ka moist+sunscreen dalam 1 produk nih ka tidak hanya menjaga dari paparan sinar matahari dapat melembabkan mencerahkan juga tanpa white cast sudah spf 50 pa++++ cobain avo shield daily sunscreen semoga cocok kaka.,No White Cast; Melembapkan / Hydrating; Tone-Up Effect; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+506,6c61bc797049ec16_c1,threads,ada rekomendasi physical sunscreen tapi yang tidak white-cast?,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+507,cf6417bc1e2467f4_c2,threads,mantul sarintul harga agak mahal tapi isi banyak,Isi Hemat / Awet & Ukuran Besar; Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+508,7c6bd0e8e4ef7db6_c1,x,glycore ini kalau untuk dikulit oily sensitif yang ada jerawat kecil2nya aman tidak sih?,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+509,b61235865311e1c0_c1,threads,luxe organix ung stick.,Kemasan Stick / Roll On,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+510,7f98f217c018f85d_c3,threads,paling best sebab takde white cast kurangkn kulit kusam.,White Cast; Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+511,440d9c7095a4d1f4_c3,threads,"jadi setelah treatmen itu jerawat berangsur reda, sekarang mulus banget.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+512,e922463dff5d9ffb_c2,x,tapi sangat works di aku kalau lagi ada jerawat.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+513,0c5419a70cef650e_c8,threads,use cleansing milk or micellar water.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+514,be41836b3b16d65c_c1,threads,"aku ake hamasui, dulu aku tipe orang yang pakai sunscreen berjerawat",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+515,323175fb144861d9_c2,threads,valid sih kecuali punya sunscreen spray.,Kemasan Spray / Mist,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+516,12e65972cd69f4fd_c1,threads,skin1004 yang hyalu-cica sumpah lembap pwooll.,Melembapkan / Hydrating; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+517,ce8a7c656daf0068_c1,x,"anessa tu mantap tidak buat gosong n tidak lengket, tidak buat efek kebakar.",Tidak Lengket; Sensasi Panas / Sunburn,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+518,24e6121ec12462db_c1,x,"unitary kak, physical sunscreen.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+519,5cf9853ed242f0b5_c4,threads,"finish jenis velvet, jadi wajah nampak lebih smooth kurang berkilat.",Mudah Diblend / Diratakan; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+520,e02c77db941a7137_c3,threads,"i hope ma improve yung packaging, kase sayang e.",Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+521,c964c2aca881ebcd_c5,x,no perfume no alcohol lagi,Kandungan Alkohol; Kandungan Parfum / Fragrance,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+522,480001c216f1dfd5_c1,x,ada niacinamide nya dan di aku ngaruh kok membuat lebih cerah.,Active Skincare Ingredients; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+523,c968e0e9d7f557f5_c1,x,wardah karena ringan dan tidak membuat gerah.,Efek Gerah / Sumuk; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+524,8f80d686df40db90_c3,threads,"tapi benar enak dipakai kak, mudah diblend, tidak membuat sumuk.",Mudah Diblend / Diratakan; Efek Gerah / Sumuk; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+525,83ce40fbfb7ef00b_c2,threads,"tapi besok nya kayak ganti kulit karena licin glow, aku beli ulang 4 kali keknya salicylid acid for skin sake yang toner sudah pakai dengan csm method dan tidak cekat cekit kayak lactid",Berminyak / Greasy; Sensasi Panas / Sunburn; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+526,3c929455f1e3d830_c1,x,ini beib kalau mau cari physical sunscreen juga.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+527,7264462e60ad7b40_c2,threads,oily + acne-prone + tinted + spf is basically a beauty product job interview with 47 requirements.,Jerawatan / Breakout; Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+528,d626dbbc7ed28a98_c1,threads,beauty of joseon yang rice glow kaa.,Dewy / Glowing Finish; Active Skincare Ingredients,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+529,a706e5e3b9f5a27f_c4,threads,tidak glossy di wajah berminyak dan acne prone mcm aku.,Berminyak / Greasy; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+530,7f1281cf46cfe74a_c8,x,tidak peeling pas pakai make up!,Pilling / Peeling,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+531,c0573d77849b5d7d_c2,threads,"berawal dari salah beli, akhirnya aku pakai ke badan, dulu bagian punggung aku banyak banget keluar jerawat kecil, karena cuaca panas, keringat parah,",Jerawatan / Breakout; Travel Friendly / Praktis,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+532,31c17142952cb6c2_c2,threads,tapi tak buat pori tersumbat waktu jerebu macam ni.,Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+533,c62dbb4590a41f33_c8,threads,+ aman untuk kulit sensitif dan berjerawat.,Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+534,23e1233e0217716f_c1,threads,"26/08/2026 coba dari from this island kak, no fragrance, no alkohol.",Kandungan Parfum / Fragrance; Kandungan Alkohol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+535,5aeb17c5a68b3064_c1,x,aku suka deh tidak begitu membuat berminyak,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+536,23ac3d358c37812b_c11,threads,"ini jerawatku sudah kecil, merah.",Iritasi / Kemerahan & Gatal; Travel Friendly / Praktis,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+537,cf0a5c70cedefe0d_c1,threads,"cobain dari sini dong kak pastinya cocok buat kulit berminyak, tutup pori2 dan finished nya cakep poll.",Berminyak / Greasy; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+538,d49e7c12243d6298_c6,threads,- gatal di wajah.,Iritasi / Kemerahan & Gatal,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+539,56183ef8f81fff73_c2,threads,dia ini teksturnya ringan no white cast juga dan aman buat semua jenis kulit terutama buat kulit sensitif dan berjerawat karena ada kandungan centella nya,Ringan / Lightweight; Iritasi / Kemerahan & Gatal; No White Cast; Jerawatan / Breakout; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+540,f4a630fcb21e1bdc_c3,threads,"sama-sama 100% physical sunscreen, dan board spectrum juga.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+541,2bdc7328ca40f857_c1,threads,"hai ka dry to acne skin cobain pakai avo shield daily sunscreen nih ada kandungan dari avocado, chamomile extract juga tanpa white cast ya aman untuk kulit sensitif karena sudah termasuk hybrid sunscreen ya semoga cocok kaka.",Iritasi / Kemerahan & Gatal; No White Cast; Tipe UV Filter; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+542,7bc0083de23c3d6e_c2,threads,"pertama kali coba sunscreen ini langsung jatuh cinta sama hasilnya yang membuat lembab + cerah, teksturnya super ringan dan mudah meresap begitu ke kulit jadi aman banget dipake siang-siang bolong.",Melembapkan / Hydrating; Mudah Meresap / Cepat Meresap; Ringan / Lightweight; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+543,f8762bd0bc886075_c3,x,yang biasanya mudah merah juga jadi lebih kalem,Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+544,86cbc4e62af810a6_c1,x,ini my fav sunscreen gweh buat kategori murah meriah mantap.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+545,91022c95510dcdb2_c3,threads,ini bukti entah sudah berapa botol aku beli ulang.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+546,33f768946651c2b4_c1,threads,hai ka no white cast sama sekali cepat meresap juga nih tipe yang hybrid sunscreen sudah spf 50 pa++++,Tipe UV Filter; Mudah Meresap / Cepat Meresap; No White Cast; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+547,c233f82abd9227b6_c4,threads,"luf yang kulitnya mudah tidak nyaman kalau sunscreen berat, sini deh.",Nyaman di Kulit; Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+548,1aa1a4a29daa92fc_c1,threads,tinted sunscreen brand apa yang best?,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+549,a15ddb83aba0e96b_c2,threads,tapi sampe skrg keterusan pakai sampe mau habis bentuknya stick,Kemasan Stick / Roll On,Netral,Positif,Netral,Mayoritas (2/3),Netral
+550,e41661ae216fce2c_c1,threads,botol kw 4 wkwk.,Kemasan Tube / Botol,Positif,Positif,Negatif,Mayoritas (2/3),Positif
+551,a6754df5619e197d_c2,threads,tapi akhirnya teracuni juga beli powder foundation wardah lightening ini.,Kemasan Cushion / Compact,Netral,Positif,Netral,Mayoritas (2/3),Netral
+552,b8b1839be4f5be1d_c7,threads,tapi aku kurang suka kalau dalam bentuk lotion kayak begini.,Tekstur Creamy / Lotion,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+553,e48abd915dc503a4_c10,threads,harganya juga masih affordable.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+554,97ca7fc51a2eb0dd_c2,threads,tak clogged pores juga.,Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+555,8f70aecb02cd4aa7_c3,threads,yap tumbuh jerawat segaban gaban pdhl awalnya cuman closed komedo.,Jerawatan / Breakout; Komedo / Pore Clogging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+556,848e2fd3b61cada6_c1,threads,sunscreen 02/10/2026 hai ka tidak cepat luntur walau keringat,Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+557,ac663247930a50d8_c1,threads,"aku punya rekomendasi sunscreen tinted yang finishingnya smooth, ringan tidak membuat wajah sumuk kak.",Ringan / Lightweight; Mudah Diblend / Diratakan; Tinted / Coverage; Efek Gerah / Sumuk,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+558,3a46dc877584b202_c1,threads,ini banyak banget ya yang rekomendasi. kalau di pakai greasy tidak kak?,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+559,dbb36f248c1b6dea_c2,threads,tapi kalau ini dipake buat sawo mateng pasti white cast.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+560,8358bef84fa6d265_c1,threads,kombinasi bahan aktif yang pas sangat membantu menjaga kondisi kulit berminyak.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+561,997816c8c8e47566_c3,threads,ini oriflame matte tidak after keringnya?,Matte Finish / Oil Control,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+562,bdd28ed286705c72_c3,threads,dan gustong-gusto na powder finish siya.,Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+563,7f4b314c58078f67_c2,x,even i've been using this product of theirs from 2024 - now because it's the most skin-friendly for my sensitive acne-prone skin.,Soothing / Calming; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+564,00616dd47aa9c29c_c3,threads,satu-satunya physical sunscreen full zinc oxide tanpa campuran titanium oxide.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+565,272edf37c8c3f49d_c3,threads,"tanpa parabens, tanpa pthalates, pewarna sintetis ato parfum.",Kandungan Parfum / Fragrance,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+566,713803a00b344ac0_c2,threads,di aku kurang cocok karena type skinku oily dan acne prone cocoknya yang ijo.,Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+567,1e9da650cd788209_c1,threads,kiehls better serum uv sunscreen.,Tekstur Serum,Netral,Positif,Positif,Mayoritas (2/3),Positif
+568,b50d7dbee5bee92c_c1,x,"sunscreen dari zaman kuliah, enak tidak berat di wajah, isi lumayan banyak, tinggal sesuaikan sama jenis kulit kaka aja.",Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+569,b8aaa3e7597f554f_c2,threads,"serum nya dari wardah pdrn ya kak,",Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+570,b3a62edaf145f3b4_c7,threads,saran lain merk lokal pakai amaterasun kak yang physical itu reef safe tahan lama banting tidak luntur2 dibawa ke air,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+571,c90cee2a4db1e2c5_c1,threads,"ini kak tidak membuat mata perih,",Perih di Mata / Eye Stinging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+572,eff18ff3c2717a63_c1,x,aku combi make skin aqua tutup putih,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+573,9b1b716d2b7b380c_c1,threads,"masi banyak produk lokal yang multifungsi begitu kok kak, contohnya kalau buat badan bisa pakai body serum jiera yang peach peach itu.",Tekstur Serum,Netral,Positif,Positif,Mayoritas (2/3),Positif
+574,e6a8e2f2efc2dc43_c1,x,"menurutku kalau acne prone, lebih baik ke merk yang khusus acne sih.",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+575,e5a610c850b99e05_c1,threads,20/05/2026 amaterasun kak buat reapply pakai skintific yang spray s. shopee. co. id jual skintific all day light sunscreen mist spf 50 pa++++ 120ml sunscreen spray wajah tubuh perlindungan uva uvb cocok untuk kulit berminyak semua jenis kulit sunscreen praktis untuk traveling aktivitas outdoor mencerahkan.,Berminyak / Greasy; Kemasan Spray / Mist; SPF & PA Rating; Tone-Up Effect; Sweatproof / Tahan Keringat; Reapply Friendly; Travel Friendly / Praktis; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+576,50280be452729648_c3,threads,kbtulan sekali aku breakout dan dari 2020 pakai ini.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+577,b47bfa7c259a0038_c1,threads,hm. try carik yang ada serum formulated.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+578,c8b6bc92425879f7_c2,threads,dan menurutku sunscreen wardah worth it.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+579,4fc79a17ac02a07c_c3,threads,safe utk sensitive acne prone skin,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+580,1004ffb43b5d2d55_c1,threads,waterproof tidak kak.,Waterproof / Tahan Air,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+581,4366edd9e51efa41_c1,threads,"pas gw pamer, gw anti pakai sunscreen tiap keluar rumah karena membuat wajah gw abu-abu-abu-abu kayak donat gula dan berminyak seharian",Berminyak / Greasy; White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+582,6dbfa9cd6c2be8be_c3,threads,kalian pakai lotion yang ada spf nya tidak untuk sehari-hari?,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+583,5a978549daae368d_c3,threads,"tapi bila baca pasal intoxification thru ingesting titanium dioxide in most lip creams and lipsticks, termenung kejap.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+584,c1f7df2ef8e08f4d_c2,threads,kdng sunburn jadi harus kenceng sana sunscreen,Sensasi Panas / Sunburn,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+585,b9b63525f1db37cf_c2,threads,i guna isntree hyaluronic acid watery sun gel sebab kulit i oily acne-prone.,Active Skincare Ingredients; Jerawatan / Breakout; Tekstur Watery / Cair; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+586,50761386ae0bfe00_c1,threads,"halo kak, kayanya kk cocok deh pakai moist by viva ini.",Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+587,a022cb3fe7b17868_c1,x,"kalau nyari yang tidak cuma ringan dan lembab tapi juga sat set tidak perlu pakai cushion lagi,",Kemasan Cushion / Compact; Travel Friendly / Praktis; Ringan / Lightweight; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+588,d6acb32045dce9ff_c2,threads,yang gacor dan mahal gapapa deh.,Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+589,da417b43e46c0c83_c2,threads,"tinggal oles aja, perlindungan spf 50+ pa++++ dapat, complexion lebih even juga dapat, literally sunscreen + makeup in one.",SPF & PA Rating; Higienis; Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+590,f98d9732e6c8864c_c1,threads,02/09/2026 try 4 in 1 wonder cream from fazura skincare.,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+591,17804b85e3744124_c1,threads,kulit berjerawat/sensitif skin1004 - pilihan paling best utk kulit berjerawat sensitif sb die ada cica dan ha.,Jerawatan / Breakout; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+592,e3578ca2b0780768_c4,threads,kalau keringetan or berminyak juga tidak lebay2 banget,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+593,be7dfabd9b804008_c1,threads,ini ka tidak membuat kusem dan berminyak,Berminyak / Greasy; Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+594,606c0809b177a53e_c1,threads,"kak trust me pakai wardah spf 35 yang ijo mantul banget asli, aku sudah habis bertube tube bahkan. pakai yang 35 soalnya katanya kalau acne pakai yang spf rendah dulu. sama dari spk ku juga disaranin itu kak,",Cepat Habis / Boros; SPF & PA Rating; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+595,ba6620de7f7e5233_c2,threads,"cocok buat kulit normal sensitif dan teskturnya juga ringan di wajah tidak membuat breakout karena aku juga pke ini s. shopee. co. id jual amaterasun physical sunscreen spf 50+ pa++++ real spf certified - mineral sunscreen wajah untuk sensitive skin, almost no white cast, waterproof, non comedogenic, calming hydrating shopee indonesia.",Tipe UV Filter; Ringan / Lightweight; Non-Comedogenic / Aman Pori; Iritasi / Kemerahan & Gatal; No White Cast; Waterproof / Tahan Air; Melembapkan / Hydrating; Jerawatan / Breakout; Soothing / Calming; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+596,5774d9dc669a2daf_c2,threads,tidak white cast,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+597,3deec5f7f41fd701_c1,x,aku pakai ini yang sudah ada tinted nya.,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+598,487e90dd6bfc089a_c1,threads,ka pakai ini kulit kamu jadi kusam.,Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+599,4b4f7fa5cf196116_c2,threads,tapi kadang gua skil serum sih karena males nunggu keringnya wkwkwk.,Tekstur Serum,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+600,d1b45de62e7bc5cf_c1,x,sejauh ini yang paling nyaman yang pernah kupake amaterasun serum sunscreen,Tekstur Serum; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+601,5b8e5c0301cc7db7_c1,threads,"wah masui list buat dicoba. baru aja searching, harganya lebih mahal dibanding biore lainnya ya. tapi harga memang tidak boong ya kk.",Harga Mahal / Overpriced,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+602,8d6e52b598915c8a_c1,threads,loose powder tergong yang pernah aku coba.,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+603,6c5aa490c98f6182_c3,threads,tidak membuat kulit kusam,Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+604,4ead7f879a5c88a6_c1,threads,"dulu mukaku berminyak parah ka, sudah nyobain sunscreen viral tapi malah tambah berminyak,",Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+605,b0171d443bb37502_c3,x,cuma kalau mantai saran aku pakai yang milk kalau beli di official store biasanya bonus milk kecil.,Travel Friendly / Praktis; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+606,2abf24c9f17001f9_c1,threads,kak type kulit aku combi trs berkomedo juga pakai sunscreen centella.,Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+607,14b8729915e864de_c2,x,busa super melimpah terus lembut banget benar kaya awan deh tapi teksturnya tidak membuat ketarik kok.,Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+608,68f027565069f9e3_c5,threads,"dari puber sampai 1 bulan lalu, tidak pernah berjerawat.",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+609,81a84dc100ff45c0_c1,x,"aku pakai glamazing sunmazing aa yang cocok buat jenis kulit acne, sensitif dan berminyak.",Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+610,e3fdd833898ad4c0_c2,threads,double cleansing fw toner sudah merangkap moist,Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+611,b3e89639f8aca772_c4,threads,"tenang, ada promo cgv spesial hari jum'at rp55.000 / 2 tiket",Harga Murah / Terjangkau,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+612,d0ac346e7f73d843_c3,threads,"terus masih minim banget ilmu per-skincare-an ini, beli micellar water asal karena kirain semua sama aja, dan boro boro pakai serum deh ngerasa tidak penting!",Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+613,9091f87cd0e86a89_c1,threads,01/09/2026 ini kak ringan banget kok,Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+614,b2f910cbf20f16b2_c2,threads,sudah try d alba tinted sunscreen tapi wajah i break out after pakai d alba.,Tinted / Coverage,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+615,47601718dd0826bf_c1,threads,check skintific matte serum sunscreen po!,Tekstur Serum; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+616,98665619c0ef834a_c2,threads,"suka banget karena ini tidak buat white cast, mudah diblend, cepat meresap jadi tidak ngangu makeup sama sekali, tidak buat oily dan mata perih, kulit ku sensitif dan so far aku pakai aman banget jadi worth it to try.",Mudah Meresap / Cepat Meresap; Mudah Diblend / Diratakan; White Cast; Perih di Mata / Eye Stinging; Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+617,a4482abcb337fb54_c2,x,pokoknya step ini untuk liquid make up ya.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+618,744ee2ff98ee87c2_c2,threads,nama asli physical/mineral sunscreen adalah inorganic sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+619,48d0d71c6c145abc_c3,threads,"yang beli sunscreen mahal dari luar negeri, tapi tidak cocok sama cuaca indonesia yang panas dan lembap.",Melembapkan / Hydrating; Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+620,24c173eb8ef56b94_c2,x,padahal aku baru pakai satu botol.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+621,de35cd8eb5b01082_c2,threads,"cuma bisa pakai ini s. shopee. co. id jual skin1004 madagascar centella air-fit suncream light spf30 pa+++ 50ml ringan, cocok untuk aktivitas sehari-hari shopee indonesia.",Active Skincare Ingredients; Ringan / Lightweight; SPF & PA Rating; Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+622,4e17ce2fa359800e_c4,threads,tapi ternyata yang ungu ini nyaman banget di kulitku.,Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+623,55a3631ae54c14ad_c1,threads,"amaterasun, labore, semua physical yah.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+624,081cb26b0dcb966f_c1,x,ini packaging baru yaa ka.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+625,11e4aa5a05a04435_c2,threads,"karena sunscreen yang bagus bukan hanya soal proteksi, tapi juga apakah kita nyaman memakainya setiap hari.",Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+626,9be0248dd92ff4da_c2,x,ada tone up nya tapi tidak membuat abu,White Cast; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+627,65f2beb1c97ba2a7_c1,threads,"aku pernah pakai dari wardah kak, super melembabkan mrm jadi cocok banget buat acne pronee.",Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+628,0ebc57137ac95f03_c1,x,wajah aku berminyak dan acne prone skin cocok banget make ini sudah setaunan,Jerawatan / Breakout; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+629,472ce3312686dfe0_c1,threads,kak maaf kalau obat totol jerawat yang membuat cepat kempes yang rekomendasi apa ya kak lagi nyut nyutan di hidung satu makai banyak kak.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+630,7fa2f714a292045e_c1,threads,hyaluronic acid tinted blurring matte sunscreen ng smoochkins ate ko super legit ng oil control must have talaga for oily skin.,Active Skincare Ingredients; Matte Finish / Oil Control; Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+631,00e95bf697b2591e_c2,threads,the serum helps control excess oil while keeping the skin hydrated,Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+632,ac2c0739b0eab1bb_c4,threads,trial beberapa brand ditolak sama dia katanya pas siang luntur putih.,Luntur / Meleleh,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+633,4900799ca90e79ab_c5,threads,tetep pakai aja ka meski ada jerawat malah jgn sampe skip suncreen makin lama ntar sembuhnya.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+634,073a641ad1ade52f_c2,threads,tapi sgt amat worth to try!,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+635,4559fafcd54dba37_c1,threads,"hi boleh try youth skincare tak clog pores sbb non comodogenic, 100% vegan utk sihatkan kulit.",Komedo / Pore Clogging; Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+636,b780a26266d3483b_c2,x,gel to water formula dan velvet finish yang mudah diratain.,Mudah Diblend / Diratakan; Matte Finish / Oil Control; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+637,56803ba3282ae898_c1,threads,saya pakai tavi kak sudah 5 bulan nyaman banget ke kulitnya.,Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+638,6275244428714883_c4,threads,i tak tau enough tak utk pair dengan adapalene since unat jerawat tu dari cakap kena pakai moisturiser utk barrier.,Jerawatan / Breakout; Active Skincare Ingredients,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+639,6c5f182f10cb40a3_c2,threads,cybright tidak niacinamide combo maut buat meratakan warna kulit meredakan flek/kusam.,Active Skincare Ingredients; Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+640,06b1843eeafa93a9_c1,x,"akh pakai ini bub yang ungu, white cast parah huhu.",White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+641,a838d4584de1fab1_c1,threads,"skin1004 sun serum ginagamit ko 3yrs na, di na ko nagpalit ng sunscreen kasi jan ako nahiyang.",Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+642,a4bb0430f841d1a8_c1,threads,26/09/2026 cobain yang ini kak s. shopee. co. id jual wardah sunscreen uv shield acne calming sunscreen moisturizer spf 35 pa - wajah meredakan jerawat ringan mudah meresap calming and repair boosting sunscreen wajah glowing bpom - skincare shopee indonesia.,Mudah Meresap / Cepat Meresap; Soothing / Calming; Dewy / Glowing Finish; Jerawatan / Breakout; Ringan / Lightweight; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+643,4482528f2d9033be_c1,threads,"aku pakai ini kak, membuat kulit lembab, tidak kusam, dan glowing pluss tidak perih di mata.",Perih di Mata / Eye Stinging; Kusam / Oksidasi; Dewy / Glowing Finish; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+644,bfe4af0ab4dac6a6_c2,threads,"beauty of joseon rice + probiotics make p rem, membuat glowing dan extra moist 3w clinic collagen skin1004 madagascar serum sunscreen /.",Tekstur Serum; Dewy / Glowing Finish; Active Skincare Ingredients; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+645,e170ea31564b66c0_c1,threads,wardah tinted sunscreen sudah beli ulang berkali kali,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+646,11dfa398f366e60d_c1,threads,pakai physical sunscreen kak.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+647,87d18cf9a47b1bba_c6,threads,biasanya terlalu sumuk gegara moisturizer.,Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+648,3c3ae2e6fe515ad7_c4,threads,ingredients dia acne prone skin safe!,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+649,be60bd5061de8654_c1,threads,skin 1004 centella yang tutup cokelat,Active Skincare Ingredients; Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+650,bd356b42edafa4ba_c2,threads,oksidasi tidak dia produknya?,Kusam / Oksidasi,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+651,8bc2916681ed91f5_c3,threads,pilih yang hydration spothing and calming punya.,Melembapkan / Hydrating; Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+652,4de0cc2082c1119c_c2,threads,"nah ini tidak, makanya kalau physical sunscreen aku sudah tidak ganti lagi.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+653,16abb67d7a255502_c2,threads,"aku tuh gmpang banget tertarik sama skincare yang packaging nya cantik,",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+654,a6cbd3273c29fca9_c1,threads,"anessa tone up best, di kulit ak cocok banget.",Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+655,48da2faa18050684_c1,threads,new packaging alert!,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+656,3c7e8fea00e439bc_c4,threads,"hasilnya wajah keliatan makin mulus, glowing, dan fresh banget seharian!",Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+657,ae4c0c660cda5fcd_c1,threads,can anyone suggest sunscreen yang sesuai utk dry skin and tak berminyak?,Berminyak / Greasy; Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+658,74aa6fd32ed7fe13_c1,threads,16/07/2026 saya pun dry skin.,Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+659,0eaf05b0640ec699_c2,x,soalnya yang airy sunscreen lembab banget.,Melembapkan / Hydrating; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+660,b730bcdcb6c99ad7_c3,threads,cukup berminyak.,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+661,d42014ce727adb7e_c1,threads,cuba hydra fresh tinted moisturiser spf50 broad spectrum daripada charms sis,SPF & PA Rating; Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+662,c605337815b984f7_c1,threads,"ni awak saya sensitive skin and dry skin, worth it taw, try tgok review dia.",Iritasi / Kemerahan & Gatal; Kulit Kering Ketarik / Mengelupas; Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+663,ec7eebf743330e64_c2,threads,dulu kulitku suka kemerahan dan mudah berjerawat,Jerawatan / Breakout; Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+664,480f4929bfb56cf0_c1,threads,untuk memberikan perlindungan sekaligus menutup dosa-dosa para koruptor,SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+665,d490eed72bf25b3b_c1,x,cek labore sunscreen biomeprotect all series - physical sunscreen 10 ml / 30 ml - acne oil correct physical sunscreen 10 ml / 40 ml - brightening physical sunscreen 10 / 40 ml dengan harga rp109.000.,Tipe UV Filter; Tone-Up Effect,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+666,383fa5ca502e5a79_c1,threads,30/09/2026 aku pakai tinted ini ka,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+667,af5c37817ed61ab7_c2,threads,tapi fokus buat mencerahkan dan hilangkan bekas jerawat.,Tone-Up Effect; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+668,fd577217d7668e1e_c1,threads,biore watery essence sis.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+669,98dd125bdee7a5db_c1,threads,"kadang yang membuat orang berhenti scrolling bukan produknya dulu, tapi packaging nya.",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+670,d53b503562a9d20e_c1,threads,apa-apaan nih diskon,Harga Murah / Terjangkau,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+671,d865271da6082d7d_c1,threads,aku belum perna pakai yang setebel cushion kak,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+672,72feae9974f7bd60_c2,threads,"karena gara2 ini jerawat cuma lewat bentar doang, itu pun karena lagi ada tamu bulanan.",Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+673,77a57304d9c28f28_c1,threads,"kak aku pakai ini benar benar bagus spf 50, coverage bagus sudah ada serumnya jg.",Tinted / Coverage; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+674,74b0ecfd6a206a86_c1,threads,"16/09/2026 buat kulit berminyak seperti aku, dew it pas banget tidak membuat berjerawat s. shopee. co. id jual new dew it - aqua barrier sunscreen spf50 pa++++ sunscreen lotion no white cast ringan untuk kulit tropis reef safe aqua barrier formula under makeup 50ml shopee indonesia.",Berminyak / Greasy; No White Cast; Under-Makeup Friendly; Jerawatan / Breakout; Active Skincare Ingredients; Tekstur Creamy / Lotion; Ringan / Lightweight; SPF & PA Rating; Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+675,65ee9347ce97d943_c1,threads,"roundlab sunscreen you, yang ni tkde white cast, not oily and hydrating.",White Cast; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+676,bec636c51d2da97b_c1,threads,"love niacef, aku sudah habis 8 tube.",Cepat Habis / Boros; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+677,e244f2b7e17fa253_c1,threads,untuk acne-prone skin memang i suggest guna blue tube ni.,Jerawatan / Breakout; Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+678,a45b98f660de4992_c3,threads,"aku pakai sunscreen, cushion, twc, lip cream, lip vinyl dan setting spraynya.",Kemasan Cushion / Compact; Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+679,ea0e457754b84ef6_c1,threads,"adek aku dulu fans berat anessa, sekarang favoritnya melixir",Berat / Dempul,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+680,5b03f099be147594_c2,threads,kayman skintella moisturizer gel.,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+681,dafa66b3e811905d_c1,threads,"cosrx po, hydrating siya parang serum na rin, no fragrance and alcohol kaya safe sa sensitive skin",Iritasi / Kemerahan & Gatal; Kandungan Parfum / Fragrance; Melembapkan / Hydrating; Kandungan Alkohol; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+682,1ce75260ec27354d_c2,threads,amaterasun oke lah buat outdoor.,Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+683,71e00ee6f9be3112_c2,threads,mudah blend dan takde white cast.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+684,81665e3fc1b55a6e_c2,x,dari belang akibat motoran sekarang sudah balik ke warna kulit ku yang asli sawo agak mateng.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+685,4fb7959f5678c8af_c1,threads,"coba hybrid sunscreen ini kak,",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+686,1c4ddca08468fc3f_c1,threads,cuss cobain kaa ringan banget lagi teksturnya.,Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+687,26db58bbce6b02d8_c2,x,formulanya juga bagus banget buat acne prone skin.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+688,0172f42bb77bcc3f_c3,threads,packaging plastiknya doang yang skzo populer lihat aktivitas balas ke dindaseel,Kemasan Tube / Botol,Negatif,Netral,Netral,Mayoritas (2/3),Netral
+689,e4b946efa132e7e8_c3,threads,yang penting bedak or pelembab ada uv filter yang cukup aja sudah oke.,Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+690,70631fc0626bb4d0_c3,threads,kalau primer andalan aku sih mop ka.,Under-Makeup Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+691,8de87486f732c158_c3,threads,berasa pakai topeng minyak seharian dan membuat kapok buat re-apply,Reapply Friendly; White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+692,c2208d0ecf5bf2f9_c1,threads,skinaqua tutup ijo kak.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+693,f0e731b9bb0ab65d_c1,x,"kulitku kering banget akhir2 ini karena skip moist, terus aku coba sunscreen ini",Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+694,89644ce25dfa0ab4_c3,threads,"coba ini itu dari yang mahal, murah segala tidak cocok",Harga Murah / Terjangkau; Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+695,492e70f4f8db494b_c3,x,"i like using this as a lip prep too before applying other lip products, so my lips don't crack",Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+696,321722bf5e6c6614_c2,threads,please suggest tinted sunscreen for dry skin.,Tinted / Coverage; Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+697,a82184c37c2bcaab_c2,threads,"fragrance-free, alcohol-free, paraben-free, sls-free.",Kandungan Parfum / Fragrance; Kandungan Alkohol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+698,0e6608b211cf2cbd_c1,threads,ini teksturnya gel kak?,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+699,095f4453472b52eb_c6,x,serum gold whitening buat kasih hilang flek/noda jerawat,Jerawatan / Breakout; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+700,cf093567d66c4fcb_c1,threads,"sunscree whitelab yang ini kak super ringan dipakai, tidak ada white cast, cepat meresap, dan aman dipake panas-panasan diluar ruangan karena sudah spf 50pa++++",No White Cast; Mudah Meresap / Cepat Meresap; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+701,4548d4e2dfc73e2a_c3,threads,takda white cast.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+702,f9ffcf5c6136c758_c2,threads,"kemarin menemukan sunscreen yang ingredients nya lumayan menarik, ada panthenol, ceramide, probiotic, sama centella asiatica.",Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+703,f0620b87156858e4_c1,x,sunscreen andalanku murah banget,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+704,1c9d0a3d593ec82b_c4,x,non-foaming ampuh jaga skin barrier,Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+705,0f01bd3e216cabfe_c1,threads,"kuncinya skinprep sih kak, membuat wajah sebasah mungkin se lembab mungkin terutama di bagian smileline bagian baagian yang mudah crack, di jamin no longsor, di hantam badai sunami petir halilintar tetep one point, jgn lupa set spray.",Luntur / Meleleh; Melembapkan / Hydrating; Kulit Kering Ketarik / Mengelupas; Kemasan Spray / Mist,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+706,da6b81a29765cc82_c1,x,"finishing nya matte, nahan minyak tapi tetep ada efek mencerahkan",Matte Finish / Oil Control; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+707,a9044ae378189403_c1,threads,"halo ka, menurut kka yang paling ringan dan cepat meresap yang mana yaa.",Mudah Meresap / Cepat Meresap; Ringan / Lightweight,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+708,16ff88c501b7d7e1_c1,threads,di aku tidak cocok kak malah close komedo sama kusam.,Komedo / Pore Clogging; Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+709,2b9a1f36939354b2_c1,threads,22/09/2026 calling threads affiliator ada yang mau lip sunscreen dari carasun?,Kemasan Stick / Roll On,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+710,3fbc94a67ed7e11c_c1,threads,dulu mikir sunscreen yang murah aja soalnya pakai banyak cepat habis.,Cepat Habis / Boros; Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+711,b49cafc074852489_c2,threads,"dari 4 sunscreen gel lokal di bawah 40 ribu yang paling sering direkomendasiin, cuma satu yang tembus spf 50 pa++++.",SPF & PA Rating; Tekstur Gel,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+712,6c46b0ca50b39672_c1,threads,serum apa kak.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+713,7fc1cfa394e1b648_c1,threads,skin care threads 21/07/2026 guys recommend sunscreen tone up yang bagus dan tidak ninggalin white cast dong di wajah. untuk dry skin ya populer lihat aktivitas balas ke tasyangelia.,White Cast; Kulit Kering Ketarik / Mengelupas; Tone-Up Effect,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+714,82b655c9603b46bb_c2,threads,"yp pas pakai azarine engga kerasa oily malah seperti biasa begitu, kan ada ya tipe sunscreen yang dipake seperti malah oily banget, tapi pas pakai azarin engga kk, malah kata temen aku wajah ku kaya bersih an begitu.",Berminyak / Greasy; Higienis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+715,576ed43882a47cf0_c1,x,"kalau aku pakai ini nder, ditimpa cushion ttep cakep.",Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+716,b0753d626964b52f_c1,threads,"wajib coba skin 1004 kak, aku sudah 2 tahun pakai skin1004 kak, sunscreen nya ringan, ringan, tidak membuat kusam.",Kusam / Oksidasi; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+717,c774a6d121937a79_c7,threads,"kalau hobby olahraga, cocok pakai ini ka.",Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+718,5ff3a5f40d76a12b_c2,threads,"gue kalau lagi banyak duit pasti beli ini, mumpung diskon nih sekarang.",Harga Mahal / Overpriced; Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+719,62c2752508097176_c2,threads,kemaren cobain cushion baru karena malem gapake se tu bagos.,Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+720,f8efc59c24a23a30_c1,x,engga cuma ganti packaging berarti ya mereka?,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+721,60afd4beb02aaa5d_c2,threads,even better for my oily acne prone skin.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+722,bb70c9430ff4361a_c2,threads,aku pilih ini karena cepat banget meresap ke kulit,Mudah Meresap / Cepat Meresap,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+723,890938d495744922_c1,threads,pakai kak aku sudah beberapa kali pakai dan suka karena finish nya semi-matte,Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+724,48fd9933fc0a5972_c1,threads,"kulitku jg kering kak, biasanya aku pakai hybrid sunscreen lokal under 100rb ini.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+725,9e6b9a7189d64e37_c1,threads,"dear, sini mimin spill avoshield sedikit sunscreen ini bisa dipakai mulai umur 1 tahun ke atas, jadi tidak cuma buat mommy aja di dalamnya ada avocado extract, vitamin e, chamomile, calendula, bisabolol allantoin.",Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+726,ba80abdbed912cba_c3,threads,tapi comedogenic di aku huhuhu. kasih rekomendasi dong populer lihat aktivitas balas ke putrialiytsy.,Komedo / Pore Clogging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+727,e01028ba7f8c53d1_c1,threads,rejuran satu tube bisa dipakai berapa bulan kak?,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+728,fb538f39c820ff1a_c1,x,skin1004 tutup biru,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+729,dff997a19ffd93d5_c2,threads,tapi kalau ini dipake buat sawo mateng pasti white cast.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+730,f4774136e6b93720_c2,threads,"kalau misalnya nih jerawat lagi meradangnya, ada jerawat mendem, jerawat aktif begitu bagusnya pakai apa dok?",Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+731,ad37552ce7f90343_c2,threads,hybrid toh.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+732,b2df6d227ca018f2_c9,threads,,Active Skincare Ingredients; Kulit Kering Ketarik / Mengelupas; Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+733,67731b6980891c8e_c3,threads,- risiko timbul pih/pie bekas hitam/merah bahkan bopeng scar karena peradangan dibiarkan terlalu lama.,Iritasi / Kemerahan & Gatal,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+734,0e57beaba0114824_c2,threads,tapi i find it a bit sticky.,Sticky / Lengket,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+735,9da6de20186fc46b_c5,threads,"oil controlny oke jg kak kalau mau tinted sunscreen bisateratu, kalau mau physical sunscreen bisa facetology.",Tipe UV Filter; Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+736,c39e0c1d6dca6178_c1,threads,labore yang ini kak formulasinga memang khusus buat oily skin dan acne prone.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+737,b2a75a32a5c5d3ce_c1,threads,"16/07/2026 kak, aku dry skin juga sudah cobain ini belum?",Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+738,7e1426d2a4851577_c1,threads,"kalau kering kusam jangan lrp dulu ya, memang banyak yang cekit perih + sumuk kalau barrier kering",Active Skincare Ingredients; Kusam / Oksidasi; Sensasi Panas / Sunburn; Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+739,ba7e3d325eb9af3e_c2,threads,tapi tidak membuat komedoan.,Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+740,fbf055f51c0b0afc_c3,threads,kdg i pakai bb cushion tapi most of the time i biar je.,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+741,0034cf0912549762_c1,x,wardah spf 35 pa ++ warna orange.,SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+742,081e1e1bcdeb8427_c5,x,sama benar bantu nyembuhin jerawat?,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+743,094d8f4234054a0c_c1,threads,"aku punya harlette sama boj kak, dua-duanya enak banget buat oily skin. harlette lebih ringan dengan finish semi-matte, jadi enak kalau tidak suka wajah cepat kilang minyak.",Berminyak / Greasy; Ringan / Lightweight; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+744,bb28af22118ef181_c1,threads,pliss dong rekomendasi sunscreen yang oily dan acne prone skin friendly.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+745,ed1023c68d5a1c2a_c1,threads,kalau wajah yang berminyak dan berparut sesuai sunscreen apa doc?,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+746,cd3afc9eeb0b8da8_c1,threads,no fragrance tidak kak.,Kandungan Parfum / Fragrance,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+747,0a9c1c8ef338a922_c4,threads,varian spf 30 pas buat yang butuh calming / santai di indoor.,Soothing / Calming; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+748,f59369a604f6e1e1_c5,threads,tapi efeknya membuat wajah keliatan lebih sehat glowing.,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+749,77cb862fabdec457_c2,x,tapi benar benar sebagus itu di kulit ku yang kombinasi cenderung berminyak,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+750,466bd5151aa54b57_c3,threads,cuma di 300 menit awal perlindungan lebih tebal dari sunscreen+cushion,SPF & PA Rating; Kemasan Cushion / Compact; Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+751,706147538c60827c_c2,threads,"teksturnya enak banget mudah di blend, warnanya jg nyatu di kulitku",Mudah Diblend / Diratakan,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+752,8853f5e1b3757a0c_c1,threads,ada ka serum sunscreen.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+753,75078ad8017f25c5_c1,threads,9. canmake mermaid skin gel uv.,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+754,318c7a78c835da30_c2,threads,"aku aja yang cuma keluar bentar langsung kerasa banget panasnya di wajah, pasti wajah langsung merah.",Iritasi / Kemerahan & Gatal,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+755,c3c8b5f307ab3999_c3,x,finish nya tuh glowing healthy begini,Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+756,a949b7e5676b811b_c2,threads,soalnya aku juga dulu begitu banyak komedo.,Komedo / Pore Clogging,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+757,44638ce6a235a76a_c4,x,azarine hydrasoothe sunscreen wajib tiap hari ke badan.,Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+758,f4a752dd3e6cac2b_c4,threads,"400 ml lagi, bukan ukuran mini",Travel Friendly / Praktis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+759,e80f68cc49683bd9_c1,threads,24/05/2026 yang elformula gel ka,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+760,6607fdc85ce7b367_c1,threads,"aku berminyak parah, coba pakai ini spf tinggi tapi ringan, jarang menemukan kombinasi kayak begini.",SPF & PA Rating; Berminyak / Greasy; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+761,3d02a52220320769_c1,threads,"buk ibuk rekomendasi sunscreen dan body lotion untuk anak usia 2+ dong, yang bener2 nampol dan ngaruh.",Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+762,a9dd2c24b4b243fe_c1,threads,siang wargi thread info dong sunscreen yang bagus buat kulit berminyak?,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+763,0f98bd4b46e95c67_c2,threads,dan dia physical sunscreen,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+764,f41a21e9b3ad815d_c2,threads,gabikin white cast / dempul.,White Cast; Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+765,ae1c6b501706a04b_c2,threads,berarti harus ganti ke hybrid,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+766,583c7c79909a3736_c3,x,"in my opinion, japan's 2026 home kit is spot on simple, modern, and still has character.",Travel Friendly / Praktis,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+767,955b0a021be406a1_c2,threads,"aku pernah coba yang warna cokelat tapi yang gel,",Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+768,c964c2aca881ebcd_c1,x,"sunscreen labore kak buat aku pricey ya,",Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+769,521c966dd4465a31_c1,threads,25/07/2026 pembuat ada white cast ke sis.,White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+770,64dc808c35591939_c1,threads,sekarang aku lagi pakai yang variant mildgel di kulit aku yang oily acne prone sensitif ini cocok banget!,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+771,289aaaf040afef69_c1,threads,boleh consider untuk try this one sis texture and coverage tuu mcm kita pakai bb cream,Tinted / Coverage; Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+772,0219d26f2ac12249_c1,threads,rekomendasi tinted sunscreen yang mudah di blend dong.,Tinted / Coverage; Mudah Diblend / Diratakan,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+773,12a8f3b88540ece9_c2,threads,aku pakai anessa tidak belang samsek claim nya sudah reef safe kok aman.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+774,6277ffbbdfb8a270_c1,x,buat aku yang normal to dry skin ini bagus banget karena finish nya yang velvet,Kulit Kering Ketarik / Mengelupas; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+775,5e268f6eebcc424a_c2,threads,cocok banget di kulitku yang sebenarnya jarang berjerawat tapi sekali berjerawat bergerombol huhu.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+776,4881b7e8518b9630_c2,threads,s. shopee. co. id jual skin aqua sunscreen moisture milk whitening milk protection against uv-a and uv-b sunscreen skin aqua shopee indonesia.,Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+777,d57df67463aaffd8_c5,threads,mainly karena orang sana lebih suka tone up effect.,Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+778,e244f2b7e17fa253_c2,threads,i pun kadang naik jerawat dan pakai ni jerawat i tak naik teruk tapi makin surut sebab i guna dari althea juga.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+779,4b79ab1a18b30e3c_c1,threads,22/09/2026 wudhu friendly.,Waterproof / Tahan Air,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+780,c6b41c2a39b65a80_c3,threads,formula brown beige nya membuat efek tone up kelihatan halus dan nyatu sempurna sama warna kulit asli.,Tone-Up Effect; Mudah Diblend / Diratakan,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+781,7c95296f380e7656_c3,threads,aku pakai skintint ini stiap hari,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+782,7ce96fdbda647901_c1,x,"moist pakai ini kak, formulanya minimalis, dipake saat lagi breakout juga bagus banget, dia nahan minyak, trs teksturnya jg ringan banget jadi kulit masih bisa napas kalau lagi breakout, trs dia kalau mau dipake sama bahan aktif lain juga masih bisa.",Ringan / Lightweight; Matte Finish / Oil Control; Jerawatan / Breakout; Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+783,e5f7cf6c67eac656_c2,x,malah hemat,Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+784,93370a6b17e69120_c2,threads,xda white cast.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+785,0cd82299c72ad11c_c1,threads,use gel / fluid sunscreen with spf 50 for oily skin.,SPF & PA Rating; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+786,e719e2ba79c15c6f_c1,x,kalau kulitmu oily bisa pakai amaterasun serum,Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+787,f326e2f74bd1cb43_c1,threads,dive in ka. nama nya torriden dive in serum.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+788,9759edeb3aad72b8_c6,threads,padahal lapisan putih tebal di wajah itu artinya sunscreen nya tidak nyatu sama kulitmu,Berat / Dempul,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+789,8e932032a3e230cd_c5,threads,hadalabo face wash hadalabo gel mois dari althea mois anua sunscreen.,Tekstur Gel,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+790,06bf496926a43a5d_c1,x,aku pakai ini sumpah enak banget di kulit yang mudah berjerawat in super ringgan.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+791,5b4693e1ea8de93a_c2,threads,"toner kalau ad jerawat, ini super calming + ngurangin",Jerawatan / Breakout; Soothing / Calming,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+792,a564eb4f0c81b6d1_c3,threads,"skin ku normal sih, atau masker begitu juga boleeh yang bisa meredakan komedo huhu.",Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+793,359a8a78e1fb48d8_c5,threads,i tambah dengan loose powder sekali so nampak lebih kemas,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+794,7ef50a34683c8974_c1,threads,"pakai harlette kak, aku sudah habis 2 tub dan jujur ini salah satu sunscreen paling nyaman.",Cepat Habis / Boros; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+795,a966bce0c223de73_c1,x,cobain skin aqua tutup putih kak.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+796,a1c67515c1b53a87_c1,x,"gw pakai emina yang tube biru+tutup kuning aja, sudah.",Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+797,8562e33e1873ab20_c1,threads,"aku pernah pakai antara 3 ini kak, dan sekarang lagi pakai yang skin aqua uv mist.",Kemasan Spray / Mist,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+798,19ad689c2cca2670_c1,threads,"anakku pakai amaterasun ka, sudah tube ke 2.",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+799,c23753fbdc2910a4_c2,x,ini kakak yang tidak cocok tinted sunscreen yang ini atau yang pink?,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+800,c66e74cc992243a7_c1,threads,"moms, please rekomendasiin sunscreen anak yang packaging nya/gambarnya lucu.",Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+801,f6f1603083e9c210_c6,x,acne sensitive skin.,Iritasi / Kemerahan & Gatal,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+802,368473aedecfb579_c3,threads,2 untuk kulit kering sensitif,Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+803,021f2ddd6aa56387_c6,threads,5. azarine hydramax-c sunscreen serum,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+804,12bda7336f43a504_c2,threads,compact powder no patchy no dempul.,Kemasan Cushion / Compact; Berat / Dempul; Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+805,735c304fc3bfd66c_c1,threads,pas lagi timbul jerawat memang paling benar tidak usah pakai complexion berat2.,Tinted / Coverage; Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+806,bd0473fa89687ad7_c3,threads,no white cast.,No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+807,143c66186d634b2f_c1,x,aku pakai facerinna sudah botol yang ke 2 oke sih.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+808,a6b53e84c062a915_c1,threads,ka izin share yaa sunscreen yang murah meriah,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+809,38291eaead0dc354_c2,threads,"sangat bagus utk yang punya kulit sensitif dengan formula yang ringan d kulit, tidak greasy.",Iritasi / Kemerahan & Gatal; Ringan / Lightweight; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+810,e1793eb57797979e_c2,x,"tapi kalau ada rekomendasi buat kulit berminyak dong, pori2 segede gaban, komedoan, terus kalau bisa yang membuat cerah.",Berminyak / Greasy; Tone-Up Effect; Komedo / Pore Clogging,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+811,34d08f0f6a8c414b_c2,x,"dulu aku selalu pakai anessa tapi perih di mataku, sekarang sudah cocok pakai skin1004.",Perih di Mata / Eye Stinging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+812,914328cbcab75437_c1,x,"aku pakai sunscreen vit c nya wardah kak ringan banget dipake nya tidak membuat gerah, tidak lengket cepat banget ngeresep nya",Efek Gerah / Sumuk; Ringan / Lightweight; Tidak Lengket; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+813,b57819cacf26f4ef_c5,x,agak lengket,Sticky / Lengket,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+814,c0db44fffe2be5cd_c7,threads,"and matte finishing, iallah xde white cast n senang blend.",White Cast; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+815,09440ef6d9a055ad_c2,threads,"sunplay spf50+ yang merah, sunscreen nya rohto.",Iritasi / Kemerahan & Gatal; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+816,e268e8bb2f7b958b_c2,threads,spf50.,SPF & PA Rating,Positif,Netral,Positif,Mayoritas (2/3),Positif
+817,bc31efee93e31710_c2,threads,ini aku sudah pakai tube ke-2.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+818,6aa846061f21204f_c3,threads,ato cari cushion sunscreen.,Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+819,6d01f89fb0a9460a_c1,x,aku pakai physical sunscreen dari dearmebeauty.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+820,db4a81ed5dd8cbd9_c2,threads,"cleansing balmnya tuh bukan tipe yang padet,",Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+821,7fd7ab83048e3596_c1,threads,"cocokwan sih kak ama wajah pilih aja cocoknya chemical, physical, or hybrid.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+822,459b41cbab1977cb_c1,x,tidak membuat berat kalau panas ka?,Berat / Dempul,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+823,a208cc7f9faae985_c1,threads,any suggestion sunscreen yang sesuai untuk oily skin without buat make up nampak patchy or crack please.,Kulit Kering Ketarik / Mengelupas,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+824,88daaab71d5cc257_c1,x,"gw juga oily skin dan dulu struggle sama komedo, coba azarine hydrasoothe sih",Soothing / Calming; Komedo / Pore Clogging,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+825,5e0b4e0673ce9b2b_c3,x,kalau gamau luntur make up kuncinya jangan pakai mois.,Luntur / Meleleh,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+826,1cde262e6070eda9_c2,threads,"cari aja yang gaada tone up dan water based supaya luntur pas wudhu, contohnya ini",Tone-Up Effect; Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+827,e6c9d13232aa2163_c1,threads,"kulit kering? body lotion ini jawabannya,",Kulit Kering Ketarik / Mengelupas; Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+828,b1b1e9d78e529a01_c1,threads,"wardah sih kak bisa jadi pilihan kalau selain perlindungan uv, kalian juga lagi concern sama kulit yang mudah berjerawat",SPF & PA Rating; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+829,56bf4a156056bc6e_c3,threads,yang tu best jugak sebab ada rice ekstrak dan probiotics.,Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+830,0e99ad4bf7700bad_c1,threads,"ku pakai ini kak, tipe ku jga oily and acne prone.",Jerawatan / Breakout,Positif,Netral,Netral,Mayoritas (2/3),Netral
+831,68d5ae54f9e05e75_c1,threads,cwok ku pakai dari brand ini kak sudah spf 50++++.,SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+832,c3f0e8e56e9be112_c1,threads,kalau lagi ada jerawat meradang bisa pakai wardah yang ini kak,Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+833,bb838779db53303a_c4,threads,padahal kamu cuma mau lindungi diri dari sunburn.,Sensasi Panas / Sunburn,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+834,f8560d6ac07b6fd9_c2,x,selain melindungi dari sinar uv juga menyerahkan kulit yang belang,SPF & PA Rating; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+835,270bfbf689e7144e_c1,x,wardah ijo itu cakep pol sudah mana murah meriah muntah alias enaken pisan.,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+836,9c1bc8da1222702e_c3,threads,dia masuk nya physical jg.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+837,dcc0f5fa51f17c92_c2,threads,di aku kurang cocok karena type skinku oily dan acne prone cocoknya yang ijo.,Jerawatan / Breakout,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+838,12e77c5303f2f1d8_c1,threads,anessa milk sunscreen yang packaging kuning keemasan.,Kemasan Tube / Botol; Tekstur Watery / Cair,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+839,bd94cc5c8c68dac5_c2,threads,sepemakaian ku wardah ccok sii yang spray nya haluss sama tidak nggeser base jg. jadi semi setting spray begitu.,Kemasan Spray / Mist,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+840,f0e8a5bb9bde2506_c4,x,"chemical sunscreen biasanya ada kandungan kayak - avobenzone. - octinoxate. - octocrylene. - oxybenzone. - uvinul a plus. - uvinul t150. kalau ingredients nya dominan itu, berarti chemical sunscreen.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+841,448686d37dfc4a6d_c2,threads,bila pakai tu dia tak nampak berminyak pon tapi nampak kulit tu segar n healthy.,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+842,c6182c4a862c324e_c1,threads,stop beli kalau kamu tipe yang -tim tone-up yang berharap sunscreen bisa sekalian jadi alas bedak biar wajah cerah instan.,Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+843,f0648e5add2cff0b_c3,x,ada niacinamide nya sebagai anti inflamasi dan anti acne jadinya tidak perlu takut breakout.,Active Skincare Ingredients; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+844,8f6ed9d6488c805a_c1,threads,10 best sunscreen oily skin friendly somethinc calm down physical.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+845,6b9237de3cfddf4d_c1,threads,rekomendasi sunscreen untuk lulit sensitif dan non comedogenic ya.,Non-Comedogenic / Aman Pori,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+846,3af0b4967b622654_c2,threads,"ringan banget, kaya tidak pakai apa apa.",Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+847,68d9250f0ee526f2_c1,threads,ini mirip face spray kak?,Kemasan Spray / Mist,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+848,c57a06494902b4e7_c2,threads,murah banget cuma 30rban,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+849,26fcb8e9128038f0_c2,threads,sesuai utk oily and acne prone skin.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+850,3092bc5fcd507ceb_c1,threads,"30/09/2026 skincare panjang banget. serum ada, moisturizer ada.",Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+851,0e215bf52c316320_c1,threads,npure kak tutup kuning enak banget,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+852,2eb9ac3755e46c0d_c2,threads,"cth kulit oily tidak cocok pakai yang teksturnya thick cream begitu, cocoknya yang water based dan sebaliknya",Tekstur Creamy / Lotion; Berat / Dempul,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+853,eb9d2afe053d1edf_c2,x,but doesn't make my face feel stuffy like it's covered in a layer of cement.,Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+854,c24279dbecc9705a_c5,threads,spf 50++. tkde white cast. tak kelabu.,White Cast; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+855,cf517fb221fd9a8d_c1,threads,mau rekomendasi sunscreen untuk renang diving yang waterproof tidak membuat gosong pls.,Waterproof / Tahan Air; Sensasi Panas / Sunburn,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+856,bd3e62dd68d39780_c3,threads,"sebelum ku belah gtu juga sudah aku pencet pencet, ketembok ttp tidak keluar.",Kemasan Pump,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+857,f3b942c6e8b11cd4_c2,threads,yang ringan cepat nge-set biasanya yang paling stabil.,Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+858,d0e14a9787f1816d_c3,threads,dia pakai lightweight begitu tidak membuat white cast sama tidak membuat perih di mata.,No White Cast; Perih di Mata / Eye Stinging; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+859,ac1ed3ac8c33ce8c_c3,threads,"sempet mencoba pakai agak lebih banyak dari biasanya, dan ternyata tidak membuat wajah jadi keabuan atau berasa berat.",Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+860,27b65d3bbb5ca002_c3,threads,makanya dulu pas pakai itu aku merasa berat yaa pakenya.,Berat / Dempul,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+861,9a045a39c2e85784_c3,threads,bagaimana dengan yang oily dan mudah jerawat yang tinggal di indonesia?,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+862,f8c6254c29208f4a_c1,threads,"aku pakai ini kak, enak. ringan, tidak peeling, habis pakai kulit tuh kerasa enak pas dipegang.",Pilling / Peeling; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+863,e9380e953c9c6139_c1,threads,labore physical sunscreen spf 50.,Tipe UV Filter; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+864,63960e03dce75572_c1,threads,mudah diblend ya kak,Mudah Diblend / Diratakan,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+865,2352de9d94d8f612_c4,x,untuk dikulitku yang jerawat on-off mah cocok yak.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+866,17cc1b3e1ed0b0f3_c1,threads,kak aku sensitif parah makan junkfood lgsf berjerawat baru menemukan sunscreen cocok 3 thn ini rekomku labore yang physichal sunscreen.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+867,e110d97b866a64b1_c2,threads,"srs not greasy at all babe no fragrance also, so i rasa quite nice kalau kulit sensitive.",Kandungan Parfum / Fragrance; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+868,107870e5ca8d2222_c4,threads,physical pun sama.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+869,602716f1ff3a9b94_c1,x,ini best bahkan buat kulit sensitif dan mudah berjerawat karena dia water base.,Iritasi / Kemerahan & Gatal; Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+870,26df674cc0792bf0_c3,x,malemnya baru sabun + moist,Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+871,5ad01b0f59188843_c3,x,"kadang jg ganti2an sama yang ini., ini jg favoritku karena ky ada efek tone up nya di kulitku.",Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+872,d3e0093b2974009e_c2,threads,"kalau lagi berminyak biore andalanku byayay 19/08/2026 stop beli sunscreen cuma karena fomo aku sudah nyobain 8 sunscreen ini,",Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+873,63da5d0ca20cf3be_c1,x,skin aqua tutup putih.,Kemasan Tube / Botol,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+874,24fc45ea441a0f58_c3,threads,dew it lotion,Tekstur Creamy / Lotion,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+875,e5232dd3f83e87de_c1,threads,"aku pakai boj kok komedoan ya,",Komedo / Pore Clogging,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+876,1e6bf88c9c0ae4e3_c1,threads,aku pakai tinted physical sunscreen dari derma xp ringan banget dan coveragenya natural,Tipe UV Filter; Ringan / Lightweight; Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+877,50d20e9001b2eb30_c2,threads,"lagi pengen ngurangin pakai cushion, drop dikomen yah sekalian link nya juga gapapa hehehe.",Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+878,bca2f522450b7584_c1,threads,"punyaku tak buang, botol biru mukaku jadi kilang minyak.",Berminyak / Greasy; Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+879,902a48e7b010bf3b_c1,threads,15/05/2026 labore sih kak best buat kulit sensitif.,Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+880,c27c631bff01c889_c2,threads,"boleeh coba avoshield daily sunscreen kami kaka sayang, sudah bpom yah bisa digunakan dari 1 tahun ke atas no fragrance no alkohol.",Kandungan Parfum / Fragrance; Kandungan Alkohol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+881,038b4b81ec4d4f84_c1,threads,"ini kak aku pakai wardah, mudah meresap kekulit, 100k dapat 3 cobain kak",Mudah Meresap / Cepat Meresap,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+882,fd39f9a8700f322b_c1,threads,"butuh rekomendasi sunscreen yang tidak membuat white cast, gerah dan berminyak atau berkeringat parah.",No White Cast; Berminyak / Greasy; Efek Gerah / Sumuk,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+883,f6c402307e45bb7c_c1,x,tone up nya membuat abu tidak kak?,White Cast; Tone-Up Effect,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+884,508fdd7c65fa9c90_c1,threads,"skin care threads 16/05/2026 pembuat girl ini di re-apply nya juga aman banget,",Reapply Friendly,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+885,b15fd9f070f9d99c_c2,threads,sampai mukaku belang kyk zebra cros + flek nongol diumur 28 baru nyesel deh.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+886,e1b2eda8453db5c1_c2,threads,awalnya kirain cuma packaging pink yang lucu.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+887,3afadfc05b1a7a93_c3,threads,pokok ny best buat kulit kering.,Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+888,81665e3fc1b55a6e_c3,x,minus cuma satu agak lengket di kulit.,Sticky / Lengket,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+889,0521387dd202ccb3_c1,threads,aiken sunscreen spf50.,SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+890,bcc7fb9d76eac351_c2,threads,padahal sebagus itu sunscreen nya works banget buat kulitku yang oily acne prone skin.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+891,683ee1b61a51d995_c2,x,kemarin sempet pengen coba lagi karena dia ada varian yang besar,Isi Hemat / Awet & Ukuran Besar,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+892,32d5d5d0b1eae934_c1,x,"kita yang kulitnya oily emg susah menemukan sunscreen yang tidak membuat kusam,",Kusam / Oksidasi,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+893,6e36194b6a005bae_c3,threads,"lgian skrg makeup2 ud advanve, ad complexion punya spf.",Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+894,17873ca2e2eb0ed7_c1,threads,"05/05/2026 pembuat cobain wardah physical sunscreen nya,",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+895,e7864ff2167882f0_c3,x,"kalau yang lain membuat item, kusem tambah berminyak",Berminyak / Greasy; Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+896,55a883f184e752f9_c1,x,"betol, in this economy mungkin agak pricey ya.",Harga Murah / Terjangkau; Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+897,41a98535feb2e926_c2,threads,"sampe akhirnya aku menemukan yang 1 produk bisa buat 3 fungsi face cream, body lotion, dan sunscreen nih pakai herbi kids 3in1 face and body lotion lebih simple dan praktis.",Travel Friendly / Praktis; Tekstur Creamy / Lotion,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+898,61f67b5c6a59ffcb_c1,threads,brightening serum ini ka sunscreen kulit sensitif.,Iritasi / Kemerahan & Gatal; Tone-Up Effect; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+899,9f221a59df1051b8_c3,x,sejauh ini cocok di wajah aku yang acne prone skin tidak nambah jerawat malah nyembuhin jerawat karena ada salicylic acidnya gabikin berminyak berlebih.,Jerawatan / Breakout; Berminyak / Greasy; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+900,e52ab5c5805c4a0f_c1,threads,15/09/2026 pembuat cek azarine calm my acne sunscreen nailoong edition moisturiser spf35 pa+++ lolos uji invivo invitro chemical sunscreen gel untuk kulit berminyak berjerawat sensitif 40ml dengan harga rp39.000,Tipe UV Filter; Berminyak / Greasy; Jerawatan / Breakout; SPF & PA Rating; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+901,de67873b2f5d5d40_c2,threads,mau kenalin sunscreen 3in1 yang sudah sekaligus moisturizer + serum kaa,Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+902,4437b9343d60bef2_c5,x,"finish natural, tidak abu-abu-abu-abu.",White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+903,7b6449c28084873c_c1,threads,"wardah physical kak, cocoknya diwardah terus kalau sunscreen.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+904,99c4d2982d7c33d2_c2,threads,bedak atau cushion malah membuat beruntusan kecil2 dan kadang jadi jerawat uhuhuhu,Bruntusan / Fungal Acne; Jerawatan / Breakout; Kemasan Cushion / Compact,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+905,1a0f8684f1b54307_c1,threads,i suka gila tinted sunscreen healez sebab full protection especially skin yang ada melasma jeragat code latte.,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+906,8ba3b8dd22f4bd5a_c3,x,meanwhile adekku berminyak pakai yang wardah.,Berminyak / Greasy,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+907,539a24e0a4581f61_c2,threads,tidak berat di wajah.,Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+908,f1cd126774f87f22_c2,x,"moist siang erha truwhite yuzu, malam skingame kind cream.",Tekstur Creamy / Lotion; Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+909,1ba00d19fb109d03_c2,x,moist ffy ungu.,Melembapkan / Hydrating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+910,83635718954c6d2f_c4,threads,"ku tidak pakai cushion or foundie lagi,",Kemasan Cushion / Compact,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+911,4451bc42961eba5a_c2,threads,"soalnya kalau lengket ujung2nya males reapply di aku yang kepake tiap hari malah yang teksturnya gel, ringan banget di wajah.",Tekstur Gel; Ringan / Lightweight; Sticky / Lengket; Reapply Friendly,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+912,c21dc9749c4eb680_c4,threads,komedoan?,Komedo / Pore Clogging,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+913,260e3ac35da3220c_c4,threads,dan yang pasti tidak membuat tambah berjerawat.,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+914,2badcf3bae9e5a1f_c2,threads,moistnya ambil yang tekstur gel aja buat dikulitku yang cenderung dry,Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+915,2e206d9824512d9c_c1,threads,torriden serum kaa? aku baru denger namanya.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+916,943c5ad183858e77_c2,threads,"apalagi tiap pakai sunscreen malah sering terasa gatal,",Iritasi / Kemerahan & Gatal,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+917,df88c39651882135_c1,threads,"sunscreen, moisturizer, anti-aging bisa dibuat dalam bentuk krim maupun gel",Tekstur Creamy / Lotion; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+918,767b3e4e05f3f83b_c2,x,apa krena kbiasa pakai chemical ya?,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+919,362c7112fb858d14_c1,threads,"sudah pernah moell bund, bagus aja sebenernya cuma tidak suka aplikatornya, pump nya itu sering macet susah dikeluarinnya produknya.",Kemasan Pump; Kebocoran / Kerusakan Kemasan,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+920,502f297237ad8527_c2,threads,minusnya white cast dan butuh effort ngeratain biar engga cemong putih2.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+921,a7cb0378584cff23_c3,threads,suitable for dry skin sesuai untuk teenagers jugak yang bru nk pakai sunscreen.,Kulit Kering Ketarik / Mengelupas,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+922,3dd313ded9b02026_c1,threads,"22/09/2026 buat kulit kering, tone up yang agak creamy biasanya lebih nyaman daripada yang membuat kering ketarik, kaka.",Kulit Kering Ketarik / Mengelupas; Tone-Up Effect; Tekstur Creamy / Lotion; Nyaman di Kulit,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+923,e447964b83078c3e_c2,threads,"yang physical sunscreen ada moell, expertcare, gently, purela, hibo, buena, mamas choice.",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+924,3084467d8ef56609_c3,threads,jadi tidak membuat dempul.,Berat / Dempul,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+925,8ce6b8abb7e3b944_c1,x,packagingnya juga compact,Kemasan Cushion / Compact,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+926,a70771308f9399e3_c1,threads,"01/09/2026 ini aku kalau lagi ada jerawat pakai acnaway - ringan banget, ada aroma mint.",Ringan / Lightweight; Jerawatan / Breakout; Kandungan Parfum / Fragrance,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+927,0c2749ab9556f34b_c1,threads,20/08/2026 aku masih bertahan di suncreen wardah ini kak tidak mau ganti takut tidak cocok s. shopee. co. id jual wardah uv shield essential sunscreen gel spf 35 pa+++ 40ml - semua jenis kulit merah jingga official shopee indonesia.,SPF & PA Rating; Iritasi / Kemerahan & Gatal; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+928,471fef9c9ff86daa_c2,threads,tidak perlu fragrance yang gimana-gimana.,Kandungan Parfum / Fragrance,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+929,536416c42c7abe9e_c1,threads,wardah utk wajah berminyak best!,Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+930,5b62fe1e71f750db_c1,threads,ya kan erha berminyak begitu.,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+931,568cd2e2eebce5d7_c1,threads,14/09/2026 yang biru best s. shopee. co. id jual skintific resmi - spf50+ pa++++ sunscreen collection bright matte 5x ceramide aqua light daily shopee indonesia.,Active Skincare Ingredients; SPF & PA Rating; Ringan / Lightweight; Matte Finish / Oil Control,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+932,34481d4a097d300c_c1,threads,"berarti tidak cocok pakai physical sunscreen kak, coba chemical atau hybrid aja kak siapa tau cocok.",Tipe UV Filter,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+933,b700fc693d1c7ca0_c2,threads,"sudah mahal tapi tidak selalu avail,",Harga Mahal / Overpriced,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+934,1108cecd7628af1c_c1,threads,"review jujur kak aku pemakaian sudah 3x beli cocok banget dimuka aku yang sensitif dan acne, oily, apalagi panas nya sekarang diluar panas banget ya perlu banget perlindungan untuk menjaga wajah kita",SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+935,00e95bf697b2591e_c1,threads,"oily and sensitive skin girly here, and this combo works really well for me skindough serum + sunscreen",Iritasi / Kemerahan & Gatal; Tekstur Serum,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+936,3e3f23310f332928_c1,threads,paling bagus ini bun tidak lengket,Tidak Lengket,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+937,f89917e0ca956da3_c4,x,barusan aku cek lagi diskon kak,Harga Murah / Terjangkau,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+938,92fd5a665ff81b21_c5,threads,"id. shp. ee/tbbrq. id. shp. ee jual skinsitive ultracalm face sunscreen spf 50 pa++++ dengan 3x skin identical ceramide hybrid sunscreen, cocok untuk semua jenis kulit normal - sensitif cepat menyerap, no white cast, tidak lengket sunscreen aman untuk anak dan keluarga.",Tipe UV Filter; Mudah Meresap / Cepat Meresap; Tidak Lengket; No White Cast; Active Skincare Ingredients; SPF & PA Rating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+939,52effceadc6cc7bf_c4,threads,"yang i m from rice memang teksturnya lebih cream, tapi tetap cepat menyerap di kulit",Mudah Meresap / Cepat Meresap; Tekstur Creamy / Lotion; Active Skincare Ingredients,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+940,8127c9d801a44c09_c2,threads,makanya aku kalau pakai ini jarang pakai base makeup w.,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+941,87a825cce0807713_c1,threads,di aku jadi berminyak kak huhu.,Berminyak / Greasy,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+942,5872e3a67ac6d35c_c3,threads,"it has different tint, no white cast and is perfect pong skin prep for make up.",No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+943,7f6bf871109e59bc_c1,threads,x de white cast.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+944,d4e6adecc19053cd_c1,threads,"kak aku pakai ini, dari banyak jenis yang pernah kucoba ini paling cocok enteng banget dimuka.",Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+945,59622dfa7fc797a5_c2,threads,sunscreen yang tone up pengaruh membuat kering tidak ya,Kulit Kering Ketarik / Mengelupas; Tone-Up Effect,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+946,b802c5acd0cbaa8e_c2,threads,bener2 tone up aja.,Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+947,f0808f1c95bcf4c8_c3,threads,"- mineral sunscreen - highest zinc oxide ever 20%, so hardcore protection, sesuai skin sensitif",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+948,74735f7a6beb7578_c2,x,tapi kalau skin barrier kamu lagi rusak parah jangan ya. takut beruntusan.,Active Skincare Ingredients; Bruntusan / Fungal Acne; Kebocoran / Kerusakan Kemasan,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+949,3d6d7f98f57c78a6_c1,threads,kulit sering kemerahan atau iritasi karena sinar matahari?,Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+950,06bee397fc8b5954_c1,threads,"17/04/2026 alhamdulillaah banget kaa aku beli disini s. shopee. co. id jual wardah collagen moisturizer - plump firm recombinant collagen + 2% argireline peptide gel moist - glow moisturizer, pelembab wajah untuk kulit lebih kencang, kenyal, dan bebas jerawat - pelembab wajah kering, kusam, dan sensitif - skincare.",Jerawatan / Breakout; Active Skincare Ingredients; Melembapkan / Hydrating; Kusam / Oksidasi; Dewy / Glowing Finish; Tekstur Gel,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+951,d943c245bef5e1a9_c1,threads,pakai healez hybrid sunscreen.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+952,67e5453ef3fc0e04_c1,x,sekaligus melembabkan cocok banget buat cowo cowo yang tidak suka ribet.,Melembapkan / Hydrating,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+953,4e7c68057a925594_c8,threads,s. shopee. co. id jual labore acne oil correct physical sunscreen shopee indonesia.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+954,0e03242c7fee86d1_c2,threads,bawaannya pengen skip karena takut gerah dan malah membuat wajah berjerawat.,Jerawatan / Breakout; Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+955,c7ce125c86eca26d_c1,threads,25/09/2026 donbella 06/05/2026 membalas yang proteksinya gong brand jepang sih 1. anessa milk 2. biore athlizm.,Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+956,bd94cc5c8c68dac5_c1,threads,"both yang cream ak pakai buat base jgg, kalau spray buat touch upp.",Tekstur Creamy / Lotion; Kemasan Spray / Mist,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+957,086ffb5542fc544a_c2,threads,kelebihan cepat menyerap tanpa meninggalkan rasa lengket atau greasy residue.,Mudah Meresap / Cepat Meresap; Sticky / Lengket; Berminyak / Greasy,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+958,1aa25115ef850597_c1,threads,07/08/2026 surat terbuka untuk ini sudah banyak yang speak up loh kalau packaging sunscreen kalian tidak gunting friendly,Kemasan Tube / Botol,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+959,58a997d7a1650367_c1,threads,aku selalu double cleansing sama cleansing balm walaupun cuma pakai sunscreen,Kemasan Stick / Roll On,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+960,78b2c38fa5d7fc4e_c1,threads,"skin care threads 09/09/2026 kulit ku tipe normal to dry dan aku lagi pakai moisturizer ini tekstur nya watery,",Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+961,794d728f58257eef_c2,threads,kalau pun dipake sendirian tidak membuat abu-abu di kulit.,White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+962,e2ec792d60077665_c1,threads,"iya benar, kurang nyaman sama baunya kaa.",Nyaman di Kulit; Kandungan Parfum / Fragrance,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+963,38b02f681e71d0a9_c2,threads,"i m looking for one that s lightweight, doesn t leave a white cast, and is easy to blend into the skin.",Mudah Diblend / Diratakan; Ringan / Lightweight; White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+964,1c8474f8a3513913_c2,threads,so far baru menemukan anessa mild gel doang itu pun masih ragu-ragu takut teksturnya thick susah di blend.,Susah Diblend / Seret; Berat / Dempul; Tekstur Gel,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+965,f14c57e5d1e76d98_c3,threads,paling tidak banget kalau mukanya abu-abu ya habis pakai sunscreen no no hello.,White Cast,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+966,19a2a94d8babadb2_c2,threads,"it has a light finish, feels comfortable on oily skin, and i didn t experience stinging or irritation.",Nyaman di Kulit; Perih di Mata / Eye Stinging; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+967,6bae4b9a5969cb99_c4,threads,membuat kulit makin berminyak/kusam di siang hari.,Berminyak / Greasy; Kusam / Oksidasi,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+968,3587edcb580aa188_c4,threads,"gass pakai teruss satu-satunya sunscreen yang tidak membuat makeup aku longsor, luv itt!",Luntur / Meleleh,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+969,1eedbe2af1a1d28a_c1,threads,"30/09/2026 jadi rutinitasku sekarang skincare sunscreen makeup simple, tidak perlu mikir panjang. /.",Travel Friendly / Praktis,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+970,594869218b3f8c73_c6,x,sunscreen favorit kalian apa yang tidak membuat white cast?,No White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+971,1054d75331b6b8b1_c2,threads,atau skintific yang ungu sama skin1004 sunscreen stik warna nya biru.,Kemasan Stick / Roll On,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+972,48c26d236641a4f8_c3,x,tipkul ak oily-combi sensitive skin yaa,Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+973,99206b2704ce97fe_c2,x,tapi pengen coba ganti yang lain dulu karena aku lagi jerawat.,Jerawatan / Breakout,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+974,98ed644ceb2ad43e_c2,threads,tapi tidak lengket cobain avo shield daily sunscreen dari mimin nih cepat meresap juga karena texture nya yang watery semoga cocok kaka.,Mudah Meresap / Cepat Meresap; Tidak Lengket; Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+975,edaf59d86067a8aa_c1,threads,"aku pakai skin aqua yang tutup putih ini since 2013, gapernah ganti karena secinta itu sama dia!",Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+976,336486eb8c0d884c_c2,threads,yang ni memang best sangat sebab sesuai untuk sensitive skin and boleh repair skin.,Iritasi / Kemerahan & Gatal,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+977,ca3f8bd9bd79f378_c1,threads,aku pakai physical sunscreen wardah aman kok tidak longsor.,Tipe UV Filter; Sweatproof / Tahan Keringat,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+978,7331ad32cdff41fe_c2,x,"even though usually when the weather's this unpredictable, my skin gets super dry and red really easily, so i end up feeling less confident.",Iritasi / Kemerahan & Gatal,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+979,81013a5767888689_c1,threads,pakai serum + sunscreen ffy kak.,Tekstur Serum,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+980,46127460a1050383_c3,threads,"sudah ada tone up nya tapi tidak yang membuat abu begitu, malah menyesuaikan sama warna kulit.",White Cast; Tone-Up Effect,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+981,6259a1c94a7dc3f8_c2,x,untuk kulit aku yang acne prone cucok siee,Jerawatan / Breakout,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+982,34d95f06aaf8e98e_c3,threads,aroma,Kandungan Parfum / Fragrance,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+983,b6c84a2b5877ac2f_c1,threads,"saya setiap lari tidak sampe belang begitu bang, soalnya gapunya smartwatch.",White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+984,0aafa5dfadeb41a7_c1,x,coba dikasih skintint dikit,Tinted / Coverage,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+985,114df7778d06e917_c1,threads,29/08/2026 geess pleas rekomendasiin sunscreen yang tidak membuat komedoan,Komedo / Pore Clogging,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+986,25b3b06d9a4ef851_c2,threads,kakak mau yang chemical atau physical ka?,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+987,7d38e2ef2e55df85_c1,threads,"kulitku sensitif dan mudah berjerawat kak, pakai ini calming, enteng banget tidak membuat komedoan juga, lov pokoknya.",Jerawatan / Breakout; Komedo / Pore Clogging; Soothing / Calming; Ringan / Lightweight,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+988,6a4cc30ea0ccabb3_c1,threads,"cobain wardah physical sunscreen nya,",Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+989,e36ada4f30740f63_c1,x,natasha physical sunscreen spf50.,Tipe UV Filter; SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+990,174f790875ed567e_c1,threads,teksturnya agak cair,Tekstur Watery / Cair,Positif,Negatif,Negatif,Mayoritas (2/3),Negatif
+991,4a98e101d2029199_c2,threads,bawaannya pengen skip karena takut gerah dan malah membuat wajah berjerawat.,Jerawatan / Breakout; Efek Gerah / Sumuk,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+992,4c897b253ebe2c5a_c1,threads,skin aqua ringan banget tidak dempul,Ringan / Lightweight; No White Cast,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+993,a0f483aaaf886a17_c1,threads,amaterasun physical sunscreen kak 50 spf+++.,Tipe UV Filter,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+994,cb13f58767bb908e_c5,x,dia sudah hybrid glow technology!,Tipe UV Filter; Dewy / Glowing Finish,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+995,74e1ae6b74ce3b30_c2,threads,sebab i pakai 2 ni as they claimed it suits for oily skin tapi then it still leave sticky feeling and my forehead berkilat after few hours.,Sticky / Lengket,Negatif,Negatif,Negatif,Sepakat Penuh (3/3),Negatif
+996,f47762c45ad3fce5_c2,threads,lebih baik investasi ke 1 tube yang sudah borongan multifungsi begini.,Kemasan Tube / Botol,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+997,6c33d7b6877ba7c7_c1,threads,paling kita suka paling best sebab 1 bagi effect mcm pakai skin tint fd,Tinted / Coverage,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+998,572ef18f8b1bd906_c1,threads,"sunscreen 25/09/2026 rekomendasi sunscreen yang proteksi nya benar2 bagus, anti belang.",White Cast,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral
+999,84c3a47c41a4f7c6_c1,threads,22/09/2026 hanasui biru tekstur watery dan ketahanannya mirip banget sama biore biru,Tekstur Watery / Cair,Positif,Positif,Positif,Sepakat Penuh (3/3),Positif
+1000,a338c074e7017545_c1,threads,the originote ceramella sunscreen spf 50 pa+++!,SPF & PA Rating,Netral,Netral,Netral,Sepakat Penuh (3/3),Netral

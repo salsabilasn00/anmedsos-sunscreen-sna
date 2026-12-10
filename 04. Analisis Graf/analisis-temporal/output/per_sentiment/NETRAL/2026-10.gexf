@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gexf xmlns="http://gexf.net/1.3" xmlns:viz="http://gexf.net/1.3/viz" version="1.3">
+  <graph mode="static" defaultedgetype="undirected">
+    <attributes class="node" mode="static">
+      <attribute id="n1" title="mention_count" type="integer"/>
+      <attribute id="n2" title="weighted_degree" type="double"/>
+      <attribute id="n3" title="degree_centrality" type="double"/>
+      <attribute id="n4" title="closeness_centrality" type="double"/>
+      <attribute id="n5" title="betweenness_centrality" type="double"/>
+      <attribute id="n6" title="eigenvector_centrality" type="double"/>
+      <attribute id="n7" title="community" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="Active Skincare Ingredients" label="Active Skincare Ingredients">
+        <attvalues>
+          <attvalue for="n1" value="70"/>
+          <attvalue for="n2" value="59.000000"/>
+          <attvalue for="n3" value="0.340000"/>
+          <attvalue for="n4" value="1.195975"/>
+          <attvalue for="n5" value="0.200408"/>
+          <attvalue for="n6" value="0.254952"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="43.62"/>
+      </node>
+      <node id="Berat / Dempul" label="Berat / Dempul">
+        <attvalues>
+          <attvalue for="n1" value="10"/>
+          <attvalue for="n2" value="17.000000"/>
+          <attvalue for="n3" value="0.240000"/>
+          <attvalue for="n4" value="0.874885"/>
+          <attvalue for="n5" value="0.007279"/>
+          <attvalue for="n6" value="0.049178"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="23.96"/>
+      </node>
+      <node id="Berminyak / Greasy" label="Berminyak / Greasy">
+        <attvalues>
+          <attvalue for="n1" value="38"/>
+          <attvalue for="n2" value="45.000000"/>
+          <attvalue for="n3" value="0.460000"/>
+          <attvalue for="n4" value="1.059406"/>
+          <attvalue for="n5" value="0.119252"/>
+          <attvalue for="n6" value="0.138572"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="37.06"/>
+      </node>
+      <node id="Bruntusan / Fungal Acne" label="Bruntusan / Fungal Acne">
+        <attvalues>
+          <attvalue for="n1" value="5"/>
+          <attvalue for="n2" value="2.000000"/>
+          <attvalue for="n3" value="0.040000"/>
+          <attvalue for="n4" value="0.547930"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.012643"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="16.94"/>
+      </node>
+      <node id="Dewy / Glowing Finish" label="Dewy / Glowing Finish">
+        <attvalues>
+          <attvalue for="n1" value="16"/>
+          <attvalue for="n2" value="18.000000"/>
+          <attvalue for="n3" value="0.260000"/>
+          <attvalue for="n4" value="0.807229"/>
+          <attvalue for="n5" value="0.024490"/>
+          <attvalue for="n6" value="0.047275"/>
+          <attvalue for="n7" value="3"/>
+        </attvalues>
+        <viz:color r="148" g="103" b="189" a="1.0"/>
+        <viz:size value="24.43"/>
+      </node>
+      <node id="Efek Gerah / Sumuk" label="Efek Gerah / Sumuk">
+        <attvalues>
+          <attvalue for="n1" value="8"/>
+          <attvalue for="n2" value="11.000000"/>
+          <attvalue for="n3" value="0.180000"/>
+          <attvalue for="n4" value="0.710640"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.043235"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="21.15"/>
+      </node>
+      <node id="Harga Mahal / Overpriced" label="Harga Mahal / Overpriced">
+        <attvalues>
+          <attvalue for="n1" value="2"/>
+          <attvalue for="n2" value="1.000000"/>
+          <attvalue for="n3" value="0.020000"/>
+          <attvalue for="n4" value="0.497863"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.002304"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="16.47"/>
+      </node>
+      <node id="Harga Murah / Terjangkau" label="Harga Murah / Terjangkau">
+        <attvalues>
+          <attvalue for="n1" value="22"/>
+          <attvalue for="n2" value="15.000000"/>
+          <attvalue for="n3" value="0.200000"/>
+          <attvalue for="n4" value="0.825446"/>
+          <attvalue for="n5" value="0.000816"/>
+          <attvalue for="n6" value="0.034604"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="23.02"/>
+      </node>
+      <node id="Iritasi / Kemerahan &amp; Gatal" label="Iritasi / Kemerahan &amp; Gatal">
+        <attvalues>
+          <attvalue for="n1" value="21"/>
+          <attvalue for="n2" value="14.000000"/>
+          <attvalue for="n3" value="0.220000"/>
+          <attvalue for="n4" value="0.838501"/>
+          <attvalue for="n5" value="0.000844"/>
+          <attvalue for="n6" value="0.046202"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="22.55"/>
+      </node>
+      <node id="Isi Hemat / Awet &amp; Ukuran Besar" label="Isi Hemat / Awet &amp; Ukuran Besar">
+        <attvalues>
+          <attvalue for="n1" value="25"/>
+          <attvalue for="n2" value="40.000000"/>
+          <attvalue for="n3" value="0.100000"/>
+          <attvalue for="n4" value="1.155552"/>
+          <attvalue for="n5" value="0.015510"/>
+          <attvalue for="n6" value="0.420712"/>
+          <attvalue for="n7" value="4"/>
+        </attvalues>
+        <viz:color r="214" g="39" b="40" a="1.0"/>
+        <viz:size value="34.72"/>
+      </node>
+      <node id="Jerawatan / Breakout" label="Jerawatan / Breakout">
+        <attvalues>
+          <attvalue for="n1" value="66"/>
+          <attvalue for="n2" value="53.000000"/>
+          <attvalue for="n3" value="0.460000"/>
+          <attvalue for="n4" value="1.091542"/>
+          <attvalue for="n5" value="0.093878"/>
+          <attvalue for="n6" value="0.160317"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="40.81"/>
+      </node>
+      <node id="Kandungan Alkohol" label="Kandungan Alkohol">
+        <attvalues>
+          <attvalue for="n1" value="1"/>
+          <attvalue for="n2" value="1.000000"/>
+          <attvalue for="n3" value="0.020000"/>
+          <attvalue for="n4" value="0.485428"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.001832"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="16.47"/>
+      </node>
+      <node id="Kandungan Parfum / Fragrance" label="Kandungan Parfum / Fragrance">
+        <attvalues>
+          <attvalue for="n1" value="5"/>
+          <attvalue for="n2" value="2.000000"/>
+          <attvalue for="n3" value="0.040000"/>
+          <attvalue for="n4" value="0.520393"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.004097"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="16.94"/>
+      </node>
+      <node id="Kebocoran / Kerusakan Kemasan" label="Kebocoran / Kerusakan Kemasan">
+        <attvalues>
+          <attvalue for="n1" value="1"/>
+          <attvalue for="n2" value="0.000000"/>
+          <attvalue for="n3" value="0.000000"/>
+          <attvalue for="n4" value="0.000000"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.000000"/>
+          <attvalue for="n7" value="5"/>
+        </attvalues>
+        <viz:color r="23" g="190" b="207" a="1.0"/>
+        <viz:size value="16.0"/>
+      </node>
+      <node id="Kemasan Cushion / Compact" label="Kemasan Cushion / Compact">
+        <attvalues>
+          <attvalue for="n1" value="17"/>
+          <attvalue for="n2" value="12.000000"/>
+          <attvalue for="n3" value="0.160000"/>
+          <attvalue for="n4" value="0.816537"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.029771"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="21.62"/>
+      </node>
+      <node id="Kemasan Spray / Mist" label="Kemasan Spray / Mist">
+        <attvalues>
+          <attvalue for="n1" value="7"/>
+          <attvalue for="n2" value="4.000000"/>
+          <attvalue for="n3" value="0.080000"/>
+          <attvalue for="n4" value="0.524626"/>
+          <attvalue for="n5" value="0.037551"/>
+          <attvalue for="n6" value="0.003327"/>
+          <attvalue for="n7" value="3"/>
+        </attvalues>
+        <viz:color r="148" g="103" b="189" a="1.0"/>
+        <viz:size value="17.87"/>
+      </node>
+      <node id="Kemasan Stick / Roll On" label="Kemasan Stick / Roll On">
+        <attvalues>
+          <attvalue for="n1" value="7"/>
+          <attvalue for="n2" value="2.000000"/>
+          <attvalue for="n3" value="0.040000"/>
+          <attvalue for="n4" value="0.508825"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.003255"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="16.94"/>
+      </node>
+      <node id="Kemasan Tube / Botol" label="Kemasan Tube / Botol">
+        <attvalues>
+          <attvalue for="n1" value="17"/>
+          <attvalue for="n2" value="6.000000"/>
+          <attvalue for="n3" value="0.100000"/>
+          <attvalue for="n4" value="0.703686"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.022550"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="18.81"/>
+      </node>
+      <node id="Komedo / Pore Clogging" label="Komedo / Pore Clogging">
+        <attvalues>
+          <attvalue for="n1" value="6"/>
+          <attvalue for="n2" value="8.000000"/>
+          <attvalue for="n3" value="0.160000"/>
+          <attvalue for="n4" value="0.595352"/>
+          <attvalue for="n5" value="0.000816"/>
+          <attvalue for="n6" value="0.027622"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="19.74"/>
+      </node>
+      <node id="Kulit Kering Ketarik / Mengelupas" label="Kulit Kering Ketarik / Mengelupas">
+        <attvalues>
+          <attvalue for="n1" value="28"/>
+          <attvalue for="n2" value="32.000000"/>
+          <attvalue for="n3" value="0.280000"/>
+          <attvalue for="n4" value="1.056789"/>
+          <attvalue for="n5" value="0.027687"/>
+          <attvalue for="n6" value="0.100968"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="30.98"/>
+      </node>
+      <node id="Kusam / Oksidasi" label="Kusam / Oksidasi">
+        <attvalues>
+          <attvalue for="n1" value="22"/>
+          <attvalue for="n2" value="22.000000"/>
+          <attvalue for="n3" value="0.320000"/>
+          <attvalue for="n4" value="0.887935"/>
+          <attvalue for="n5" value="0.005878"/>
+          <attvalue for="n6" value="0.053009"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="26.3"/>
+      </node>
+      <node id="Lama Meresap" label="Lama Meresap">
+        <attvalues>
+          <attvalue for="n1" value="1"/>
+          <attvalue for="n2" value="0.000000"/>
+          <attvalue for="n3" value="0.000000"/>
+          <attvalue for="n4" value="0.000000"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.000000"/>
+          <attvalue for="n7" value="7"/>
+        </attvalues>
+        <viz:color r="188" g="189" b="34" a="1.0"/>
+        <viz:size value="16.0"/>
+      </node>
+      <node id="Luntur / Meleleh" label="Luntur / Meleleh">
+        <attvalues>
+          <attvalue for="n1" value="3"/>
+          <attvalue for="n2" value="4.000000"/>
+          <attvalue for="n3" value="0.080000"/>
+          <attvalue for="n4" value="0.532059"/>
+          <attvalue for="n5" value="0.000272"/>
+          <attvalue for="n6" value="0.003965"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="17.87"/>
+      </node>
+      <node id="Matte Finish / Oil Control" label="Matte Finish / Oil Control">
+        <attvalues>
+          <attvalue for="n1" value="30"/>
+          <attvalue for="n2" value="20.000000"/>
+          <attvalue for="n3" value="0.260000"/>
+          <attvalue for="n4" value="0.884096"/>
+          <attvalue for="n5" value="0.034286"/>
+          <attvalue for="n6" value="0.057635"/>
+          <attvalue for="n7" value="3"/>
+        </attvalues>
+        <viz:color r="148" g="103" b="189" a="1.0"/>
+        <viz:size value="25.36"/>
+      </node>
+      <node id="Melembapkan / Hydrating" label="Melembapkan / Hydrating">
+        <attvalues>
+          <attvalue for="n1" value="44"/>
+          <attvalue for="n2" value="25.000000"/>
+          <attvalue for="n3" value="0.360000"/>
+          <attvalue for="n4" value="0.891818"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.081820"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="27.7"/>
+      </node>
+      <node id="Mudah Diblend / Diratakan" label="Mudah Diblend / Diratakan">
+        <attvalues>
+          <attvalue for="n1" value="2"/>
+          <attvalue for="n2" value="0.000000"/>
+          <attvalue for="n3" value="0.000000"/>
+          <attvalue for="n4" value="0.000000"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.000000"/>
+          <attvalue for="n7" value="6"/>
+        </attvalues>
+        <viz:color r="227" g="119" b="194" a="1.0"/>
+        <viz:size value="16.0"/>
+      </node>
+      <node id="Mudah Meresap / Cepat Meresap" label="Mudah Meresap / Cepat Meresap">
+        <attvalues>
+          <attvalue for="n1" value="2"/>
+          <attvalue for="n2" value="4.000000"/>
+          <attvalue for="n3" value="0.080000"/>
+          <attvalue for="n4" value="0.543677"/>
+          <attvalue for="n5" value="0.000408"/>
+          <attvalue for="n6" value="0.005491"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="17.87"/>
+      </node>
+      <node id="No White Cast" label="No White Cast">
+        <attvalues>
+          <attvalue for="n1" value="16"/>
+          <attvalue for="n2" value="22.000000"/>
+          <attvalue for="n3" value="0.280000"/>
+          <attvalue for="n4" value="0.960837"/>
+          <attvalue for="n5" value="0.003673"/>
+          <attvalue for="n6" value="0.073118"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="26.3"/>
+      </node>
+      <node id="Non-Comedogenic / Aman Pori" label="Non-Comedogenic / Aman Pori">
+        <attvalues>
+          <attvalue for="n1" value="6"/>
+          <attvalue for="n2" value="10.000000"/>
+          <attvalue for="n3" value="0.160000"/>
+          <attvalue for="n4" value="0.824927"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.035921"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="20.68"/>
+      </node>
+      <node id="Nyaman di Kulit" label="Nyaman di Kulit">
+        <attvalues>
+          <attvalue for="n1" value="5"/>
+          <attvalue for="n2" value="5.000000"/>
+          <attvalue for="n3" value="0.100000"/>
+          <attvalue for="n4" value="0.536546"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.005628"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="18.34"/>
+      </node>
+      <node id="Perih di Mata / Eye Stinging" label="Perih di Mata / Eye Stinging">
+        <attvalues>
+          <attvalue for="n1" value="8"/>
+          <attvalue for="n2" value="7.000000"/>
+          <attvalue for="n3" value="0.140000"/>
+          <attvalue for="n4" value="0.604559"/>
+          <attvalue for="n5" value="0.001633"/>
+          <attvalue for="n6" value="0.019584"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="19.28"/>
+      </node>
+      <node id="Pilling / Peeling" label="Pilling / Peeling">
+        <attvalues>
+          <attvalue for="n1" value="5"/>
+          <attvalue for="n2" value="5.000000"/>
+          <attvalue for="n3" value="0.100000"/>
+          <attvalue for="n4" value="0.582101"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.028128"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="18.34"/>
+      </node>
+      <node id="Reapply Friendly" label="Reapply Friendly">
+        <attvalues>
+          <attvalue for="n1" value="7"/>
+          <attvalue for="n2" value="1.000000"/>
+          <attvalue for="n3" value="0.020000"/>
+          <attvalue for="n4" value="0.339292"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.000074"/>
+          <attvalue for="n7" value="3"/>
+        </attvalues>
+        <viz:color r="148" g="103" b="189" a="1.0"/>
+        <viz:size value="16.47"/>
+      </node>
+      <node id="Ringan / Lightweight" label="Ringan / Lightweight">
+        <attvalues>
+          <attvalue for="n1" value="27"/>
+          <attvalue for="n2" value="43.000000"/>
+          <attvalue for="n3" value="0.420000"/>
+          <attvalue for="n4" value="1.128555"/>
+          <attvalue for="n5" value="0.195646"/>
+          <attvalue for="n6" value="0.144513"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="36.13"/>
+      </node>
+      <node id="SPF &amp; PA Rating" label="SPF &amp; PA Rating">
+        <attvalues>
+          <attvalue for="n1" value="119"/>
+          <attvalue for="n2" value="94.000000"/>
+          <attvalue for="n3" value="0.520000"/>
+          <attvalue for="n4" value="1.228448"/>
+          <attvalue for="n5" value="0.337374"/>
+          <attvalue for="n6" value="0.538428"/>
+          <attvalue for="n7" value="4"/>
+        </attvalues>
+        <viz:color r="214" g="39" b="40" a="1.0"/>
+        <viz:size value="60.0"/>
+      </node>
+      <node id="Sensasi Panas / Sunburn" label="Sensasi Panas / Sunburn">
+        <attvalues>
+          <attvalue for="n1" value="3"/>
+          <attvalue for="n2" value="1.000000"/>
+          <attvalue for="n3" value="0.020000"/>
+          <attvalue for="n4" value="0.539017"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.012026"/>
+          <attvalue for="n7" value="4"/>
+        </attvalues>
+        <viz:color r="214" g="39" b="40" a="1.0"/>
+        <viz:size value="16.47"/>
+      </node>
+      <node id="Soothing / Calming" label="Soothing / Calming">
+        <attvalues>
+          <attvalue for="n1" value="25"/>
+          <attvalue for="n2" value="28.000000"/>
+          <attvalue for="n3" value="0.240000"/>
+          <attvalue for="n4" value="1.047892"/>
+          <attvalue for="n5" value="0.043673"/>
+          <attvalue for="n6" value="0.118122"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="29.11"/>
+      </node>
+      <node id="Sticky / Lengket" label="Sticky / Lengket">
+        <attvalues>
+          <attvalue for="n1" value="4"/>
+          <attvalue for="n2" value="2.000000"/>
+          <attvalue for="n3" value="0.040000"/>
+          <attvalue for="n4" value="0.520904"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.004861"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="16.94"/>
+      </node>
+      <node id="Sweatproof / Tahan Keringat" label="Sweatproof / Tahan Keringat">
+        <attvalues>
+          <attvalue for="n1" value="14"/>
+          <attvalue for="n2" value="9.000000"/>
+          <attvalue for="n3" value="0.180000"/>
+          <attvalue for="n4" value="0.620474"/>
+          <attvalue for="n5" value="0.004517"/>
+          <attvalue for="n6" value="0.014064"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="20.21"/>
+      </node>
+      <node id="Tekstur Creamy / Lotion" label="Tekstur Creamy / Lotion">
+        <attvalues>
+          <attvalue for="n1" value="23"/>
+          <attvalue for="n2" value="29.000000"/>
+          <attvalue for="n3" value="0.400000"/>
+          <attvalue for="n4" value="0.981507"/>
+          <attvalue for="n5" value="0.089796"/>
+          <attvalue for="n6" value="0.082010"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="29.57"/>
+      </node>
+      <node id="Tekstur Gel" label="Tekstur Gel">
+        <attvalues>
+          <attvalue for="n1" value="29"/>
+          <attvalue for="n2" value="46.000000"/>
+          <attvalue for="n3" value="0.360000"/>
+          <attvalue for="n4" value="1.150001"/>
+          <attvalue for="n5" value="0.069796"/>
+          <attvalue for="n6" value="0.209943"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="37.53"/>
+      </node>
+      <node id="Tekstur Serum" label="Tekstur Serum">
+        <attvalues>
+          <attvalue for="n1" value="47"/>
+          <attvalue for="n2" value="42.000000"/>
+          <attvalue for="n3" value="0.260000"/>
+          <attvalue for="n4" value="1.145558"/>
+          <attvalue for="n5" value="0.018776"/>
+          <attvalue for="n6" value="0.183569"/>
+          <attvalue for="n7" value="2"/>
+        </attvalues>
+        <viz:color r="44" g="160" b="44" a="1.0"/>
+        <viz:size value="35.66"/>
+      </node>
+      <node id="Tekstur Watery / Cair" label="Tekstur Watery / Cair">
+        <attvalues>
+          <attvalue for="n1" value="34"/>
+          <attvalue for="n2" value="56.000000"/>
+          <attvalue for="n3" value="0.260000"/>
+          <attvalue for="n4" value="1.164063"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.466212"/>
+          <attvalue for="n7" value="4"/>
+        </attvalues>
+        <viz:color r="214" g="39" b="40" a="1.0"/>
+        <viz:size value="42.21"/>
+      </node>
+      <node id="Tidak Lengket" label="Tidak Lengket">
+        <attvalues>
+          <attvalue for="n1" value="8"/>
+          <attvalue for="n2" value="13.000000"/>
+          <attvalue for="n3" value="0.200000"/>
+          <attvalue for="n4" value="0.881002"/>
+          <attvalue for="n5" value="0.000408"/>
+          <attvalue for="n6" value="0.038918"/>
+          <attvalue for="n7" value="1"/>
+        </attvalues>
+        <viz:color r="255" g="127" b="14" a="1.0"/>
+        <viz:size value="22.09"/>
+      </node>
+      <node id="Tinted / Coverage" label="Tinted / Coverage">
+        <attvalues>
+          <attvalue for="n1" value="76"/>
+          <attvalue for="n2" value="37.000000"/>
+          <attvalue for="n3" value="0.420000"/>
+          <attvalue for="n4" value="1.033711"/>
+          <attvalue for="n5" value="0.085878"/>
+          <attvalue for="n6" value="0.103168"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="33.32"/>
+      </node>
+      <node id="Tipe UV Filter" label="Tipe UV Filter">
+        <attvalues>
+          <attvalue for="n1" value="64"/>
+          <attvalue for="n2" value="30.000000"/>
+          <attvalue for="n3" value="0.340000"/>
+          <attvalue for="n4" value="1.078868"/>
+          <attvalue for="n5" value="0.055510"/>
+          <attvalue for="n6" value="0.118654"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="30.04"/>
+      </node>
+      <node id="Tone-Up Effect" label="Tone-Up Effect">
+        <attvalues>
+          <attvalue for="n1" value="60"/>
+          <attvalue for="n2" value="32.000000"/>
+          <attvalue for="n3" value="0.300000"/>
+          <attvalue for="n4" value="1.066855"/>
+          <attvalue for="n5" value="0.057959"/>
+          <attvalue for="n6" value="0.111516"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="30.98"/>
+      </node>
+      <node id="Travel Friendly / Praktis" label="Travel Friendly / Praktis">
+        <attvalues>
+          <attvalue for="n1" value="17"/>
+          <attvalue for="n2" value="5.000000"/>
+          <attvalue for="n3" value="0.100000"/>
+          <attvalue for="n4" value="0.570919"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.014159"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="18.34"/>
+      </node>
+      <node id="Under-Makeup Friendly" label="Under-Makeup Friendly">
+        <attvalues>
+          <attvalue for="n1" value="1"/>
+          <attvalue for="n2" value="2.000000"/>
+          <attvalue for="n3" value="0.040000"/>
+          <attvalue for="n4" value="0.520327"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.004151"/>
+          <attvalue for="n7" value="3"/>
+        </attvalues>
+        <viz:color r="148" g="103" b="189" a="1.0"/>
+        <viz:size value="16.94"/>
+      </node>
+      <node id="Waterproof / Tahan Air" label="Waterproof / Tahan Air">
+        <attvalues>
+          <attvalue for="n1" value="9"/>
+          <attvalue for="n2" value="8.000000"/>
+          <attvalue for="n3" value="0.160000"/>
+          <attvalue for="n4" value="0.593194"/>
+          <attvalue for="n5" value="0.000000"/>
+          <attvalue for="n6" value="0.019247"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="19.74"/>
+      </node>
+      <node id="White Cast" label="White Cast">
+        <attvalues>
+          <attvalue for="n1" value="18"/>
+          <attvalue for="n2" value="20.000000"/>
+          <attvalue for="n3" value="0.280000"/>
+          <attvalue for="n4" value="0.813916"/>
+          <attvalue for="n5" value="0.000816"/>
+          <attvalue for="n6" value="0.061213"/>
+          <attvalue for="n7" value="0"/>
+        </attvalues>
+        <viz:color r="31" g="119" b="180" a="1.0"/>
+        <viz:size value="25.36"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="0" source="Active Skincare Ingredients" target="Berminyak / Greasy" weight="4.0"/>
+      <edge id="1" source="Active Skincare Ingredients" target="Dewy / Glowing Finish" weight="1.0"/>
+      <edge id="2" source="Active Skincare Ingredients" target="Jerawatan / Breakout" weight="3.0"/>
+      <edge id="3" source="Active Skincare Ingredients" target="Kulit Kering Ketarik / Mengelupas" weight="3.0"/>
+      <edge id="4" source="Active Skincare Ingredients" target="Kusam / Oksidasi" weight="1.0"/>
+      <edge id="5" source="Active Skincare Ingredients" target="Matte Finish / Oil Control" weight="1.0"/>
+      <edge id="6" source="Active Skincare Ingredients" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="7" source="Active Skincare Ingredients" target="Pilling / Peeling" weight="1.0"/>
+      <edge id="8" source="Active Skincare Ingredients" target="SPF &amp; PA Rating" weight="6.0"/>
+      <edge id="9" source="Active Skincare Ingredients" target="Soothing / Calming" weight="6.0"/>
+      <edge id="10" source="Active Skincare Ingredients" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="11" source="Active Skincare Ingredients" target="Tekstur Creamy / Lotion" weight="4.0"/>
+      <edge id="12" source="Active Skincare Ingredients" target="Tekstur Gel" weight="6.0"/>
+      <edge id="13" source="Active Skincare Ingredients" target="Tekstur Serum" weight="17.0"/>
+      <edge id="14" source="Active Skincare Ingredients" target="Tekstur Watery / Cair" weight="2.0"/>
+      <edge id="15" source="Active Skincare Ingredients" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="16" source="Active Skincare Ingredients" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="17" source="Berat / Dempul" target="Berminyak / Greasy" weight="1.0"/>
+      <edge id="18" source="Berat / Dempul" target="Harga Murah / Terjangkau" weight="1.0"/>
+      <edge id="19" source="Berat / Dempul" target="Jerawatan / Breakout" weight="2.0"/>
+      <edge id="20" source="Berat / Dempul" target="Matte Finish / Oil Control" weight="1.0"/>
+      <edge id="21" source="Berat / Dempul" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="22" source="Berat / Dempul" target="Non-Comedogenic / Aman Pori" weight="1.0"/>
+      <edge id="23" source="Berat / Dempul" target="Nyaman di Kulit" weight="1.0"/>
+      <edge id="24" source="Berat / Dempul" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="25" source="Berat / Dempul" target="Tekstur Creamy / Lotion" weight="2.0"/>
+      <edge id="26" source="Berat / Dempul" target="Tekstur Gel" weight="3.0"/>
+      <edge id="27" source="Berat / Dempul" target="Tekstur Watery / Cair" weight="1.0"/>
+      <edge id="28" source="Berat / Dempul" target="White Cast" weight="2.0"/>
+      <edge id="29" source="Berminyak / Greasy" target="Dewy / Glowing Finish" weight="1.0"/>
+      <edge id="30" source="Berminyak / Greasy" target="Efek Gerah / Sumuk" weight="2.0"/>
+      <edge id="31" source="Berminyak / Greasy" target="Harga Murah / Terjangkau" weight="1.0"/>
+      <edge id="32" source="Berminyak / Greasy" target="Jerawatan / Breakout" weight="9.0"/>
+      <edge id="33" source="Berminyak / Greasy" target="Komedo / Pore Clogging" weight="1.0"/>
+      <edge id="34" source="Berminyak / Greasy" target="Kusam / Oksidasi" weight="1.0"/>
+      <edge id="35" source="Berminyak / Greasy" target="Luntur / Meleleh" weight="1.0"/>
+      <edge id="36" source="Berminyak / Greasy" target="Matte Finish / Oil Control" weight="1.0"/>
+      <edge id="37" source="Berminyak / Greasy" target="Melembapkan / Hydrating" weight="2.0"/>
+      <edge id="38" source="Berminyak / Greasy" target="Non-Comedogenic / Aman Pori" weight="1.0"/>
+      <edge id="39" source="Berminyak / Greasy" target="Nyaman di Kulit" weight="1.0"/>
+      <edge id="40" source="Berminyak / Greasy" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="41" source="Berminyak / Greasy" target="Soothing / Calming" weight="4.0"/>
+      <edge id="42" source="Berminyak / Greasy" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="43" source="Berminyak / Greasy" target="Tekstur Gel" weight="2.0"/>
+      <edge id="44" source="Berminyak / Greasy" target="Tekstur Serum" weight="5.0"/>
+      <edge id="45" source="Berminyak / Greasy" target="Tekstur Watery / Cair" weight="2.0"/>
+      <edge id="46" source="Berminyak / Greasy" target="Tidak Lengket" weight="1.0"/>
+      <edge id="47" source="Berminyak / Greasy" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="48" source="Berminyak / Greasy" target="Under-Makeup Friendly" weight="1.0"/>
+      <edge id="49" source="Berminyak / Greasy" target="White Cast" weight="1.0"/>
+      <edge id="50" source="Bruntusan / Fungal Acne" target="Komedo / Pore Clogging" weight="1.0"/>
+      <edge id="51" source="Bruntusan / Fungal Acne" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="52" source="Dewy / Glowing Finish" target="Jerawatan / Breakout" weight="1.0"/>
+      <edge id="53" source="Dewy / Glowing Finish" target="Kemasan Spray / Mist" weight="1.0"/>
+      <edge id="54" source="Dewy / Glowing Finish" target="Kulit Kering Ketarik / Mengelupas" weight="1.0"/>
+      <edge id="55" source="Dewy / Glowing Finish" target="Matte Finish / Oil Control" weight="5.0"/>
+      <edge id="56" source="Dewy / Glowing Finish" target="No White Cast" weight="1.0"/>
+      <edge id="57" source="Dewy / Glowing Finish" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="58" source="Dewy / Glowing Finish" target="Soothing / Calming" weight="1.0"/>
+      <edge id="59" source="Dewy / Glowing Finish" target="Tinted / Coverage" weight="2.0"/>
+      <edge id="60" source="Dewy / Glowing Finish" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="61" source="Dewy / Glowing Finish" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="62" source="Dewy / Glowing Finish" target="Under-Makeup Friendly" weight="1.0"/>
+      <edge id="63" source="Efek Gerah / Sumuk" target="Kusam / Oksidasi" weight="2.0"/>
+      <edge id="64" source="Efek Gerah / Sumuk" target="Non-Comedogenic / Aman Pori" weight="1.0"/>
+      <edge id="65" source="Efek Gerah / Sumuk" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="66" source="Efek Gerah / Sumuk" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="67" source="Efek Gerah / Sumuk" target="Tekstur Gel" weight="1.0"/>
+      <edge id="68" source="Efek Gerah / Sumuk" target="Tekstur Watery / Cair" weight="1.0"/>
+      <edge id="69" source="Efek Gerah / Sumuk" target="Tidak Lengket" weight="1.0"/>
+      <edge id="70" source="Efek Gerah / Sumuk" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="71" source="Harga Mahal / Overpriced" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="72" source="Harga Murah / Terjangkau" target="Jerawatan / Breakout" weight="2.0"/>
+      <edge id="73" source="Harga Murah / Terjangkau" target="Kulit Kering Ketarik / Mengelupas" weight="1.0"/>
+      <edge id="74" source="Harga Murah / Terjangkau" target="Kusam / Oksidasi" weight="1.0"/>
+      <edge id="75" source="Harga Murah / Terjangkau" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="76" source="Harga Murah / Terjangkau" target="Tekstur Serum" weight="1.0"/>
+      <edge id="77" source="Harga Murah / Terjangkau" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="78" source="Harga Murah / Terjangkau" target="Tone-Up Effect" weight="3.0"/>
+      <edge id="79" source="Harga Murah / Terjangkau" target="White Cast" weight="3.0"/>
+      <edge id="80" source="Iritasi / Kemerahan &amp; Gatal" target="Jerawatan / Breakout" weight="2.0"/>
+      <edge id="81" source="Iritasi / Kemerahan &amp; Gatal" target="Kulit Kering Ketarik / Mengelupas" weight="1.0"/>
+      <edge id="82" source="Iritasi / Kemerahan &amp; Gatal" target="Matte Finish / Oil Control" weight="1.0"/>
+      <edge id="83" source="Iritasi / Kemerahan &amp; Gatal" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="84" source="Iritasi / Kemerahan &amp; Gatal" target="Nyaman di Kulit" weight="1.0"/>
+      <edge id="85" source="Iritasi / Kemerahan &amp; Gatal" target="Perih di Mata / Eye Stinging" weight="1.0"/>
+      <edge id="86" source="Iritasi / Kemerahan &amp; Gatal" target="SPF &amp; PA Rating" weight="2.0"/>
+      <edge id="87" source="Iritasi / Kemerahan &amp; Gatal" target="Tinted / Coverage" weight="2.0"/>
+      <edge id="88" source="Iritasi / Kemerahan &amp; Gatal" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="89" source="Iritasi / Kemerahan &amp; Gatal" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="90" source="Iritasi / Kemerahan &amp; Gatal" target="White Cast" weight="1.0"/>
+      <edge id="91" source="Isi Hemat / Awet &amp; Ukuran Besar" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="92" source="Isi Hemat / Awet &amp; Ukuran Besar" target="SPF &amp; PA Rating" weight="19.0"/>
+      <edge id="93" source="Isi Hemat / Awet &amp; Ukuran Besar" target="Tekstur Watery / Cair" weight="18.0"/>
+      <edge id="94" source="Isi Hemat / Awet &amp; Ukuran Besar" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="95" source="Isi Hemat / Awet &amp; Ukuran Besar" target="Travel Friendly / Praktis" weight="1.0"/>
+      <edge id="96" source="Jerawatan / Breakout" target="Kemasan Cushion / Compact" weight="1.0"/>
+      <edge id="97" source="Jerawatan / Breakout" target="Komedo / Pore Clogging" weight="1.0"/>
+      <edge id="98" source="Jerawatan / Breakout" target="Kulit Kering Ketarik / Mengelupas" weight="6.0"/>
+      <edge id="99" source="Jerawatan / Breakout" target="Melembapkan / Hydrating" weight="4.0"/>
+      <edge id="100" source="Jerawatan / Breakout" target="No White Cast" weight="1.0"/>
+      <edge id="101" source="Jerawatan / Breakout" target="Non-Comedogenic / Aman Pori" weight="1.0"/>
+      <edge id="102" source="Jerawatan / Breakout" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="103" source="Jerawatan / Breakout" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="104" source="Jerawatan / Breakout" target="Soothing / Calming" weight="1.0"/>
+      <edge id="105" source="Jerawatan / Breakout" target="Tekstur Creamy / Lotion" weight="2.0"/>
+      <edge id="106" source="Jerawatan / Breakout" target="Tekstur Gel" weight="4.0"/>
+      <edge id="107" source="Jerawatan / Breakout" target="Tekstur Serum" weight="1.0"/>
+      <edge id="108" source="Jerawatan / Breakout" target="Tekstur Watery / Cair" weight="2.0"/>
+      <edge id="109" source="Jerawatan / Breakout" target="Tinted / Coverage" weight="3.0"/>
+      <edge id="110" source="Jerawatan / Breakout" target="Tipe UV Filter" weight="3.0"/>
+      <edge id="111" source="Jerawatan / Breakout" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="112" source="Jerawatan / Breakout" target="White Cast" weight="1.0"/>
+      <edge id="113" source="Kandungan Alkohol" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="114" source="Kandungan Parfum / Fragrance" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="115" source="Kandungan Parfum / Fragrance" target="Tidak Lengket" weight="1.0"/>
+      <edge id="116" source="Kemasan Cushion / Compact" target="Kusam / Oksidasi" weight="1.0"/>
+      <edge id="117" source="Kemasan Cushion / Compact" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="118" source="Kemasan Cushion / Compact" target="Tekstur Serum" weight="2.0"/>
+      <edge id="119" source="Kemasan Cushion / Compact" target="Tinted / Coverage" weight="3.0"/>
+      <edge id="120" source="Kemasan Cushion / Compact" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="121" source="Kemasan Cushion / Compact" target="Tone-Up Effect" weight="2.0"/>
+      <edge id="122" source="Kemasan Cushion / Compact" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="123" source="Kemasan Spray / Mist" target="Perih di Mata / Eye Stinging" weight="1.0"/>
+      <edge id="124" source="Kemasan Spray / Mist" target="Reapply Friendly" weight="1.0"/>
+      <edge id="125" source="Kemasan Spray / Mist" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="126" source="Kemasan Stick / Roll On" target="Komedo / Pore Clogging" weight="1.0"/>
+      <edge id="127" source="Kemasan Stick / Roll On" target="Soothing / Calming" weight="1.0"/>
+      <edge id="128" source="Kemasan Tube / Botol" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="129" source="Kemasan Tube / Botol" target="Tekstur Gel" weight="1.0"/>
+      <edge id="130" source="Kemasan Tube / Botol" target="Tekstur Watery / Cair" weight="1.0"/>
+      <edge id="131" source="Kemasan Tube / Botol" target="Tipe UV Filter" weight="2.0"/>
+      <edge id="132" source="Kemasan Tube / Botol" target="Travel Friendly / Praktis" weight="1.0"/>
+      <edge id="133" source="Komedo / Pore Clogging" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="134" source="Komedo / Pore Clogging" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="135" source="Komedo / Pore Clogging" target="Soothing / Calming" weight="1.0"/>
+      <edge id="136" source="Komedo / Pore Clogging" target="Tekstur Serum" weight="1.0"/>
+      <edge id="137" source="Kulit Kering Ketarik / Mengelupas" target="Kusam / Oksidasi" weight="4.0"/>
+      <edge id="138" source="Kulit Kering Ketarik / Mengelupas" target="Melembapkan / Hydrating" weight="2.0"/>
+      <edge id="139" source="Kulit Kering Ketarik / Mengelupas" target="No White Cast" weight="2.0"/>
+      <edge id="140" source="Kulit Kering Ketarik / Mengelupas" target="Ringan / Lightweight" weight="3.0"/>
+      <edge id="141" source="Kulit Kering Ketarik / Mengelupas" target="SPF &amp; PA Rating" weight="2.0"/>
+      <edge id="142" source="Kulit Kering Ketarik / Mengelupas" target="Tekstur Creamy / Lotion" weight="3.0"/>
+      <edge id="143" source="Kulit Kering Ketarik / Mengelupas" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="144" source="Kulit Kering Ketarik / Mengelupas" target="Tone-Up Effect" weight="2.0"/>
+      <edge id="145" source="Kulit Kering Ketarik / Mengelupas" target="White Cast" weight="1.0"/>
+      <edge id="146" source="Kusam / Oksidasi" target="Matte Finish / Oil Control" weight="1.0"/>
+      <edge id="147" source="Kusam / Oksidasi" target="No White Cast" weight="1.0"/>
+      <edge id="148" source="Kusam / Oksidasi" target="Perih di Mata / Eye Stinging" weight="1.0"/>
+      <edge id="149" source="Kusam / Oksidasi" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="150" source="Kusam / Oksidasi" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="151" source="Kusam / Oksidasi" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="152" source="Kusam / Oksidasi" target="Tinted / Coverage" weight="2.0"/>
+      <edge id="153" source="Kusam / Oksidasi" target="Tone-Up Effect" weight="2.0"/>
+      <edge id="154" source="Kusam / Oksidasi" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="155" source="Kusam / Oksidasi" target="White Cast" weight="1.0"/>
+      <edge id="156" source="Luntur / Meleleh" target="Nyaman di Kulit" weight="1.0"/>
+      <edge id="157" source="Luntur / Meleleh" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="158" source="Luntur / Meleleh" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="159" source="Matte Finish / Oil Control" target="Melembapkan / Hydrating" weight="1.0"/>
+      <edge id="160" source="Matte Finish / Oil Control" target="Ringan / Lightweight" weight="3.0"/>
+      <edge id="161" source="Matte Finish / Oil Control" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="162" source="Matte Finish / Oil Control" target="Soothing / Calming" weight="2.0"/>
+      <edge id="163" source="Matte Finish / Oil Control" target="Tekstur Gel" weight="1.0"/>
+      <edge id="164" source="Matte Finish / Oil Control" target="Tekstur Serum" weight="1.0"/>
+      <edge id="165" source="Matte Finish / Oil Control" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="166" source="Melembapkan / Hydrating" target="No White Cast" weight="1.0"/>
+      <edge id="167" source="Melembapkan / Hydrating" target="Ringan / Lightweight" weight="2.0"/>
+      <edge id="168" source="Melembapkan / Hydrating" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="169" source="Melembapkan / Hydrating" target="Soothing / Calming" weight="1.0"/>
+      <edge id="170" source="Melembapkan / Hydrating" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="171" source="Melembapkan / Hydrating" target="Tekstur Serum" weight="2.0"/>
+      <edge id="172" source="Melembapkan / Hydrating" target="Tidak Lengket" weight="1.0"/>
+      <edge id="173" source="Melembapkan / Hydrating" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="174" source="Melembapkan / Hydrating" target="White Cast" weight="1.0"/>
+      <edge id="175" source="Mudah Meresap / Cepat Meresap" target="No White Cast" weight="1.0"/>
+      <edge id="176" source="Mudah Meresap / Cepat Meresap" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="177" source="Mudah Meresap / Cepat Meresap" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="178" source="Mudah Meresap / Cepat Meresap" target="Travel Friendly / Praktis" weight="1.0"/>
+      <edge id="179" source="No White Cast" target="Ringan / Lightweight" weight="6.0"/>
+      <edge id="180" source="No White Cast" target="SPF &amp; PA Rating" weight="3.0"/>
+      <edge id="181" source="No White Cast" target="Sticky / Lengket" weight="1.0"/>
+      <edge id="182" source="No White Cast" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="183" source="No White Cast" target="Tidak Lengket" weight="1.0"/>
+      <edge id="184" source="No White Cast" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="185" source="No White Cast" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="186" source="No White Cast" target="White Cast" weight="1.0"/>
+      <edge id="187" source="Non-Comedogenic / Aman Pori" target="Tekstur Creamy / Lotion" weight="1.0"/>
+      <edge id="188" source="Non-Comedogenic / Aman Pori" target="Tekstur Gel" weight="3.0"/>
+      <edge id="189" source="Non-Comedogenic / Aman Pori" target="Tekstur Watery / Cair" weight="1.0"/>
+      <edge id="190" source="Non-Comedogenic / Aman Pori" target="Tidak Lengket" weight="1.0"/>
+      <edge id="191" source="Nyaman di Kulit" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="192" source="Perih di Mata / Eye Stinging" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="193" source="Perih di Mata / Eye Stinging" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="194" source="Perih di Mata / Eye Stinging" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="195" source="Perih di Mata / Eye Stinging" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="196" source="Pilling / Peeling" target="Ringan / Lightweight" weight="1.0"/>
+      <edge id="197" source="Pilling / Peeling" target="SPF &amp; PA Rating" weight="1.0"/>
+      <edge id="198" source="Pilling / Peeling" target="Tekstur Gel" weight="1.0"/>
+      <edge id="199" source="Pilling / Peeling" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="200" source="Ringan / Lightweight" target="SPF &amp; PA Rating" weight="6.0"/>
+      <edge id="201" source="Ringan / Lightweight" target="Soothing / Calming" weight="1.0"/>
+      <edge id="202" source="Ringan / Lightweight" target="Sticky / Lengket" weight="1.0"/>
+      <edge id="203" source="Ringan / Lightweight" target="Sweatproof / Tahan Keringat" weight="1.0"/>
+      <edge id="204" source="Ringan / Lightweight" target="Tekstur Gel" weight="4.0"/>
+      <edge id="205" source="Ringan / Lightweight" target="Tekstur Serum" weight="2.0"/>
+      <edge id="206" source="Ringan / Lightweight" target="Tidak Lengket" weight="4.0"/>
+      <edge id="207" source="Ringan / Lightweight" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="208" source="Ringan / Lightweight" target="White Cast" weight="1.0"/>
+      <edge id="209" source="SPF &amp; PA Rating" target="Sensasi Panas / Sunburn" weight="1.0"/>
+      <edge id="210" source="SPF &amp; PA Rating" target="Soothing / Calming" weight="2.0"/>
+      <edge id="211" source="SPF &amp; PA Rating" target="Tekstur Gel" weight="5.0"/>
+      <edge id="212" source="SPF &amp; PA Rating" target="Tekstur Serum" weight="3.0"/>
+      <edge id="213" source="SPF &amp; PA Rating" target="Tekstur Watery / Cair" weight="20.0"/>
+      <edge id="214" source="SPF &amp; PA Rating" target="Tinted / Coverage" weight="2.0"/>
+      <edge id="215" source="SPF &amp; PA Rating" target="Tipe UV Filter" weight="5.0"/>
+      <edge id="216" source="SPF &amp; PA Rating" target="Tone-Up Effect" weight="5.0"/>
+      <edge id="217" source="SPF &amp; PA Rating" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="218" source="SPF &amp; PA Rating" target="White Cast" weight="2.0"/>
+      <edge id="219" source="Soothing / Calming" target="Tekstur Gel" weight="3.0"/>
+      <edge id="220" source="Soothing / Calming" target="Tekstur Serum" weight="5.0"/>
+      <edge id="221" source="Sweatproof / Tahan Keringat" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="222" source="Sweatproof / Tahan Keringat" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="223" source="Tekstur Creamy / Lotion" target="Tekstur Gel" weight="2.0"/>
+      <edge id="224" source="Tekstur Creamy / Lotion" target="Tekstur Serum" weight="1.0"/>
+      <edge id="225" source="Tekstur Creamy / Lotion" target="Tekstur Watery / Cair" weight="1.0"/>
+      <edge id="226" source="Tekstur Creamy / Lotion" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="227" source="Tekstur Creamy / Lotion" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="228" source="Tekstur Creamy / Lotion" target="Tone-Up Effect" weight="2.0"/>
+      <edge id="229" source="Tekstur Creamy / Lotion" target="Travel Friendly / Praktis" weight="1.0"/>
+      <edge id="230" source="Tekstur Gel" target="Tekstur Watery / Cair" weight="5.0"/>
+      <edge id="231" source="Tekstur Gel" target="Tidak Lengket" weight="1.0"/>
+      <edge id="232" source="Tekstur Gel" target="Tinted / Coverage" weight="2.0"/>
+      <edge id="233" source="Tekstur Gel" target="Tipe UV Filter" weight="1.0"/>
+      <edge id="234" source="Tekstur Gel" target="White Cast" weight="1.0"/>
+      <edge id="235" source="Tekstur Serum" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="236" source="Tekstur Watery / Cair" target="Tidak Lengket" weight="1.0"/>
+      <edge id="237" source="Tekstur Watery / Cair" target="Tinted / Coverage" weight="1.0"/>
+      <edge id="238" source="Tidak Lengket" target="Tone-Up Effect" weight="1.0"/>
+      <edge id="239" source="Tinted / Coverage" target="Tipe UV Filter" weight="5.0"/>
+      <edge id="240" source="Tinted / Coverage" target="Tone-Up Effect" weight="4.0"/>
+      <edge id="241" source="Tinted / Coverage" target="Travel Friendly / Praktis" weight="1.0"/>
+      <edge id="242" source="Tinted / Coverage" target="Waterproof / Tahan Air" weight="1.0"/>
+      <edge id="243" source="Tipe UV Filter" target="Tone-Up Effect" weight="3.0"/>
+      <edge id="244" source="Tipe UV Filter" target="White Cast" weight="1.0"/>
+      <edge id="245" source="Tone-Up Effect" target="White Cast" weight="3.0"/>
+    </edges>
+  </graph>
+</gexf>

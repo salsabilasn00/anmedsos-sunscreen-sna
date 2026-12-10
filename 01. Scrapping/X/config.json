@@ -1,0 +1,13 @@
+{
+  "keywords": [
+    "sunscreen formula dan"
+  ],
+  "start_date": "2026-04-01",
+  "end_date": "2026-09-30",
+  "language": "",
+  "use_exact_match": false,
+  "search_mode": "top",
+  "headless": false,
+  "output_dir": "data",
+  "output_csv": "sunscreen_reviews_raw.csv"
+}

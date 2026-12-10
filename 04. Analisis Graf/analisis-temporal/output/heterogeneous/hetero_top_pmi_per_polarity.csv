@@ -1,0 +1,106 @@
+period,feature,polarity_node,edge_weight,feature_total_mentions,polarity_share_pct,pmi
+2026-04,Harga Mahal / Overpriced,Negatif,22,33,66.67,2.8524
+2026-04,Berat / Dempul,Negatif,8,24,33.33,1.8524
+2026-04,Kusam / Oksidasi,Negatif,22,83,26.51,1.5218
+2026-04,Efek Gerah / Sumuk,Negatif,7,31,22.58,1.2906
+2026-04,Berminyak / Greasy,Negatif,13,58,22.41,1.2799
+2026-04,Tipe UV Filter,Netral,35,62,56.45,1.4647
+2026-04,Tekstur Serum,Netral,25,46,54.35,1.4099
+2026-04,Tekstur Creamy / Lotion,Netral,25,55,45.45,1.1521
+2026-04,SPF & PA Rating,Netral,54,120,45.0,1.1376
+2026-04,Active Skincare Ingredients,Netral,33,87,37.93,0.8911
+2026-04,Tidak Lengket,Positif,35,35,100.0,0.5081
+2026-04,No White Cast,Positif,64,65,98.46,0.4857
+2026-04,Mudah Meresap / Cepat Meresap,Positif,56,57,98.25,0.4825
+2026-04,Nyaman di Kulit,Positif,37,39,94.87,0.4321
+2026-04,Ringan / Lightweight,Positif,150,161,93.17,0.406
+2026-05,Harga Mahal / Overpriced,Negatif,24,34,70.59,3.5228
+2026-05,Berat / Dempul,Negatif,9,34,26.47,2.1077
+2026-05,Komedo / Pore Clogging,Negatif,5,21,23.81,1.9549
+2026-05,Efek Gerah / Sumuk,Negatif,11,50,22.0,1.8408
+2026-05,White Cast,Negatif,19,99,19.19,1.6438
+2026-05,Tipe UV Filter,Netral,77,152,50.66,1.234
+2026-05,Tekstur Creamy / Lotion,Netral,20,41,48.78,1.1795
+2026-05,Tinted / Coverage,Netral,37,83,44.58,1.0495
+2026-05,Kemasan Spray / Mist,Netral,12,28,42.86,0.9927
+2026-05,Tekstur Serum,Netral,33,78,42.31,0.9741
+2026-05,No White Cast,Positif,175,181,96.69,0.4189
+2026-05,Mudah Meresap / Cepat Meresap,Positif,90,94,95.74,0.4048
+2026-05,Ringan / Lightweight,Positif,270,291,92.78,0.3594
+2026-05,Nyaman di Kulit,Positif,47,52,90.38,0.3216
+2026-05,Mudah Diblend / Diratakan,Positif,46,52,88.46,0.2906
+2026-06,Harga Mahal / Overpriced,Negatif,25,40,62.5,3.0838
+2026-06,Sticky / Lengket,Negatif,8,20,40.0,2.44
+2026-06,Bruntusan / Fungal Acne,Negatif,7,20,35.0,2.2473
+2026-06,Berat / Dempul,Negatif,10,32,31.25,2.0838
+2026-06,Efek Gerah / Sumuk,Negatif,8,34,23.53,1.6744
+2026-06,Kemasan Spray / Mist,Netral,13,21,61.9,1.3681
+2026-06,Tekstur Serum,Netral,29,49,59.18,1.3032
+2026-06,Tekstur Creamy / Lotion,Netral,18,33,54.55,1.1855
+2026-06,Tinted / Coverage,Netral,47,92,51.09,1.091
+2026-06,Tipe UV Filter,Netral,45,93,48.39,1.0126
+2026-06,Tidak Lengket,Positif,34,35,97.14,0.5009
+2026-06,Mudah Meresap / Cepat Meresap,Positif,93,97,95.88,0.482
+2026-06,Ringan / Lightweight,Positif,235,248,94.76,0.4651
+2026-06,No White Cast,Positif,117,128,91.41,0.4131
+2026-06,Dewy / Glowing Finish,Positif,51,56,91.07,0.4078
+2026-07,Harga Mahal / Overpriced,Negatif,20,28,71.43,3.4322
+2026-07,Komedo / Pore Clogging,Negatif,8,32,25.0,1.9176
+2026-07,Berat / Dempul,Negatif,8,33,24.24,1.8732
+2026-07,Perih di Mata / Eye Stinging,Negatif,4,21,19.05,1.5253
+2026-07,Jerawatan / Breakout,Negatif,26,143,18.18,1.4582
+2026-07,Tekstur Creamy / Lotion,Netral,31,51,60.78,1.3073
+2026-07,Tipe UV Filter,Netral,73,137,53.28,1.1173
+2026-07,Tekstur Serum,Netral,35,72,48.61,0.9849
+2026-07,Tinted / Coverage,Netral,85,178,47.75,0.9592
+2026-07,SPF & PA Rating,Netral,72,174,41.38,0.7525
+2026-07,Tidak Lengket,Positif,41,41,100.0,0.5391
+2026-07,Ringan / Lightweight,Positif,235,243,96.71,0.4908
+2026-07,Mudah Meresap / Cepat Meresap,Positif,96,100,96.0,0.4802
+2026-07,Nyaman di Kulit,Positif,55,58,94.83,0.4625
+2026-07,No White Cast,Positif,109,117,93.16,0.4369
+2026-08,Harga Mahal / Overpriced,Negatif,23,41,56.1,2.6766
+2026-08,Komedo / Pore Clogging,Negatif,22,49,44.9,2.3553
+2026-08,Sticky / Lengket,Negatif,9,23,39.13,2.157
+2026-08,Luntur / Meleleh,Negatif,8,22,36.36,2.0512
+2026-08,Berat / Dempul,Negatif,16,53,30.19,1.7827
+2026-08,Tekstur Serum,Netral,50,82,60.98,1.1904
+2026-08,Waterproof / Tahan Air,Netral,36,62,58.06,1.1199
+2026-08,Kemasan Spray / Mist,Netral,15,26,57.69,1.1106
+2026-08,Tipe UV Filter,Netral,111,193,57.51,1.1061
+2026-08,Tekstur Creamy / Lotion,Netral,29,51,56.86,1.0897
+2026-08,Tidak Lengket,Positif,48,51,94.12,0.545
+2026-08,No White Cast,Positif,105,113,92.92,0.5265
+2026-08,Ringan / Lightweight,Positif,240,266,90.23,0.4841
+2026-08,Mudah Meresap / Cepat Meresap,Positif,98,110,89.09,0.4658
+2026-08,Mudah Diblend / Diratakan,Positif,55,62,88.71,0.4596
+2026-09,Harga Mahal / Overpriced,Negatif,31,53,58.49,3.417
+2026-09,Berat / Dempul,Negatif,34,104,32.69,2.5777
+2026-09,Bruntusan / Fungal Acne,Negatif,16,55,29.09,2.4094
+2026-09,Luntur / Meleleh,Negatif,10,37,27.03,2.3032
+2026-09,Cepat Habis / Boros,Negatif,5,22,22.73,2.0532
+2026-09,Kemasan Spray / Mist,Netral,32,54,59.26,1.4301
+2026-09,Kemasan Stick / Roll On,Netral,20,36,55.56,1.337
+2026-09,Tekstur Serum,Netral,107,199,53.77,1.2899
+2026-09,Tekstur Creamy / Lotion,Netral,85,170,50.0,1.185
+2026-09,Kemasan Cushion / Compact,Netral,27,56,48.21,1.1326
+2026-09,Mudah Meresap / Cepat Meresap,Positif,230,239,96.23,0.4079
+2026-09,Tidak Lengket,Positif,135,141,95.74,0.4006
+2026-09,Mudah Diblend / Diratakan,Positif,121,127,95.28,0.3935
+2026-09,Ringan / Lightweight,Positif,677,735,92.11,0.3447
+2026-09,No White Cast,Positif,356,390,91.28,0.3317
+2026-10,Luntur / Meleleh,Negatif,8,28,28.57,2.7529
+2026-10,Bruntusan / Fungal Acne,Negatif,5,24,20.83,2.2973
+2026-10,Komedo / Pore Clogging,Negatif,8,47,17.02,2.0057
+2026-10,Kusam / Oksidasi,Negatif,19,125,15.2,1.8424
+2026-10,Sticky / Lengket,Negatif,3,20,15.0,1.8233
+2026-10,Tekstur Serum,Netral,47,93,50.54,1.1077
+2026-10,Tekstur Creamy / Lotion,Netral,23,50,46.0,0.972
+2026-10,Tipe UV Filter,Netral,64,151,42.38,0.8539
+2026-10,Tinted / Coverage,Netral,76,180,42.22,0.8484
+2026-10,Kemasan Cushion / Compact,Netral,17,41,41.46,0.8222
+2026-10,Mudah Meresap / Cepat Meresap,Positif,153,156,98.08,0.4397
+2026-10,Under-Makeup Friendly,Positif,24,25,96.0,0.4088
+2026-10,Mudah Diblend / Diratakan,Positif,60,63,95.24,0.3973
+2026-10,Ringan / Lightweight,Positif,337,364,92.58,0.3565
+2026-10,No White Cast,Positif,186,202,92.08,0.3487

@@ -1,0 +1,872 @@
+Source,Target,Type,Weight,distance,period
+Cepat Habis / Boros,No White Cast,Undirected,2,0.5,2026-09
+Cepat Habis / Boros,Reapply Friendly,Undirected,1,1.0,2026-09
+Cepat Habis / Boros,Sensasi Panas / Sunburn,Undirected,1,1.0,2026-09
+Cepat Habis / Boros,White Cast,Undirected,2,0.5,2026-09
+Cepat Habis / Boros,Kemasan Tube / Botol,Undirected,5,0.2,2026-09
+Cepat Habis / Boros,Nyaman di Kulit,Undirected,2,0.5,2026-09
+Cepat Habis / Boros,Isi Hemat / Awet & Ukuran Besar,Undirected,3,0.333333,2026-09
+Cepat Habis / Boros,SPF & PA Rating,Undirected,1,1.0,2026-09
+Kulit Kering Ketarik / Mengelupas,No White Cast,Undirected,7,0.142857,2026-09
+Kulit Kering Ketarik / Mengelupas,Tekstur Watery / Cair,Undirected,1,1.0,2026-09
+Kulit Kering Ketarik / Mengelupas,Tone-Up Effect,Undirected,18,0.055556,2026-09
+Kulit Kering Ketarik / Mengelupas,White Cast,Undirected,1,1.0,2026-09
+Kulit Kering Ketarik / Mengelupas,Dewy / Glowing Finish,Undirected,10,0.1,2026-09
+Kulit Kering Ketarik / Mengelupas,Luntur / Meleleh,Undirected,6,0.166667,2026-09
+Kulit Kering Ketarik / Mengelupas,Mudah Diblend / Diratakan,Undirected,2,0.5,2026-09
+Kulit Kering Ketarik / Mengelupas,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,2026-09
+Kulit Kering Ketarik / Mengelupas,Ringan / Lightweight,Undirected,4,0.25,2026-09
+Kulit Kering Ketarik / Mengelupas,Melembapkan / Hydrating,Undirected,41,0.02439,2026-09
+Kulit Kering Ketarik / Mengelupas,Soothing / Calming,Undirected,6,0.166667,2026-09
+Kulit Kering Ketarik / Mengelupas,Iritasi / Kemerahan & Gatal,Undirected,21,0.047619,2026-09
+Kulit Kering Ketarik / Mengelupas,Jerawatan / Breakout,Undirected,29,0.034483,2026-09
+Kulit Kering Ketarik / Mengelupas,Kebocoran / Kerusakan Kemasan,Undirected,4,0.25,2026-09
+Kulit Kering Ketarik / Mengelupas,Active Skincare Ingredients,Undirected,20,0.05,2026-09
+Kulit Kering Ketarik / Mengelupas,Sensasi Panas / Sunburn,Undirected,2,0.5,2026-09
+Kulit Kering Ketarik / Mengelupas,Nyaman di Kulit,Undirected,5,0.2,2026-09
+Kulit Kering Ketarik / Mengelupas,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Kulit Kering Ketarik / Mengelupas,Tekstur Creamy / Lotion,Undirected,10,0.1,2026-09
+Kulit Kering Ketarik / Mengelupas,Tinted / Coverage,Undirected,4,0.25,2026-09
+Kulit Kering Ketarik / Mengelupas,Berminyak / Greasy,Undirected,13,0.076923,2026-09
+Kulit Kering Ketarik / Mengelupas,Under-Makeup Friendly,Undirected,4,0.25,2026-09
+Kulit Kering Ketarik / Mengelupas,Perih di Mata / Eye Stinging,Undirected,3,0.333333,2026-09
+Kulit Kering Ketarik / Mengelupas,Bruntusan / Fungal Acne,Undirected,3,0.333333,2026-09
+Kulit Kering Ketarik / Mengelupas,Kusam / Oksidasi,Undirected,8,0.125,2026-09
+Kulit Kering Ketarik / Mengelupas,SPF & PA Rating,Undirected,21,0.047619,2026-09
+Kulit Kering Ketarik / Mengelupas,Tekstur Serum,Undirected,10,0.1,2026-09
+Kulit Kering Ketarik / Mengelupas,Tipe UV Filter,Undirected,6,0.166667,2026-09
+Kulit Kering Ketarik / Mengelupas,Isi Hemat / Awet & Ukuran Besar,Undirected,3,0.333333,2026-09
+Kulit Kering Ketarik / Mengelupas,Tidak Lengket,Undirected,2,0.5,2026-09
+Kulit Kering Ketarik / Mengelupas,Tekstur Gel,Undirected,8,0.125,2026-09
+Kulit Kering Ketarik / Mengelupas,Matte Finish / Oil Control,Undirected,3,0.333333,2026-09
+Kulit Kering Ketarik / Mengelupas,Harga Murah / Terjangkau,Undirected,4,0.25,2026-09
+Kulit Kering Ketarik / Mengelupas,Pilling / Peeling,Undirected,2,0.5,2026-09
+Kulit Kering Ketarik / Mengelupas,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Kulit Kering Ketarik / Mengelupas,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Dewy / Glowing Finish,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Mudah Diblend / Diratakan,Undirected,3,0.333333,2026-09
+Luntur / Meleleh,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Ringan / Lightweight,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Active Skincare Ingredients,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Bruntusan / Fungal Acne,Undirected,2,0.5,2026-09
+Luntur / Meleleh,Jerawatan / Breakout,Undirected,2,0.5,2026-09
+Luntur / Meleleh,Kusam / Oksidasi,Undirected,4,0.25,2026-09
+Luntur / Meleleh,No White Cast,Undirected,6,0.166667,2026-09
+Luntur / Meleleh,Berat / Dempul,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Perih di Mata / Eye Stinging,Undirected,3,0.333333,2026-09
+Luntur / Meleleh,Mudah Meresap / Cepat Meresap,Undirected,4,0.25,2026-09
+Luntur / Meleleh,Kandungan Alkohol,Undirected,4,0.25,2026-09
+Luntur / Meleleh,SPF & PA Rating,Undirected,6,0.166667,2026-09
+Luntur / Meleleh,Waterproof / Tahan Air,Undirected,4,0.25,2026-09
+Luntur / Meleleh,Sensasi Panas / Sunburn,Undirected,1,1.0,2026-09
+Luntur / Meleleh,White Cast,Undirected,1,1.0,2026-09
+Luntur / Meleleh,Kemasan Spray / Mist,Undirected,2,0.5,2026-09
+Luntur / Meleleh,Melembapkan / Hydrating,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Waterproof / Tahan Air,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Reapply Friendly,Undirected,6,0.166667,2026-09
+Sensasi Panas / Sunburn,Active Skincare Ingredients,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Sensasi Panas / Sunburn,Tekstur Serum,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Harga Murah / Terjangkau,Undirected,1,1.0,2026-09
+Sensasi Panas / Sunburn,Mudah Diblend / Diratakan,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Ringan / Lightweight,Undirected,4,0.25,2026-09
+Sensasi Panas / Sunburn,SPF & PA Rating,Undirected,5,0.2,2026-09
+Sensasi Panas / Sunburn,White Cast,Undirected,5,0.2,2026-09
+Sensasi Panas / Sunburn,No White Cast,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Matte Finish / Oil Control,Undirected,4,0.25,2026-09
+Sensasi Panas / Sunburn,Tidak Lengket,Undirected,4,0.25,2026-09
+Sensasi Panas / Sunburn,Nyaman di Kulit,Undirected,1,1.0,2026-09
+Sensasi Panas / Sunburn,Berat / Dempul,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Berminyak / Greasy,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Dewy / Glowing Finish,Undirected,3,0.333333,2026-09
+Sensasi Panas / Sunburn,Kusam / Oksidasi,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Sweatproof / Tahan Keringat,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Sensasi Panas / Sunburn,Melembapkan / Hydrating,Undirected,1,1.0,2026-09
+Sensasi Panas / Sunburn,Soothing / Calming,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Reapply Friendly,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Sweatproof / Tahan Keringat,Undirected,11,0.090909,2026-09
+Waterproof / Tahan Air,Isi Hemat / Awet & Ukuran Besar,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Tone-Up Effect,Undirected,2,0.5,2026-09
+Waterproof / Tahan Air,Tekstur Serum,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Kusam / Oksidasi,Undirected,3,0.333333,2026-09
+Waterproof / Tahan Air,Matte Finish / Oil Control,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,SPF & PA Rating,Undirected,18,0.055556,2026-09
+Waterproof / Tahan Air,Tipe UV Filter,Undirected,8,0.125,2026-09
+Waterproof / Tahan Air,Iritasi / Kemerahan & Gatal,Undirected,5,0.2,2026-09
+Waterproof / Tahan Air,Ringan / Lightweight,Undirected,7,0.142857,2026-09
+Waterproof / Tahan Air,Melembapkan / Hydrating,Undirected,5,0.2,2026-09
+Waterproof / Tahan Air,No White Cast,Undirected,6,0.166667,2026-09
+Waterproof / Tahan Air,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,2026-09
+Waterproof / Tahan Air,Soothing / Calming,Undirected,3,0.333333,2026-09
+Waterproof / Tahan Air,Dewy / Glowing Finish,Undirected,4,0.25,2026-09
+Waterproof / Tahan Air,Kandungan Alkohol,Undirected,6,0.166667,2026-09
+Waterproof / Tahan Air,White Cast,Undirected,2,0.5,2026-09
+Waterproof / Tahan Air,Active Skincare Ingredients,Undirected,2,0.5,2026-09
+Waterproof / Tahan Air,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Waterproof / Tahan Air,Tidak Lengket,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Nyaman di Kulit,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Jerawatan / Breakout,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Berat / Dempul,Undirected,1,1.0,2026-09
+Waterproof / Tahan Air,Tinted / Coverage,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Perih di Mata / Eye Stinging,Undirected,8,0.125,2026-09
+Sweatproof / Tahan Keringat,Tipe UV Filter,Undirected,7,0.142857,2026-09
+Sweatproof / Tahan Keringat,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Ringan / Lightweight,Undirected,15,0.066667,2026-09
+Sweatproof / Tahan Keringat,SPF & PA Rating,Undirected,23,0.043478,2026-09
+Sweatproof / Tahan Keringat,No White Cast,Undirected,10,0.1,2026-09
+Sweatproof / Tahan Keringat,Nyaman di Kulit,Undirected,11,0.090909,2026-09
+Sweatproof / Tahan Keringat,White Cast,Undirected,3,0.333333,2026-09
+Sweatproof / Tahan Keringat,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Active Skincare Ingredients,Undirected,3,0.333333,2026-09
+Sweatproof / Tahan Keringat,Jerawatan / Breakout,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Tekstur Serum,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Under-Makeup Friendly,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Berminyak / Greasy,Undirected,3,0.333333,2026-09
+Sweatproof / Tahan Keringat,Pilling / Peeling,Undirected,2,0.5,2026-09
+Sweatproof / Tahan Keringat,Mudah Diblend / Diratakan,Undirected,7,0.142857,2026-09
+Sweatproof / Tahan Keringat,Kandungan Alkohol,Undirected,2,0.5,2026-09
+Sweatproof / Tahan Keringat,Kusam / Oksidasi,Undirected,3,0.333333,2026-09
+Sweatproof / Tahan Keringat,Tone-Up Effect,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Harga Murah / Terjangkau,Undirected,3,0.333333,2026-09
+Sweatproof / Tahan Keringat,Bruntusan / Fungal Acne,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Melembapkan / Hydrating,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Tidak Lengket,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Berat / Dempul,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Sweatproof / Tahan Keringat,Travel Friendly / Praktis,Undirected,2,0.5,2026-09
+Sweatproof / Tahan Keringat,Tekstur Creamy / Lotion,Undirected,1,1.0,2026-09
+Tipe UV Filter,Harga Murah / Terjangkau,Undirected,12,0.083333,2026-09
+Tipe UV Filter,Isi Hemat / Awet & Ukuran Besar,Undirected,11,0.090909,2026-09
+Tipe UV Filter,Tone-Up Effect,Undirected,38,0.026316,2026-09
+Tipe UV Filter,White Cast,Undirected,9,0.111111,2026-09
+Tipe UV Filter,Melembapkan / Hydrating,Undirected,21,0.047619,2026-09
+Tipe UV Filter,Nyaman di Kulit,Undirected,9,0.111111,2026-09
+Tipe UV Filter,Ringan / Lightweight,Undirected,35,0.028571,2026-09
+Tipe UV Filter,Under-Makeup Friendly,Undirected,2,0.5,2026-09
+Tipe UV Filter,No White Cast,Undirected,40,0.025,2026-09
+Tipe UV Filter,Non-Comedogenic / Aman Pori,Undirected,13,0.076923,2026-09
+Tipe UV Filter,SPF & PA Rating,Undirected,111,0.009009,2026-09
+Tipe UV Filter,Soothing / Calming,Undirected,21,0.047619,2026-09
+Tipe UV Filter,Kusam / Oksidasi,Undirected,8,0.125,2026-09
+Tipe UV Filter,Iritasi / Kemerahan & Gatal,Undirected,30,0.033333,2026-09
+Tipe UV Filter,Dewy / Glowing Finish,Undirected,12,0.083333,2026-09
+Tipe UV Filter,Kandungan Alkohol,Undirected,8,0.125,2026-09
+Tipe UV Filter,Kandungan Parfum / Fragrance,Undirected,9,0.111111,2026-09
+Tipe UV Filter,Mudah Meresap / Cepat Meresap,Undirected,26,0.038462,2026-09
+Tipe UV Filter,Berminyak / Greasy,Undirected,19,0.052632,2026-09
+Tipe UV Filter,Jerawatan / Breakout,Undirected,22,0.045455,2026-09
+Tipe UV Filter,Tinted / Coverage,Undirected,8,0.125,2026-09
+Tipe UV Filter,Mudah Diblend / Diratakan,Undirected,2,0.5,2026-09
+Tipe UV Filter,Tekstur Creamy / Lotion,Undirected,11,0.090909,2026-09
+Tipe UV Filter,Tekstur Serum,Undirected,12,0.083333,2026-09
+Tipe UV Filter,Harga Mahal / Overpriced,Undirected,1,1.0,2026-09
+Tipe UV Filter,Efek Gerah / Sumuk,Undirected,5,0.2,2026-09
+Tipe UV Filter,Active Skincare Ingredients,Undirected,36,0.027778,2026-09
+Tipe UV Filter,Perih di Mata / Eye Stinging,Undirected,1,1.0,2026-09
+Tipe UV Filter,Tekstur Watery / Cair,Undirected,5,0.2,2026-09
+Tipe UV Filter,Berat / Dempul,Undirected,3,0.333333,2026-09
+Tipe UV Filter,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Tipe UV Filter,Tekstur Gel,Undirected,28,0.035714,2026-09
+Tipe UV Filter,Pilling / Peeling,Undirected,1,1.0,2026-09
+Tipe UV Filter,Tidak Lengket,Undirected,5,0.2,2026-09
+Tipe UV Filter,Kemasan Spray / Mist,Undirected,6,0.166667,2026-09
+Tipe UV Filter,Matte Finish / Oil Control,Undirected,14,0.071429,2026-09
+Tipe UV Filter,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,2026-09
+Tipe UV Filter,Sticky / Lengket,Undirected,1,1.0,2026-09
+Tipe UV Filter,Travel Friendly / Praktis,Undirected,2,0.5,2026-09
+Tipe UV Filter,Bruntusan / Fungal Acne,Undirected,1,1.0,2026-09
+Tone-Up Effect,Harga Murah / Terjangkau,Undirected,8,0.125,2026-09
+Tone-Up Effect,Isi Hemat / Awet & Ukuran Besar,Undirected,21,0.047619,2026-09
+Tone-Up Effect,White Cast,Undirected,21,0.047619,2026-09
+Tone-Up Effect,Melembapkan / Hydrating,Undirected,36,0.027778,2026-09
+Tone-Up Effect,Nyaman di Kulit,Undirected,7,0.142857,2026-09
+Tone-Up Effect,Ringan / Lightweight,Undirected,34,0.029412,2026-09
+Tone-Up Effect,Under-Makeup Friendly,Undirected,9,0.111111,2026-09
+Tone-Up Effect,No White Cast,Undirected,27,0.037037,2026-09
+Tone-Up Effect,Tekstur Watery / Cair,Undirected,3,0.333333,2026-09
+Tone-Up Effect,Kusam / Oksidasi,Undirected,24,0.041667,2026-09
+Tone-Up Effect,Matte Finish / Oil Control,Undirected,18,0.055556,2026-09
+Tone-Up Effect,Kemasan Cushion / Compact,Undirected,4,0.25,2026-09
+Tone-Up Effect,Kemasan Spray / Mist,Undirected,2,0.5,2026-09
+Tone-Up Effect,Mudah Diblend / Diratakan,Undirected,9,0.111111,2026-09
+Tone-Up Effect,Mudah Meresap / Cepat Meresap,Undirected,20,0.05,2026-09
+Tone-Up Effect,Jerawatan / Breakout,Undirected,17,0.058824,2026-09
+Tone-Up Effect,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Tone-Up Effect,SPF & PA Rating,Undirected,80,0.0125,2026-09
+Tone-Up Effect,Bruntusan / Fungal Acne,Undirected,4,0.25,2026-09
+Tone-Up Effect,Dewy / Glowing Finish,Undirected,44,0.022727,2026-09
+Tone-Up Effect,Active Skincare Ingredients,Undirected,40,0.025,2026-09
+Tone-Up Effect,Travel Friendly / Praktis,Undirected,3,0.333333,2026-09
+Tone-Up Effect,Tekstur Creamy / Lotion,Undirected,16,0.0625,2026-09
+Tone-Up Effect,Kemasan Tube / Botol,Undirected,4,0.25,2026-09
+Tone-Up Effect,Tinted / Coverage,Undirected,18,0.055556,2026-09
+Tone-Up Effect,Soothing / Calming,Undirected,21,0.047619,2026-09
+Tone-Up Effect,Tekstur Serum,Undirected,18,0.055556,2026-09
+Tone-Up Effect,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+Tone-Up Effect,Non-Comedogenic / Aman Pori,Undirected,12,0.083333,2026-09
+Tone-Up Effect,Iritasi / Kemerahan & Gatal,Undirected,7,0.142857,2026-09
+Tone-Up Effect,Tekstur Gel,Undirected,14,0.071429,2026-09
+Tone-Up Effect,Berat / Dempul,Undirected,2,0.5,2026-09
+Tone-Up Effect,Pilling / Peeling,Undirected,1,1.0,2026-09
+Tone-Up Effect,Tidak Lengket,Undirected,15,0.066667,2026-09
+Tone-Up Effect,Berminyak / Greasy,Undirected,7,0.142857,2026-09
+Tone-Up Effect,Reapply Friendly,Undirected,1,1.0,2026-09
+Tone-Up Effect,Harga Mahal / Overpriced,Undirected,1,1.0,2026-09
+Tone-Up Effect,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Tone-Up Effect,Higienis,Undirected,2,0.5,2026-09
+Tone-Up Effect,Efek Gerah / Sumuk,Undirected,4,0.25,2026-09
+Harga Murah / Terjangkau,Isi Hemat / Awet & Ukuran Besar,Undirected,9,0.111111,2026-09
+Harga Murah / Terjangkau,White Cast,Undirected,8,0.125,2026-09
+Harga Murah / Terjangkau,Jerawatan / Breakout,Undirected,11,0.090909,2026-09
+Harga Murah / Terjangkau,Berminyak / Greasy,Undirected,5,0.2,2026-09
+Harga Murah / Terjangkau,Dewy / Glowing Finish,Undirected,9,0.111111,2026-09
+Harga Murah / Terjangkau,Melembapkan / Hydrating,Undirected,11,0.090909,2026-09
+Harga Murah / Terjangkau,Active Skincare Ingredients,Undirected,16,0.0625,2026-09
+Harga Murah / Terjangkau,Soothing / Calming,Undirected,7,0.142857,2026-09
+Harga Murah / Terjangkau,Tekstur Gel,Undirected,6,0.166667,2026-09
+Harga Murah / Terjangkau,Ringan / Lightweight,Undirected,24,0.041667,2026-09
+Harga Murah / Terjangkau,Harga Mahal / Overpriced,Undirected,6,0.166667,2026-09
+Harga Murah / Terjangkau,Travel Friendly / Praktis,Undirected,4,0.25,2026-09
+Harga Murah / Terjangkau,Mudah Diblend / Diratakan,Undirected,5,0.2,2026-09
+Harga Murah / Terjangkau,No White Cast,Undirected,15,0.066667,2026-09
+Harga Murah / Terjangkau,Pilling / Peeling,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,SPF & PA Rating,Undirected,27,0.037037,2026-09
+Harga Murah / Terjangkau,Tinted / Coverage,Undirected,6,0.166667,2026-09
+Harga Murah / Terjangkau,Kemasan Tube / Botol,Undirected,6,0.166667,2026-09
+Harga Murah / Terjangkau,Nyaman di Kulit,Undirected,8,0.125,2026-09
+Harga Murah / Terjangkau,Iritasi / Kemerahan & Gatal,Undirected,10,0.1,2026-09
+Harga Murah / Terjangkau,Under-Makeup Friendly,Undirected,3,0.333333,2026-09
+Harga Murah / Terjangkau,Tekstur Serum,Undirected,7,0.142857,2026-09
+Harga Murah / Terjangkau,Tidak Lengket,Undirected,4,0.25,2026-09
+Harga Murah / Terjangkau,Mudah Meresap / Cepat Meresap,Undirected,11,0.090909,2026-09
+Harga Murah / Terjangkau,Perih di Mata / Eye Stinging,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Reapply Friendly,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Kusam / Oksidasi,Undirected,4,0.25,2026-09
+Harga Murah / Terjangkau,Efek Gerah / Sumuk,Undirected,3,0.333333,2026-09
+Harga Murah / Terjangkau,Tekstur Watery / Cair,Undirected,6,0.166667,2026-09
+Harga Murah / Terjangkau,Sticky / Lengket,Undirected,1,1.0,2026-09
+Harga Murah / Terjangkau,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Matte Finish / Oil Control,Undirected,7,0.142857,2026-09
+Harga Murah / Terjangkau,Lama Meresap,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Harga Murah / Terjangkau,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Bruntusan / Fungal Acne,Undirected,2,0.5,2026-09
+Harga Murah / Terjangkau,Higienis,Undirected,1,1.0,2026-09
+Harga Murah / Terjangkau,Non-Comedogenic / Aman Pori,Undirected,1,1.0,2026-09
+White Cast,Isi Hemat / Awet & Ukuran Besar,Undirected,2,0.5,2026-09
+White Cast,No White Cast,Undirected,8,0.125,2026-09
+White Cast,Tekstur Watery / Cair,Undirected,5,0.2,2026-09
+White Cast,Nyaman di Kulit,Undirected,2,0.5,2026-09
+White Cast,SPF & PA Rating,Undirected,23,0.043478,2026-09
+White Cast,Tidak Lengket,Undirected,10,0.1,2026-09
+White Cast,Kusam / Oksidasi,Undirected,9,0.111111,2026-09
+White Cast,Tinted / Coverage,Undirected,7,0.142857,2026-09
+White Cast,Iritasi / Kemerahan & Gatal,Undirected,4,0.25,2026-09
+White Cast,Reapply Friendly,Undirected,6,0.166667,2026-09
+White Cast,Sticky / Lengket,Undirected,4,0.25,2026-09
+White Cast,Mudah Diblend / Diratakan,Undirected,11,0.090909,2026-09
+White Cast,Ringan / Lightweight,Undirected,43,0.023256,2026-09
+White Cast,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+White Cast,Active Skincare Ingredients,Undirected,2,0.5,2026-09
+White Cast,Efek Gerah / Sumuk,Undirected,3,0.333333,2026-09
+White Cast,Jerawatan / Breakout,Undirected,7,0.142857,2026-09
+White Cast,Berminyak / Greasy,Undirected,11,0.090909,2026-09
+White Cast,Tekstur Gel,Undirected,7,0.142857,2026-09
+White Cast,Pilling / Peeling,Undirected,2,0.5,2026-09
+White Cast,Soothing / Calming,Undirected,3,0.333333,2026-09
+White Cast,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+White Cast,Mudah Meresap / Cepat Meresap,Undirected,12,0.083333,2026-09
+White Cast,Berat / Dempul,Undirected,6,0.166667,2026-09
+White Cast,Perih di Mata / Eye Stinging,Undirected,2,0.5,2026-09
+White Cast,Dewy / Glowing Finish,Undirected,5,0.2,2026-09
+White Cast,Matte Finish / Oil Control,Undirected,7,0.142857,2026-09
+White Cast,Higienis,Undirected,2,0.5,2026-09
+White Cast,Tekstur Serum,Undirected,2,0.5,2026-09
+White Cast,Under-Makeup Friendly,Undirected,2,0.5,2026-09
+White Cast,Kandungan Alkohol,Undirected,1,1.0,2026-09
+White Cast,Melembapkan / Hydrating,Undirected,2,0.5,2026-09
+Isi Hemat / Awet & Ukuran Besar,Melembapkan / Hydrating,Undirected,6,0.166667,2026-09
+Isi Hemat / Awet & Ukuran Besar,Nyaman di Kulit,Undirected,3,0.333333,2026-09
+Isi Hemat / Awet & Ukuran Besar,Ringan / Lightweight,Undirected,20,0.05,2026-09
+Isi Hemat / Awet & Ukuran Besar,Under-Makeup Friendly,Undirected,4,0.25,2026-09
+Isi Hemat / Awet & Ukuran Besar,Kusam / Oksidasi,Undirected,7,0.142857,2026-09
+Isi Hemat / Awet & Ukuran Besar,Matte Finish / Oil Control,Undirected,2,0.5,2026-09
+Isi Hemat / Awet & Ukuran Besar,Jerawatan / Breakout,Undirected,13,0.076923,2026-09
+Isi Hemat / Awet & Ukuran Besar,Soothing / Calming,Undirected,11,0.090909,2026-09
+Isi Hemat / Awet & Ukuran Besar,Travel Friendly / Praktis,Undirected,7,0.142857,2026-09
+Isi Hemat / Awet & Ukuran Besar,Harga Mahal / Overpriced,Undirected,3,0.333333,2026-09
+Isi Hemat / Awet & Ukuran Besar,Kemasan Spray / Mist,Undirected,2,0.5,2026-09
+Isi Hemat / Awet & Ukuran Besar,Mudah Meresap / Cepat Meresap,Undirected,7,0.142857,2026-09
+Isi Hemat / Awet & Ukuran Besar,Reapply Friendly,Undirected,1,1.0,2026-09
+Isi Hemat / Awet & Ukuran Besar,SPF & PA Rating,Undirected,36,0.027778,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tekstur Serum,Undirected,9,0.111111,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tidak Lengket,Undirected,3,0.333333,2026-09
+Isi Hemat / Awet & Ukuran Besar,Active Skincare Ingredients,Undirected,20,0.05,2026-09
+Isi Hemat / Awet & Ukuran Besar,Dewy / Glowing Finish,Undirected,12,0.083333,2026-09
+Isi Hemat / Awet & Ukuran Besar,No White Cast,Undirected,11,0.090909,2026-09
+Isi Hemat / Awet & Ukuran Besar,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Isi Hemat / Awet & Ukuran Besar,Berminyak / Greasy,Undirected,8,0.125,2026-09
+Isi Hemat / Awet & Ukuran Besar,Pilling / Peeling,Undirected,1,1.0,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tekstur Gel,Undirected,4,0.25,2026-09
+Isi Hemat / Awet & Ukuran Besar,Non-Comedogenic / Aman Pori,Undirected,4,0.25,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tekstur Watery / Cair,Undirected,3,0.333333,2026-09
+Isi Hemat / Awet & Ukuran Besar,Iritasi / Kemerahan & Gatal,Undirected,5,0.2,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tekstur Creamy / Lotion,Undirected,7,0.142857,2026-09
+Isi Hemat / Awet & Ukuran Besar,Kemasan Cushion / Compact,Undirected,7,0.142857,2026-09
+Isi Hemat / Awet & Ukuran Besar,Tinted / Coverage,Undirected,8,0.125,2026-09
+Isi Hemat / Awet & Ukuran Besar,Mudah Diblend / Diratakan,Undirected,1,1.0,2026-09
+Isi Hemat / Awet & Ukuran Besar,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Isi Hemat / Awet & Ukuran Besar,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Mudah Meresap / Cepat Meresap,Active Skincare Ingredients,Undirected,15,0.066667,2026-09
+Mudah Meresap / Cepat Meresap,Melembapkan / Hydrating,Undirected,17,0.058824,2026-09
+Mudah Meresap / Cepat Meresap,Ringan / Lightweight,Undirected,85,0.011765,2026-09
+Mudah Meresap / Cepat Meresap,Berminyak / Greasy,Undirected,12,0.083333,2026-09
+Mudah Meresap / Cepat Meresap,Tidak Lengket,Undirected,27,0.037037,2026-09
+Mudah Meresap / Cepat Meresap,Efek Gerah / Sumuk,Undirected,12,0.083333,2026-09
+Mudah Meresap / Cepat Meresap,Mudah Diblend / Diratakan,Undirected,12,0.083333,2026-09
+Mudah Meresap / Cepat Meresap,No White Cast,Undirected,62,0.016129,2026-09
+Mudah Meresap / Cepat Meresap,Non-Comedogenic / Aman Pori,Undirected,5,0.2,2026-09
+Mudah Meresap / Cepat Meresap,Tekstur Watery / Cair,Undirected,12,0.083333,2026-09
+Mudah Meresap / Cepat Meresap,Tekstur Gel,Undirected,10,0.1,2026-09
+Mudah Meresap / Cepat Meresap,Perih di Mata / Eye Stinging,Undirected,3,0.333333,2026-09
+Mudah Meresap / Cepat Meresap,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+Mudah Meresap / Cepat Meresap,Kusam / Oksidasi,Undirected,8,0.125,2026-09
+Mudah Meresap / Cepat Meresap,Sticky / Lengket,Undirected,4,0.25,2026-09
+Mudah Meresap / Cepat Meresap,Dewy / Glowing Finish,Undirected,18,0.055556,2026-09
+Mudah Meresap / Cepat Meresap,Iritasi / Kemerahan & Gatal,Undirected,13,0.076923,2026-09
+Mudah Meresap / Cepat Meresap,Kandungan Alkohol,Undirected,6,0.166667,2026-09
+Mudah Meresap / Cepat Meresap,Kandungan Parfum / Fragrance,Undirected,6,0.166667,2026-09
+Mudah Meresap / Cepat Meresap,Jerawatan / Breakout,Undirected,23,0.043478,2026-09
+Mudah Meresap / Cepat Meresap,Soothing / Calming,Undirected,15,0.066667,2026-09
+Mudah Meresap / Cepat Meresap,Tekstur Serum,Undirected,11,0.090909,2026-09
+Mudah Meresap / Cepat Meresap,Kemasan Spray / Mist,Undirected,1,1.0,2026-09
+Mudah Meresap / Cepat Meresap,Reapply Friendly,Undirected,1,1.0,2026-09
+Mudah Meresap / Cepat Meresap,SPF & PA Rating,Undirected,46,0.021739,2026-09
+Mudah Meresap / Cepat Meresap,Nyaman di Kulit,Undirected,5,0.2,2026-09
+Mudah Meresap / Cepat Meresap,Tekstur Creamy / Lotion,Undirected,3,0.333333,2026-09
+Mudah Meresap / Cepat Meresap,Matte Finish / Oil Control,Undirected,10,0.1,2026-09
+Mudah Meresap / Cepat Meresap,Tinted / Coverage,Undirected,7,0.142857,2026-09
+Mudah Meresap / Cepat Meresap,Under-Makeup Friendly,Undirected,7,0.142857,2026-09
+Mudah Meresap / Cepat Meresap,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Mudah Meresap / Cepat Meresap,Pilling / Peeling,Undirected,2,0.5,2026-09
+Mudah Meresap / Cepat Meresap,Berat / Dempul,Undirected,1,1.0,2026-09
+Mudah Meresap / Cepat Meresap,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Melembapkan / Hydrating,Active Skincare Ingredients,Undirected,58,0.017241,2026-09
+Melembapkan / Hydrating,Nyaman di Kulit,Undirected,15,0.066667,2026-09
+Melembapkan / Hydrating,Ringan / Lightweight,Undirected,52,0.019231,2026-09
+Melembapkan / Hydrating,Under-Makeup Friendly,Undirected,9,0.111111,2026-09
+Melembapkan / Hydrating,Matte Finish / Oil Control,Undirected,9,0.111111,2026-09
+Melembapkan / Hydrating,Soothing / Calming,Undirected,31,0.032258,2026-09
+Melembapkan / Hydrating,Dewy / Glowing Finish,Undirected,35,0.028571,2026-09
+Melembapkan / Hydrating,Tekstur Serum,Undirected,30,0.033333,2026-09
+Melembapkan / Hydrating,Jerawatan / Breakout,Undirected,23,0.043478,2026-09
+Melembapkan / Hydrating,Tekstur Gel,Undirected,13,0.076923,2026-09
+Melembapkan / Hydrating,Tekstur Creamy / Lotion,Undirected,26,0.038462,2026-09
+Melembapkan / Hydrating,Tekstur Watery / Cair,Undirected,8,0.125,2026-09
+Melembapkan / Hydrating,Berat / Dempul,Undirected,5,0.2,2026-09
+Melembapkan / Hydrating,Kusam / Oksidasi,Undirected,21,0.047619,2026-09
+Melembapkan / Hydrating,No White Cast,Undirected,30,0.033333,2026-09
+Melembapkan / Hydrating,Komedo / Pore Clogging,Undirected,7,0.142857,2026-09
+Melembapkan / Hydrating,SPF & PA Rating,Undirected,49,0.020408,2026-09
+Melembapkan / Hydrating,Tidak Lengket,Undirected,13,0.076923,2026-09
+Melembapkan / Hydrating,Perih di Mata / Eye Stinging,Undirected,6,0.166667,2026-09
+Melembapkan / Hydrating,Efek Gerah / Sumuk,Undirected,5,0.2,2026-09
+Melembapkan / Hydrating,Kemasan Cushion / Compact,Undirected,4,0.25,2026-09
+Melembapkan / Hydrating,Mudah Diblend / Diratakan,Undirected,5,0.2,2026-09
+Melembapkan / Hydrating,Berminyak / Greasy,Undirected,15,0.066667,2026-09
+Melembapkan / Hydrating,Non-Comedogenic / Aman Pori,Undirected,5,0.2,2026-09
+Melembapkan / Hydrating,Bruntusan / Fungal Acne,Undirected,3,0.333333,2026-09
+Melembapkan / Hydrating,Iritasi / Kemerahan & Gatal,Undirected,19,0.052632,2026-09
+Melembapkan / Hydrating,Travel Friendly / Praktis,Undirected,5,0.2,2026-09
+Melembapkan / Hydrating,Kemasan Spray / Mist,Undirected,11,0.090909,2026-09
+Melembapkan / Hydrating,Tinted / Coverage,Undirected,1,1.0,2026-09
+Melembapkan / Hydrating,Kemasan Tube / Botol,Undirected,6,0.166667,2026-09
+Melembapkan / Hydrating,Reapply Friendly,Undirected,1,1.0,2026-09
+Melembapkan / Hydrating,Sticky / Lengket,Undirected,1,1.0,2026-09
+Melembapkan / Hydrating,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Melembapkan / Hydrating,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,2026-09
+Active Skincare Ingredients,Bruntusan / Fungal Acne,Undirected,5,0.2,2026-09
+Active Skincare Ingredients,Kebocoran / Kerusakan Kemasan,Undirected,9,0.111111,2026-09
+Active Skincare Ingredients,Ringan / Lightweight,Undirected,50,0.02,2026-09
+Active Skincare Ingredients,Tekstur Gel,Undirected,14,0.071429,2026-09
+Active Skincare Ingredients,Soothing / Calming,Undirected,32,0.03125,2026-09
+Active Skincare Ingredients,Kusam / Oksidasi,Undirected,14,0.071429,2026-09
+Active Skincare Ingredients,Tekstur Creamy / Lotion,Undirected,28,0.035714,2026-09
+Active Skincare Ingredients,SPF & PA Rating,Undirected,106,0.009434,2026-09
+Active Skincare Ingredients,No White Cast,Undirected,28,0.035714,2026-09
+Active Skincare Ingredients,Iritasi / Kemerahan & Gatal,Undirected,38,0.026316,2026-09
+Active Skincare Ingredients,Efek Gerah / Sumuk,Undirected,3,0.333333,2026-09
+Active Skincare Ingredients,Jerawatan / Breakout,Undirected,35,0.028571,2026-09
+Active Skincare Ingredients,Tekstur Serum,Undirected,45,0.022222,2026-09
+Active Skincare Ingredients,Travel Friendly / Praktis,Undirected,3,0.333333,2026-09
+Active Skincare Ingredients,Dewy / Glowing Finish,Undirected,27,0.037037,2026-09
+Active Skincare Ingredients,Nyaman di Kulit,Undirected,6,0.166667,2026-09
+Active Skincare Ingredients,Mudah Diblend / Diratakan,Undirected,3,0.333333,2026-09
+Active Skincare Ingredients,Kemasan Spray / Mist,Undirected,1,1.0,2026-09
+Active Skincare Ingredients,Sticky / Lengket,Undirected,2,0.5,2026-09
+Active Skincare Ingredients,Tekstur Watery / Cair,Undirected,8,0.125,2026-09
+Active Skincare Ingredients,Berat / Dempul,Undirected,6,0.166667,2026-09
+Active Skincare Ingredients,Berminyak / Greasy,Undirected,15,0.066667,2026-09
+Active Skincare Ingredients,Matte Finish / Oil Control,Undirected,17,0.058824,2026-09
+Active Skincare Ingredients,Reapply Friendly,Undirected,1,1.0,2026-09
+Active Skincare Ingredients,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+Active Skincare Ingredients,Non-Comedogenic / Aman Pori,Undirected,4,0.25,2026-09
+Active Skincare Ingredients,Tidak Lengket,Undirected,11,0.090909,2026-09
+Active Skincare Ingredients,Tinted / Coverage,Undirected,6,0.166667,2026-09
+Active Skincare Ingredients,Kandungan Alkohol,Undirected,3,0.333333,2026-09
+Active Skincare Ingredients,Under-Makeup Friendly,Undirected,4,0.25,2026-09
+Active Skincare Ingredients,Lama Meresap,Undirected,1,1.0,2026-09
+Active Skincare Ingredients,Kemasan Stick / Roll On,Undirected,2,0.5,2026-09
+Active Skincare Ingredients,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Active Skincare Ingredients,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+Active Skincare Ingredients,Perih di Mata / Eye Stinging,Undirected,1,1.0,2026-09
+Berminyak / Greasy,Dewy / Glowing Finish,Undirected,17,0.058824,2026-09
+Berminyak / Greasy,Kusam / Oksidasi,Undirected,28,0.035714,2026-09
+Berminyak / Greasy,Tekstur Serum,Undirected,6,0.166667,2026-09
+Berminyak / Greasy,Tidak Lengket,Undirected,14,0.071429,2026-09
+Berminyak / Greasy,Tekstur Gel,Undirected,12,0.083333,2026-09
+Berminyak / Greasy,Ringan / Lightweight,Undirected,59,0.016949,2026-09
+Berminyak / Greasy,Komedo / Pore Clogging,Undirected,8,0.125,2026-09
+Berminyak / Greasy,Jerawatan / Breakout,Undirected,37,0.027027,2026-09
+Berminyak / Greasy,SPF & PA Rating,Undirected,37,0.027027,2026-09
+Berminyak / Greasy,No White Cast,Undirected,22,0.045455,2026-09
+Berminyak / Greasy,Bruntusan / Fungal Acne,Undirected,3,0.333333,2026-09
+Berminyak / Greasy,Iritasi / Kemerahan & Gatal,Undirected,7,0.142857,2026-09
+Berminyak / Greasy,Kandungan Alkohol,Undirected,1,1.0,2026-09
+Berminyak / Greasy,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Efek Gerah / Sumuk,Undirected,12,0.083333,2026-09
+Berminyak / Greasy,Tinted / Coverage,Undirected,4,0.25,2026-09
+Berminyak / Greasy,Matte Finish / Oil Control,Undirected,17,0.058824,2026-09
+Berminyak / Greasy,Soothing / Calming,Undirected,9,0.111111,2026-09
+Berminyak / Greasy,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Perih di Mata / Eye Stinging,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Higienis,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Pilling / Peeling,Undirected,4,0.25,2026-09
+Berminyak / Greasy,Sticky / Lengket,Undirected,4,0.25,2026-09
+Berminyak / Greasy,Tekstur Watery / Cair,Undirected,13,0.076923,2026-09
+Berminyak / Greasy,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Berat / Dempul,Undirected,7,0.142857,2026-09
+Berminyak / Greasy,Mudah Diblend / Diratakan,Undirected,4,0.25,2026-09
+Berminyak / Greasy,Susah Diblend / Seret,Undirected,2,0.5,2026-09
+Berminyak / Greasy,Nyaman di Kulit,Undirected,6,0.166667,2026-09
+Berminyak / Greasy,Under-Makeup Friendly,Undirected,1,1.0,2026-09
+Berminyak / Greasy,Non-Comedogenic / Aman Pori,Undirected,1,1.0,2026-09
+Tekstur Serum,Dewy / Glowing Finish,Undirected,8,0.125,2026-09
+Tekstur Serum,Kusam / Oksidasi,Undirected,9,0.111111,2026-09
+Tekstur Serum,Matte Finish / Oil Control,Undirected,15,0.066667,2026-09
+Tekstur Serum,Ringan / Lightweight,Undirected,25,0.04,2026-09
+Tekstur Serum,SPF & PA Rating,Undirected,50,0.02,2026-09
+Tekstur Serum,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Tekstur Serum,Sticky / Lengket,Undirected,2,0.5,2026-09
+Tekstur Serum,Tekstur Watery / Cair,Undirected,3,0.333333,2026-09
+Tekstur Serum,Travel Friendly / Praktis,Undirected,6,0.166667,2026-09
+Tekstur Serum,Berat / Dempul,Undirected,1,1.0,2026-09
+Tekstur Serum,Soothing / Calming,Undirected,7,0.142857,2026-09
+Tekstur Serum,Harga Mahal / Overpriced,Undirected,2,0.5,2026-09
+Tekstur Serum,Jerawatan / Breakout,Undirected,8,0.125,2026-09
+Tekstur Serum,Tekstur Creamy / Lotion,Undirected,13,0.076923,2026-09
+Tekstur Serum,Reapply Friendly,Undirected,1,1.0,2026-09
+Tekstur Serum,Tidak Lengket,Undirected,6,0.166667,2026-09
+Tekstur Serum,Bruntusan / Fungal Acne,Undirected,5,0.2,2026-09
+Tekstur Serum,Iritasi / Kemerahan & Gatal,Undirected,8,0.125,2026-09
+Tekstur Serum,Under-Makeup Friendly,Undirected,3,0.333333,2026-09
+Tekstur Serum,No White Cast,Undirected,11,0.090909,2026-09
+Tekstur Serum,Tinted / Coverage,Undirected,8,0.125,2026-09
+Tekstur Serum,Kandungan Alkohol,Undirected,1,1.0,2026-09
+Tekstur Serum,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Tekstur Serum,Non-Comedogenic / Aman Pori,Undirected,2,0.5,2026-09
+Tekstur Serum,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Tekstur Serum,Tekstur Gel,Undirected,3,0.333333,2026-09
+Tekstur Serum,Nyaman di Kulit,Undirected,2,0.5,2026-09
+Tekstur Serum,Mudah Diblend / Diratakan,Undirected,2,0.5,2026-09
+Tekstur Serum,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+Tekstur Serum,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Tekstur Serum,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,Dewy / Glowing Finish,Undirected,14,0.071429,2026-09
+Kusam / Oksidasi,Matte Finish / Oil Control,Undirected,11,0.090909,2026-09
+Kusam / Oksidasi,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Kusam / Oksidasi,Efek Gerah / Sumuk,Undirected,11,0.090909,2026-09
+Kusam / Oksidasi,Ringan / Lightweight,Undirected,18,0.055556,2026-09
+Kusam / Oksidasi,Nyaman di Kulit,Undirected,5,0.2,2026-09
+Kusam / Oksidasi,Berat / Dempul,Undirected,5,0.2,2026-09
+Kusam / Oksidasi,Komedo / Pore Clogging,Undirected,4,0.25,2026-09
+Kusam / Oksidasi,Sticky / Lengket,Undirected,2,0.5,2026-09
+Kusam / Oksidasi,Iritasi / Kemerahan & Gatal,Undirected,6,0.166667,2026-09
+Kusam / Oksidasi,Jerawatan / Breakout,Undirected,32,0.03125,2026-09
+Kusam / Oksidasi,Tinted / Coverage,Undirected,13,0.076923,2026-09
+Kusam / Oksidasi,Bruntusan / Fungal Acne,Undirected,8,0.125,2026-09
+Kusam / Oksidasi,Mudah Diblend / Diratakan,Undirected,11,0.090909,2026-09
+Kusam / Oksidasi,No White Cast,Undirected,19,0.052632,2026-09
+Kusam / Oksidasi,Reapply Friendly,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,SPF & PA Rating,Undirected,22,0.045455,2026-09
+Kusam / Oksidasi,Travel Friendly / Praktis,Undirected,3,0.333333,2026-09
+Kusam / Oksidasi,Tidak Lengket,Undirected,9,0.111111,2026-09
+Kusam / Oksidasi,Tekstur Watery / Cair,Undirected,2,0.5,2026-09
+Kusam / Oksidasi,Kandungan Alkohol,Undirected,5,0.2,2026-09
+Kusam / Oksidasi,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Kusam / Oksidasi,Soothing / Calming,Undirected,3,0.333333,2026-09
+Kusam / Oksidasi,Higienis,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,Tekstur Gel,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,Perih di Mata / Eye Stinging,Undirected,2,0.5,2026-09
+Kusam / Oksidasi,Non-Comedogenic / Aman Pori,Undirected,1,1.0,2026-09
+Kusam / Oksidasi,Under-Makeup Friendly,Undirected,2,0.5,2026-09
+Dewy / Glowing Finish,Mudah Diblend / Diratakan,Undirected,11,0.090909,2026-09
+Dewy / Glowing Finish,Berat / Dempul,Undirected,7,0.142857,2026-09
+Dewy / Glowing Finish,Tekstur Watery / Cair,Undirected,4,0.25,2026-09
+Dewy / Glowing Finish,Tidak Lengket,Undirected,10,0.1,2026-09
+Dewy / Glowing Finish,Bruntusan / Fungal Acne,Undirected,2,0.5,2026-09
+Dewy / Glowing Finish,Iritasi / Kemerahan & Gatal,Undirected,14,0.071429,2026-09
+Dewy / Glowing Finish,Kandungan Alkohol,Undirected,5,0.2,2026-09
+Dewy / Glowing Finish,Kandungan Parfum / Fragrance,Undirected,5,0.2,2026-09
+Dewy / Glowing Finish,No White Cast,Undirected,26,0.038462,2026-09
+Dewy / Glowing Finish,Matte Finish / Oil Control,Undirected,23,0.043478,2026-09
+Dewy / Glowing Finish,Tinted / Coverage,Undirected,29,0.034483,2026-09
+Dewy / Glowing Finish,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Dewy / Glowing Finish,Ringan / Lightweight,Undirected,29,0.034483,2026-09
+Dewy / Glowing Finish,SPF & PA Rating,Undirected,40,0.025,2026-09
+Dewy / Glowing Finish,Jerawatan / Breakout,Undirected,13,0.076923,2026-09
+Dewy / Glowing Finish,Tekstur Creamy / Lotion,Undirected,9,0.111111,2026-09
+Dewy / Glowing Finish,Under-Makeup Friendly,Undirected,5,0.2,2026-09
+Dewy / Glowing Finish,Soothing / Calming,Undirected,10,0.1,2026-09
+Dewy / Glowing Finish,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+Dewy / Glowing Finish,Nyaman di Kulit,Undirected,5,0.2,2026-09
+Dewy / Glowing Finish,Travel Friendly / Praktis,Undirected,1,1.0,2026-09
+Dewy / Glowing Finish,Non-Comedogenic / Aman Pori,Undirected,4,0.25,2026-09
+Dewy / Glowing Finish,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Dewy / Glowing Finish,Kemasan Tube / Botol,Undirected,3,0.333333,2026-09
+Dewy / Glowing Finish,Kemasan Spray / Mist,Undirected,1,1.0,2026-09
+Dewy / Glowing Finish,Pilling / Peeling,Undirected,1,1.0,2026-09
+Dewy / Glowing Finish,Higienis,Undirected,2,0.5,2026-09
+Dewy / Glowing Finish,Tekstur Gel,Undirected,2,0.5,2026-09
+Dewy / Glowing Finish,Perih di Mata / Eye Stinging,Undirected,3,0.333333,2026-09
+Tinted / Coverage,Travel Friendly / Praktis,Undirected,4,0.25,2026-09
+Tinted / Coverage,Jerawatan / Breakout,Undirected,14,0.071429,2026-09
+Tinted / Coverage,Soothing / Calming,Undirected,1,1.0,2026-09
+Tinted / Coverage,SPF & PA Rating,Undirected,35,0.028571,2026-09
+Tinted / Coverage,Ringan / Lightweight,Undirected,24,0.041667,2026-09
+Tinted / Coverage,Matte Finish / Oil Control,Undirected,11,0.090909,2026-09
+Tinted / Coverage,Kemasan Cushion / Compact,Undirected,15,0.066667,2026-09
+Tinted / Coverage,Mudah Diblend / Diratakan,Undirected,16,0.0625,2026-09
+Tinted / Coverage,Berat / Dempul,Undirected,14,0.071429,2026-09
+Tinted / Coverage,Iritasi / Kemerahan & Gatal,Undirected,8,0.125,2026-09
+Tinted / Coverage,Harga Mahal / Overpriced,Undirected,2,0.5,2026-09
+Tinted / Coverage,No White Cast,Undirected,4,0.25,2026-09
+Tinted / Coverage,Tekstur Creamy / Lotion,Undirected,20,0.05,2026-09
+Tinted / Coverage,Tekstur Watery / Cair,Undirected,7,0.142857,2026-09
+Tinted / Coverage,Under-Makeup Friendly,Undirected,11,0.090909,2026-09
+Tinted / Coverage,Tidak Lengket,Undirected,4,0.25,2026-09
+Tinted / Coverage,Kemasan Spray / Mist,Undirected,2,0.5,2026-09
+Tinted / Coverage,Tekstur Gel,Undirected,4,0.25,2026-09
+Tinted / Coverage,Kemasan Stick / Roll On,Undirected,2,0.5,2026-09
+Tinted / Coverage,Pilling / Peeling,Undirected,1,1.0,2026-09
+Tinted / Coverage,Nyaman di Kulit,Undirected,1,1.0,2026-09
+Tinted / Coverage,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Travel Friendly / Praktis,SPF & PA Rating,Undirected,4,0.25,2026-09
+Travel Friendly / Praktis,Kemasan Spray / Mist,Undirected,5,0.2,2026-09
+Travel Friendly / Praktis,Reapply Friendly,Undirected,4,0.25,2026-09
+Travel Friendly / Praktis,Efek Gerah / Sumuk,Undirected,2,0.5,2026-09
+Travel Friendly / Praktis,Ringan / Lightweight,Undirected,14,0.071429,2026-09
+Travel Friendly / Praktis,Kemasan Tube / Botol,Undirected,10,0.1,2026-09
+Travel Friendly / Praktis,No White Cast,Undirected,8,0.125,2026-09
+Travel Friendly / Praktis,Perih di Mata / Eye Stinging,Undirected,1,1.0,2026-09
+Travel Friendly / Praktis,Harga Mahal / Overpriced,Undirected,2,0.5,2026-09
+Travel Friendly / Praktis,Tekstur Creamy / Lotion,Undirected,8,0.125,2026-09
+Travel Friendly / Praktis,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,2026-09
+Travel Friendly / Praktis,Higienis,Undirected,1,1.0,2026-09
+Travel Friendly / Praktis,Nyaman di Kulit,Undirected,1,1.0,2026-09
+Travel Friendly / Praktis,Bruntusan / Fungal Acne,Undirected,4,0.25,2026-09
+Travel Friendly / Praktis,Tekstur Gel,Undirected,7,0.142857,2026-09
+Travel Friendly / Praktis,Jerawatan / Breakout,Undirected,3,0.333333,2026-09
+Travel Friendly / Praktis,Kemasan Stick / Roll On,Undirected,4,0.25,2026-09
+Travel Friendly / Praktis,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Travel Friendly / Praktis,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,2026-09
+Travel Friendly / Praktis,Kemasan Pump,Undirected,2,0.5,2026-09
+Soothing / Calming,Jerawatan / Breakout,Undirected,41,0.02439,2026-09
+Soothing / Calming,Tekstur Gel,Undirected,26,0.038462,2026-09
+Soothing / Calming,Iritasi / Kemerahan & Gatal,Undirected,24,0.041667,2026-09
+Soothing / Calming,Nyaman di Kulit,Undirected,7,0.142857,2026-09
+Soothing / Calming,SPF & PA Rating,Undirected,59,0.016949,2026-09
+Soothing / Calming,Komedo / Pore Clogging,Undirected,4,0.25,2026-09
+Soothing / Calming,Ringan / Lightweight,Undirected,29,0.034483,2026-09
+Soothing / Calming,Tekstur Watery / Cair,Undirected,3,0.333333,2026-09
+Soothing / Calming,Mudah Diblend / Diratakan,Undirected,1,1.0,2026-09
+Soothing / Calming,Matte Finish / Oil Control,Undirected,13,0.076923,2026-09
+Soothing / Calming,Berat / Dempul,Undirected,2,0.5,2026-09
+Soothing / Calming,Bruntusan / Fungal Acne,Undirected,1,1.0,2026-09
+Soothing / Calming,Tekstur Creamy / Lotion,Undirected,1,1.0,2026-09
+Soothing / Calming,Non-Comedogenic / Aman Pori,Undirected,9,0.111111,2026-09
+Soothing / Calming,No White Cast,Undirected,10,0.1,2026-09
+Soothing / Calming,Pilling / Peeling,Undirected,1,1.0,2026-09
+Soothing / Calming,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Soothing / Calming,Sticky / Lengket,Undirected,1,1.0,2026-09
+Soothing / Calming,Efek Gerah / Sumuk,Undirected,1,1.0,2026-09
+Soothing / Calming,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+Soothing / Calming,Perih di Mata / Eye Stinging,Undirected,1,1.0,2026-09
+Jerawatan / Breakout,Matte Finish / Oil Control,Undirected,10,0.1,2026-09
+Jerawatan / Breakout,Ringan / Lightweight,Undirected,66,0.015152,2026-09
+Jerawatan / Breakout,Non-Comedogenic / Aman Pori,Undirected,7,0.142857,2026-09
+Jerawatan / Breakout,SPF & PA Rating,Undirected,62,0.016129,2026-09
+Jerawatan / Breakout,Iritasi / Kemerahan & Gatal,Undirected,42,0.02381,2026-09
+Jerawatan / Breakout,Tekstur Gel,Undirected,18,0.055556,2026-09
+Jerawatan / Breakout,Mudah Diblend / Diratakan,Undirected,7,0.142857,2026-09
+Jerawatan / Breakout,Kebocoran / Kerusakan Kemasan,Undirected,4,0.25,2026-09
+Jerawatan / Breakout,No White Cast,Undirected,16,0.0625,2026-09
+Jerawatan / Breakout,Bruntusan / Fungal Acne,Undirected,8,0.125,2026-09
+Jerawatan / Breakout,Kemasan Tube / Botol,Undirected,3,0.333333,2026-09
+Jerawatan / Breakout,Nyaman di Kulit,Undirected,13,0.076923,2026-09
+Jerawatan / Breakout,Berat / Dempul,Undirected,2,0.5,2026-09
+Jerawatan / Breakout,Komedo / Pore Clogging,Undirected,15,0.066667,2026-09
+Jerawatan / Breakout,Tekstur Watery / Cair,Undirected,5,0.2,2026-09
+Jerawatan / Breakout,Tekstur Creamy / Lotion,Undirected,8,0.125,2026-09
+Jerawatan / Breakout,Higienis,Undirected,3,0.333333,2026-09
+Jerawatan / Breakout,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Jerawatan / Breakout,Pilling / Peeling,Undirected,1,1.0,2026-09
+Jerawatan / Breakout,Efek Gerah / Sumuk,Undirected,8,0.125,2026-09
+Jerawatan / Breakout,Reapply Friendly,Undirected,1,1.0,2026-09
+Jerawatan / Breakout,Kandungan Alkohol,Undirected,3,0.333333,2026-09
+Jerawatan / Breakout,Under-Makeup Friendly,Undirected,1,1.0,2026-09
+Jerawatan / Breakout,Kandungan Parfum / Fragrance,Undirected,3,0.333333,2026-09
+Jerawatan / Breakout,Tidak Lengket,Undirected,2,0.5,2026-09
+Jerawatan / Breakout,Sticky / Lengket,Undirected,1,1.0,2026-09
+Jerawatan / Breakout,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Ringan / Lightweight,Mudah Diblend / Diratakan,Undirected,41,0.02439,2026-09
+Ringan / Lightweight,Nyaman di Kulit,Undirected,46,0.021739,2026-09
+Ringan / Lightweight,Under-Makeup Friendly,Undirected,9,0.111111,2026-09
+Ringan / Lightweight,Tekstur Gel,Undirected,39,0.025641,2026-09
+Ringan / Lightweight,Tidak Lengket,Undirected,52,0.019231,2026-09
+Ringan / Lightweight,Matte Finish / Oil Control,Undirected,31,0.032258,2026-09
+Ringan / Lightweight,Efek Gerah / Sumuk,Undirected,40,0.025,2026-09
+Ringan / Lightweight,No White Cast,Undirected,132,0.007576,2026-09
+Ringan / Lightweight,Tekstur Watery / Cair,Undirected,31,0.032258,2026-09
+Ringan / Lightweight,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Ringan / Lightweight,SPF & PA Rating,Undirected,120,0.008333,2026-09
+Ringan / Lightweight,Non-Comedogenic / Aman Pori,Undirected,11,0.090909,2026-09
+Ringan / Lightweight,Sticky / Lengket,Undirected,14,0.071429,2026-09
+Ringan / Lightweight,Komedo / Pore Clogging,Undirected,12,0.083333,2026-09
+Ringan / Lightweight,Perih di Mata / Eye Stinging,Undirected,14,0.071429,2026-09
+Ringan / Lightweight,Berat / Dempul,Undirected,16,0.0625,2026-09
+Ringan / Lightweight,Pilling / Peeling,Undirected,10,0.1,2026-09
+Ringan / Lightweight,Kemasan Tube / Botol,Undirected,5,0.2,2026-09
+Ringan / Lightweight,Iritasi / Kemerahan & Gatal,Undirected,21,0.047619,2026-09
+Ringan / Lightweight,Kandungan Alkohol,Undirected,4,0.25,2026-09
+Ringan / Lightweight,Kandungan Parfum / Fragrance,Undirected,6,0.166667,2026-09
+Ringan / Lightweight,Kemasan Spray / Mist,Undirected,7,0.142857,2026-09
+Ringan / Lightweight,Reapply Friendly,Undirected,1,1.0,2026-09
+Ringan / Lightweight,Bruntusan / Fungal Acne,Undirected,5,0.2,2026-09
+Ringan / Lightweight,Tekstur Creamy / Lotion,Undirected,13,0.076923,2026-09
+Ringan / Lightweight,Lama Meresap,Undirected,1,1.0,2026-09
+Ringan / Lightweight,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Ringan / Lightweight,Higienis,Undirected,1,1.0,2026-09
+Mudah Diblend / Diratakan,Nyaman di Kulit,Undirected,8,0.125,2026-09
+Mudah Diblend / Diratakan,Tekstur Watery / Cair,Undirected,5,0.2,2026-09
+Mudah Diblend / Diratakan,No White Cast,Undirected,18,0.055556,2026-09
+Mudah Diblend / Diratakan,Pilling / Peeling,Undirected,2,0.5,2026-09
+Mudah Diblend / Diratakan,Bruntusan / Fungal Acne,Undirected,3,0.333333,2026-09
+Mudah Diblend / Diratakan,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Mudah Diblend / Diratakan,Sticky / Lengket,Undirected,1,1.0,2026-09
+Mudah Diblend / Diratakan,SPF & PA Rating,Undirected,10,0.1,2026-09
+Mudah Diblend / Diratakan,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,2026-09
+Mudah Diblend / Diratakan,Efek Gerah / Sumuk,Undirected,6,0.166667,2026-09
+Mudah Diblend / Diratakan,Perih di Mata / Eye Stinging,Undirected,8,0.125,2026-09
+Mudah Diblend / Diratakan,Tidak Lengket,Undirected,7,0.142857,2026-09
+Mudah Diblend / Diratakan,Berat / Dempul,Undirected,6,0.166667,2026-09
+Mudah Diblend / Diratakan,Matte Finish / Oil Control,Undirected,7,0.142857,2026-09
+Mudah Diblend / Diratakan,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Mudah Diblend / Diratakan,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Mudah Diblend / Diratakan,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Mudah Diblend / Diratakan,Higienis,Undirected,1,1.0,2026-09
+Mudah Diblend / Diratakan,Under-Makeup Friendly,Undirected,1,1.0,2026-09
+Perih di Mata / Eye Stinging,SPF & PA Rating,Undirected,6,0.166667,2026-09
+Perih di Mata / Eye Stinging,No White Cast,Undirected,9,0.111111,2026-09
+Perih di Mata / Eye Stinging,Nyaman di Kulit,Undirected,4,0.25,2026-09
+Perih di Mata / Eye Stinging,Efek Gerah / Sumuk,Undirected,6,0.166667,2026-09
+Perih di Mata / Eye Stinging,Tidak Lengket,Undirected,2,0.5,2026-09
+Perih di Mata / Eye Stinging,Bruntusan / Fungal Acne,Undirected,1,1.0,2026-09
+Perih di Mata / Eye Stinging,Under-Makeup Friendly,Undirected,2,0.5,2026-09
+Perih di Mata / Eye Stinging,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,2026-09
+Perih di Mata / Eye Stinging,Matte Finish / Oil Control,Undirected,2,0.5,2026-09
+Under-Makeup Friendly,Nyaman di Kulit,Undirected,4,0.25,2026-09
+Under-Makeup Friendly,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Under-Makeup Friendly,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Under-Makeup Friendly,SPF & PA Rating,Undirected,13,0.076923,2026-09
+Under-Makeup Friendly,No White Cast,Undirected,7,0.142857,2026-09
+Under-Makeup Friendly,Matte Finish / Oil Control,Undirected,3,0.333333,2026-09
+Under-Makeup Friendly,Tekstur Creamy / Lotion,Undirected,7,0.142857,2026-09
+Under-Makeup Friendly,Tekstur Watery / Cair,Undirected,1,1.0,2026-09
+Under-Makeup Friendly,Tidak Lengket,Undirected,4,0.25,2026-09
+Under-Makeup Friendly,Pilling / Peeling,Undirected,1,1.0,2026-09
+Nyaman di Kulit,Tekstur Watery / Cair,Undirected,4,0.25,2026-09
+Nyaman di Kulit,Iritasi / Kemerahan & Gatal,Undirected,7,0.142857,2026-09
+Nyaman di Kulit,Komedo / Pore Clogging,Undirected,5,0.2,2026-09
+Nyaman di Kulit,SPF & PA Rating,Undirected,18,0.055556,2026-09
+Nyaman di Kulit,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+Nyaman di Kulit,Kandungan Alkohol,Undirected,1,1.0,2026-09
+Nyaman di Kulit,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Nyaman di Kulit,No White Cast,Undirected,22,0.045455,2026-09
+Nyaman di Kulit,Berat / Dempul,Undirected,5,0.2,2026-09
+Nyaman di Kulit,Tekstur Creamy / Lotion,Undirected,3,0.333333,2026-09
+Nyaman di Kulit,Higienis,Undirected,1,1.0,2026-09
+Nyaman di Kulit,Tidak Lengket,Undirected,6,0.166667,2026-09
+Nyaman di Kulit,Efek Gerah / Sumuk,Undirected,3,0.333333,2026-09
+Nyaman di Kulit,Matte Finish / Oil Control,Undirected,3,0.333333,2026-09
+Nyaman di Kulit,Sticky / Lengket,Undirected,1,1.0,2026-09
+Nyaman di Kulit,Tekstur Gel,Undirected,1,1.0,2026-09
+Efek Gerah / Sumuk,SPF & PA Rating,Undirected,6,0.166667,2026-09
+Efek Gerah / Sumuk,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Efek Gerah / Sumuk,No White Cast,Undirected,20,0.05,2026-09
+Efek Gerah / Sumuk,Sticky / Lengket,Undirected,5,0.2,2026-09
+Efek Gerah / Sumuk,Tekstur Creamy / Lotion,Undirected,2,0.5,2026-09
+Efek Gerah / Sumuk,Berat / Dempul,Undirected,8,0.125,2026-09
+Efek Gerah / Sumuk,Matte Finish / Oil Control,Undirected,3,0.333333,2026-09
+Efek Gerah / Sumuk,Tekstur Watery / Cair,Undirected,5,0.2,2026-09
+Efek Gerah / Sumuk,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,2026-09
+Efek Gerah / Sumuk,Tekstur Gel,Undirected,2,0.5,2026-09
+Efek Gerah / Sumuk,Tidak Lengket,Undirected,3,0.333333,2026-09
+Efek Gerah / Sumuk,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Efek Gerah / Sumuk,Non-Comedogenic / Aman Pori,Undirected,1,1.0,2026-09
+Matte Finish / Oil Control,Tekstur Gel,Undirected,15,0.066667,2026-09
+Matte Finish / Oil Control,SPF & PA Rating,Undirected,38,0.026316,2026-09
+Matte Finish / Oil Control,Tekstur Creamy / Lotion,Undirected,5,0.2,2026-09
+Matte Finish / Oil Control,Berat / Dempul,Undirected,5,0.2,2026-09
+Matte Finish / Oil Control,Tidak Lengket,Undirected,7,0.142857,2026-09
+Matte Finish / Oil Control,No White Cast,Undirected,17,0.058824,2026-09
+Matte Finish / Oil Control,Tekstur Watery / Cair,Undirected,4,0.25,2026-09
+Matte Finish / Oil Control,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Matte Finish / Oil Control,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,2026-09
+Matte Finish / Oil Control,Kandungan Alkohol,Undirected,3,0.333333,2026-09
+Matte Finish / Oil Control,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Matte Finish / Oil Control,Kandungan Parfum / Fragrance,Undirected,2,0.5,2026-09
+Matte Finish / Oil Control,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,2026-09
+Matte Finish / Oil Control,Sticky / Lengket,Undirected,1,1.0,2026-09
+Matte Finish / Oil Control,Kemasan Cushion / Compact,Undirected,2,0.5,2026-09
+No White Cast,Tekstur Watery / Cair,Undirected,14,0.071429,2026-09
+No White Cast,Non-Comedogenic / Aman Pori,Undirected,20,0.05,2026-09
+No White Cast,Tidak Lengket,Undirected,35,0.028571,2026-09
+No White Cast,SPF & PA Rating,Undirected,92,0.01087,2026-09
+No White Cast,Iritasi / Kemerahan & Gatal,Undirected,21,0.047619,2026-09
+No White Cast,Kandungan Alkohol,Undirected,10,0.1,2026-09
+No White Cast,Kandungan Parfum / Fragrance,Undirected,9,0.111111,2026-09
+No White Cast,Berat / Dempul,Undirected,1,1.0,2026-09
+No White Cast,Pilling / Peeling,Undirected,4,0.25,2026-09
+No White Cast,Bruntusan / Fungal Acne,Undirected,6,0.166667,2026-09
+No White Cast,Sticky / Lengket,Undirected,4,0.25,2026-09
+No White Cast,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+No White Cast,Tekstur Gel,Undirected,22,0.045455,2026-09
+No White Cast,Kemasan Tube / Botol,Undirected,2,0.5,2026-09
+No White Cast,Reapply Friendly,Undirected,1,1.0,2026-09
+No White Cast,Tekstur Creamy / Lotion,Undirected,10,0.1,2026-09
+No White Cast,Kemasan Spray / Mist,Undirected,5,0.2,2026-09
+No White Cast,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Tekstur Watery / Cair,Tekstur Creamy / Lotion,Undirected,12,0.083333,2026-09
+Tekstur Watery / Cair,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Tekstur Watery / Cair,Non-Comedogenic / Aman Pori,Undirected,4,0.25,2026-09
+Tekstur Watery / Cair,Tidak Lengket,Undirected,5,0.2,2026-09
+Tekstur Watery / Cair,Komedo / Pore Clogging,Undirected,6,0.166667,2026-09
+Tekstur Watery / Cair,SPF & PA Rating,Undirected,26,0.038462,2026-09
+Tekstur Watery / Cair,Berat / Dempul,Undirected,3,0.333333,2026-09
+Tekstur Watery / Cair,Sticky / Lengket,Undirected,2,0.5,2026-09
+Tekstur Watery / Cair,Tekstur Gel,Undirected,6,0.166667,2026-09
+Tekstur Watery / Cair,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Tidak Lengket,Tekstur Gel,Undirected,2,0.5,2026-09
+Tidak Lengket,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,2026-09
+Tidak Lengket,Berat / Dempul,Undirected,3,0.333333,2026-09
+Tidak Lengket,SPF & PA Rating,Undirected,28,0.035714,2026-09
+Tidak Lengket,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,2026-09
+Tidak Lengket,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+Tidak Lengket,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+Tidak Lengket,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Tidak Lengket,Reapply Friendly,Undirected,4,0.25,2026-09
+Tidak Lengket,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Tidak Lengket,Tekstur Creamy / Lotion,Undirected,1,1.0,2026-09
+Tekstur Gel,Berat / Dempul,Undirected,3,0.333333,2026-09
+Tekstur Gel,Tekstur Creamy / Lotion,Undirected,19,0.052632,2026-09
+Tekstur Gel,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Tekstur Gel,SPF & PA Rating,Undirected,48,0.020833,2026-09
+Tekstur Gel,Pilling / Peeling,Undirected,2,0.5,2026-09
+Tekstur Gel,Kandungan Alkohol,Undirected,2,0.5,2026-09
+Tekstur Gel,Kemasan Spray / Mist,Undirected,8,0.125,2026-09
+Tekstur Gel,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,2026-09
+Tekstur Gel,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,2026-09
+Tekstur Gel,Kemasan Tube / Botol,Undirected,3,0.333333,2026-09
+Tekstur Gel,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+Tekstur Gel,Bruntusan / Fungal Acne,Undirected,1,1.0,2026-09
+Bruntusan / Fungal Acne,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,2026-09
+Bruntusan / Fungal Acne,Iritasi / Kemerahan & Gatal,Undirected,7,0.142857,2026-09
+Bruntusan / Fungal Acne,Non-Comedogenic / Aman Pori,Undirected,2,0.5,2026-09
+Bruntusan / Fungal Acne,Berat / Dempul,Undirected,2,0.5,2026-09
+Bruntusan / Fungal Acne,Higienis,Undirected,2,0.5,2026-09
+Bruntusan / Fungal Acne,Kemasan Spray / Mist,Undirected,1,1.0,2026-09
+Bruntusan / Fungal Acne,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Bruntusan / Fungal Acne,SPF & PA Rating,Undirected,2,0.5,2026-09
+Bruntusan / Fungal Acne,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Kebocoran / Kerusakan Kemasan,Iritasi / Kemerahan & Gatal,Undirected,4,0.25,2026-09
+Kebocoran / Kerusakan Kemasan,SPF & PA Rating,Undirected,2,0.5,2026-09
+Kebocoran / Kerusakan Kemasan,Kemasan Pump,Undirected,2,0.5,2026-09
+Kebocoran / Kerusakan Kemasan,Reapply Friendly,Undirected,2,0.5,2026-09
+Tekstur Creamy / Lotion,Berat / Dempul,Undirected,12,0.083333,2026-09
+Tekstur Creamy / Lotion,SPF & PA Rating,Undirected,26,0.038462,2026-09
+Tekstur Creamy / Lotion,Iritasi / Kemerahan & Gatal,Undirected,10,0.1,2026-09
+Tekstur Creamy / Lotion,Non-Comedogenic / Aman Pori,Undirected,1,1.0,2026-09
+Tekstur Creamy / Lotion,Kemasan Spray / Mist,Undirected,11,0.090909,2026-09
+Tekstur Creamy / Lotion,Harga Mahal / Overpriced,Undirected,2,0.5,2026-09
+Tekstur Creamy / Lotion,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Tekstur Creamy / Lotion,Kemasan Stick / Roll On,Undirected,2,0.5,2026-09
+Tekstur Creamy / Lotion,Pilling / Peeling,Undirected,1,1.0,2026-09
+Tekstur Creamy / Lotion,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+Non-Comedogenic / Aman Pori,SPF & PA Rating,Undirected,22,0.045455,2026-09
+Non-Comedogenic / Aman Pori,Iritasi / Kemerahan & Gatal,Undirected,12,0.083333,2026-09
+Non-Comedogenic / Aman Pori,Kandungan Alkohol,Undirected,1,1.0,2026-09
+Non-Comedogenic / Aman Pori,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Non-Comedogenic / Aman Pori,Sticky / Lengket,Undirected,1,1.0,2026-09
+Non-Comedogenic / Aman Pori,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09
+SPF & PA Rating,Iritasi / Kemerahan & Gatal,Undirected,34,0.029412,2026-09
+SPF & PA Rating,Komedo / Pore Clogging,Undirected,3,0.333333,2026-09
+SPF & PA Rating,Berat / Dempul,Undirected,7,0.142857,2026-09
+SPF & PA Rating,Sticky / Lengket,Undirected,3,0.333333,2026-09
+SPF & PA Rating,Harga Mahal / Overpriced,Undirected,4,0.25,2026-09
+SPF & PA Rating,Kemasan Cushion / Compact,Undirected,1,1.0,2026-09
+SPF & PA Rating,Reapply Friendly,Undirected,3,0.333333,2026-09
+SPF & PA Rating,Kandungan Parfum / Fragrance,Undirected,3,0.333333,2026-09
+SPF & PA Rating,Pilling / Peeling,Undirected,3,0.333333,2026-09
+SPF & PA Rating,Kemasan Spray / Mist,Undirected,11,0.090909,2026-09
+SPF & PA Rating,Kemasan Tube / Botol,Undirected,9,0.111111,2026-09
+SPF & PA Rating,Kandungan Alkohol,Undirected,12,0.083333,2026-09
+SPF & PA Rating,Kemasan Stick / Roll On,Undirected,2,0.5,2026-09
+SPF & PA Rating,Higienis,Undirected,2,0.5,2026-09
+SPF & PA Rating,Lama Meresap,Undirected,1,1.0,2026-09
+Iritasi / Kemerahan & Gatal,Kandungan Alkohol,Undirected,9,0.111111,2026-09
+Iritasi / Kemerahan & Gatal,Kandungan Parfum / Fragrance,Undirected,8,0.125,2026-09
+Iritasi / Kemerahan & Gatal,Harga Mahal / Overpriced,Undirected,1,1.0,2026-09
+Iritasi / Kemerahan & Gatal,Komedo / Pore Clogging,Undirected,2,0.5,2026-09
+Iritasi / Kemerahan & Gatal,Kemasan Stick / Roll On,Undirected,1,1.0,2026-09
+Iritasi / Kemerahan & Gatal,Kemasan Spray / Mist,Undirected,1,1.0,2026-09
+Iritasi / Kemerahan & Gatal,Sticky / Lengket,Undirected,1,1.0,2026-09
+Iritasi / Kemerahan & Gatal,Berat / Dempul,Undirected,5,0.2,2026-09
+Iritasi / Kemerahan & Gatal,Kemasan Tube / Botol,Undirected,6,0.166667,2026-09
+Iritasi / Kemerahan & Gatal,Higienis,Undirected,1,1.0,2026-09
+Kemasan Cushion / Compact,Kemasan Spray / Mist,Undirected,3,0.333333,2026-09
+Kemasan Cushion / Compact,Reapply Friendly,Undirected,1,1.0,2026-09
+Kemasan Spray / Mist,Reapply Friendly,Undirected,4,0.25,2026-09
+Kemasan Spray / Mist,Kemasan Tube / Botol,Undirected,3,0.333333,2026-09
+Kemasan Spray / Mist,Berat / Dempul,Undirected,1,1.0,2026-09
+Kemasan Spray / Mist,Higienis,Undirected,1,1.0,2026-09
+Kemasan Spray / Mist,Kemasan Stick / Roll On,Undirected,2,0.5,2026-09
+Berat / Dempul,Komedo / Pore Clogging,Undirected,1,1.0,2026-09
+Berat / Dempul,Higienis,Undirected,1,1.0,2026-09
+Berat / Dempul,Kemasan Tube / Botol,Undirected,1,1.0,2026-09
+Berat / Dempul,Sticky / Lengket,Undirected,3,0.333333,2026-09
+Komedo / Pore Clogging,Sticky / Lengket,Undirected,1,1.0,2026-09
+Komedo / Pore Clogging,Pilling / Peeling,Undirected,1,1.0,2026-09
+Komedo / Pore Clogging,Higienis,Undirected,1,1.0,2026-09
+Kemasan Tube / Botol,Higienis,Undirected,1,1.0,2026-09
+Kemasan Tube / Botol,Reapply Friendly,Undirected,1,1.0,2026-09
+Kemasan Tube / Botol,Harga Mahal / Overpriced,Undirected,1,1.0,2026-09
+Kemasan Tube / Botol,Kandungan Alkohol,Undirected,1,1.0,2026-09
+Reapply Friendly,Harga Mahal / Overpriced,Undirected,1,1.0,2026-09
+Reapply Friendly,Kemasan Pump,Undirected,2,0.5,2026-09
+Kemasan Stick / Roll On,Higienis,Undirected,2,0.5,2026-09
+Kandungan Alkohol,Kandungan Parfum / Fragrance,Undirected,14,0.071429,2026-09
+Sticky / Lengket,Kandungan Parfum / Fragrance,Undirected,1,1.0,2026-09

@@ -1,0 +1,57 @@
+Id,Label,node_type,community,mention_count,weighted_degree,dominant_polarity,avg_polarity_score,period
+Jerawatan / Breakout,Jerawatan / Breakout,feature,1,143,279,Positif,0.3566,2026-07
+Kusam / Oksidasi,Kusam / Oksidasi,feature,1,89,224,Positif,0.5506,2026-07
+Harga Murah / Terjangkau,Harga Murah / Terjangkau,feature,0,129,219,Positif,0.7907,2026-07
+Dewy / Glowing Finish,Dewy / Glowing Finish,feature,3,93,228,Positif,0.8925,2026-07
+Sweatproof / Tahan Keringat,Sweatproof / Tahan Keringat,feature,1,45,119,Positif,0.8667,2026-07
+Ringan / Lightweight,Ringan / Lightweight,feature,2,243,584,Positif,0.963,2026-07
+Tinted / Coverage,Tinted / Coverage,feature,0,178,308,Positif,0.4888,2026-07
+SPF & PA Rating,SPF & PA Rating,feature,0,174,454,Positif,0.4828,2026-07
+Perih di Mata / Eye Stinging,Perih di Mata / Eye Stinging,feature,2,21,42,Positif,0.381,2026-07
+No White Cast,No White Cast,feature,2,117,304,Positif,0.9231,2026-07
+Nyaman di Kulit,Nyaman di Kulit,feature,1,58,176,Positif,0.931,2026-07
+Tidak Lengket,Tidak Lengket,feature,2,41,144,Positif,1.0,2026-07
+Matte Finish / Oil Control,Matte Finish / Oil Control,feature,2,81,186,Positif,0.7531,2026-07
+Tipe UV Filter,Tipe UV Filter,feature,0,137,302,Netral,0.3796,2026-07
+Soothing / Calming,Soothing / Calming,feature,0,55,134,Positif,0.7273,2026-07
+Tekstur Serum,Tekstur Serum,feature,3,72,176,Positif,0.5139,2026-07
+Active Skincare Ingredients,Active Skincare Ingredients,feature,3,118,297,Positif,0.5,2026-07
+Tone-Up Effect,Tone-Up Effect,feature,0,174,365,Positif,0.6667,2026-07
+Mudah Diblend / Diratakan,Mudah Diblend / Diratakan,feature,2,40,92,Positif,0.85,2026-07
+Iritasi / Kemerahan & Gatal,Iritasi / Kemerahan & Gatal,feature,0,66,161,Positif,0.6212,2026-07
+Harga Mahal / Overpriced,Harga Mahal / Overpriced,feature,0,28,33,Negatif,-0.6071,2026-07
+Berat / Dempul,Berat / Dempul,feature,1,33,77,Positif,0.3333,2026-07
+Under-Makeup Friendly,Under-Makeup Friendly,feature,2,32,64,Positif,0.6875,2026-07
+Reapply Friendly,Reapply Friendly,feature,2,13,27,Positif,0.4615,2026-07
+Travel Friendly / Praktis,Travel Friendly / Praktis,feature,3,46,92,Positif,0.7609,2026-07
+Kandungan Parfum / Fragrance,Kandungan Parfum / Fragrance,feature,0,10,26,Positif,0.5,2026-07
+Mudah Meresap / Cepat Meresap,Mudah Meresap / Cepat Meresap,feature,2,100,320,Positif,0.93,2026-07
+Kulit Kering Ketarik / Mengelupas,Kulit Kering Ketarik / Mengelupas,feature,3,76,157,Positif,0.4211,2026-07
+Tekstur Watery / Cair,Tekstur Watery / Cair,feature,2,60,138,Positif,0.6167,2026-07
+Berminyak / Greasy,Berminyak / Greasy,feature,1,92,206,Positif,0.4457,2026-07
+Kemasan Tube / Botol,Kemasan Tube / Botol,feature,0,89,136,Positif,0.5169,2026-07
+Non-Comedogenic / Aman Pori,Non-Comedogenic / Aman Pori,feature,1,15,63,Positif,0.8667,2026-07
+Komedo / Pore Clogging,Komedo / Pore Clogging,feature,1,32,61,Positif,0.2188,2026-07
+Tekstur Gel,Tekstur Gel,feature,2,55,142,Positif,0.5091,2026-07
+Efek Gerah / Sumuk,Efek Gerah / Sumuk,feature,3,29,81,Positif,0.6897,2026-07
+White Cast,White Cast,feature,1,93,196,Positif,0.5591,2026-07
+Sensasi Panas / Sunburn,Sensasi Panas / Sunburn,feature,0,9,19,Positif,0.7778,2026-07
+Higienis,Higienis,feature,1,7,16,Positif,0.8571,2026-07
+Kemasan Pump,Kemasan Pump,feature,1,2,3,Positif,0.0,2026-07
+Isi Hemat / Awet & Ukuran Besar,Isi Hemat / Awet & Ukuran Besar,feature,3,39,94,Positif,0.641,2026-07
+Tekstur Creamy / Lotion,Tekstur Creamy / Lotion,feature,3,51,139,Netral,0.3922,2026-07
+Sticky / Lengket,Sticky / Lengket,feature,1,18,41,Positif,0.3333,2026-07
+Cepat Habis / Boros,Cepat Habis / Boros,feature,0,9,14,Positif,1.0,2026-07
+Luntur / Meleleh,Luntur / Meleleh,feature,2,18,37,Positif,0.3333,2026-07
+Waterproof / Tahan Air,Waterproof / Tahan Air,feature,0,14,39,Positif,0.9286,2026-07
+Kemasan Stick / Roll On,Kemasan Stick / Roll On,feature,3,11,17,Netral,0.4545,2026-07
+Pilling / Peeling,Pilling / Peeling,feature,2,14,32,Positif,0.1429,2026-07
+Melembapkan / Hydrating,Melembapkan / Hydrating,feature,3,118,280,Positif,0.7203,2026-07
+Kandungan Alkohol,Kandungan Alkohol,feature,0,9,27,Positif,0.8889,2026-07
+Bruntusan / Fungal Acne,Bruntusan / Fungal Acne,feature,1,11,21,Positif,0.0909,2026-07
+Kemasan Cushion / Compact,Kemasan Cushion / Compact,feature,0,18,30,Positif,0.5,2026-07
+Kebocoran / Kerusakan Kemasan,Kebocoran / Kerusakan Kemasan,feature,0,5,11,Negatif,0.0,2026-07
+Kemasan Spray / Mist,Kemasan Spray / Mist,feature,3,19,48,Positif,0.4211,2026-07
+Negatif,Negatif,sentiment,-1,215,215,Negatif,,2026-07
+Netral,Netral,sentiment,-1,798,798,Netral,,2026-07
+Positif,Positif,sentiment,-1,2236,2236,Positif,,2026-07
