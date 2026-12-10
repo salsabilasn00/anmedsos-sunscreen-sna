@@ -6,7 +6,9 @@ Repository kode sumber, dataset final berlabel sentimen, hasil validasi, dan kel
 
 - `data/`
   - `sunscreen_clauses_final_3polarity.csv` — dataset final 28.336 klausa ulasan sunscreen lokal (X & Threads) yang sudah diekstraksi 55 fitur produk dan diberi label sentimen 3 polaritas (Positif, Netral, Negatif) menggunakan Gemini.
-- `01. Scrapping/` — script pengambilan data ulasan (`auth.py`, `login_manual.py`, `scraper.py`).
+- `01. Scrapping/`
+  - `X/` — script pengambilan data ulasan dari X (`auth.py`, `login_manual.py`, `scraper.py`, `config.json`).
+  - `Threads/` — script pengambilan data ulasan & komentar dari Threads (`scraper.py`, `data_comment.py`, `split_data.py`, `preprocess.py`, `config.json`, `slang_dict.json`).
 - `02. Preprocessing & Extraction/` — normalisasi teks, kamus taksonomi 55 fitur (`features_taxonomy.json`), dan ekstraksi fitur (`preprocess.py`, `extract_features_sentiment.py`).
 - `03. Pelabelan dan Validasi LLM/`
   - Script anotasi sentimen 3 polaritas (`llm_sentiment_gemini_imbo.py`, `prompt_anot_llm_v2.txt`) dan validasi Fleiss' Kappa serta evaluasi F1 (`validasi_fleiss_kappa_dan_eval_gemini.py`).
