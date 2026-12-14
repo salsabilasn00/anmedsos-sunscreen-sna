@@ -14,7 +14,7 @@ Repository kode sumber, dataset final berlabel sentimen, hasil validasi, dan kel
   - Script anotasi sentimen 3 polaritas (`llm_sentiment_gemini_imbo.py`, `prompt_anot_llm_v2.txt`) dan validasi Fleiss' Kappa serta evaluasi F1 (`validasi_fleiss_kappa_dan_eval_gemini.py`).
   - `output_validasi/` — Ground Truth 1.000 sampel (Fleiss' Kappa = 0,9323), laporan F1 & Cohen's Kappa Gemini (Weighted F1 = 0,8817), serta confusion matrix.
 - `04. Analisis Graf/`
-  - `gephi-non-temporal/` — graf dan visualisasi jaringan statis (non-temporal).
+  - `gephi-non-temporal/` — script pembangun graf statis (`build_non_temporal_graphs.py`), output CSV sentralitas/komunitas/PMI (`output/`), file Gephi, dan visualisasi jaringan non-temporal.
   - `analisis-temporal/` — pipeline modular analisis jaringan temporal April–Oktober 2026 (homogeneous, per sentimen, dan heterogeneous), dilengkapi `output/` berisi seluruh tabel CSV metrik, file `.gexf` Gephi, dan grafik visualisasi.
 
 ## Menjalankan Analisis Temporal

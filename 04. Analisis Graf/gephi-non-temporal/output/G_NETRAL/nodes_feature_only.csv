@@ -1,0 +1,56 @@
+Id,Label,node_type,community,mention_count,weighted_degree,degree_centrality,closeness_centrality,betweenness_centrality,eigenvector_centrality,dominant_polarity,avg_polarity_score,period
+Jerawatan / Breakout,Jerawatan / Breakout,feature,1,377,292,0.759259,3.905502,0.169462,0.193634,Netral,0.0,G_NETRAL
+Kusam / Oksidasi,Kusam / Oksidasi,feature,1,128,109,0.537037,3.046823,0.0,0.071254,Netral,0.0,G_NETRAL
+Luntur / Meleleh,Luntur / Meleleh,feature,3,17,10,0.148148,1.308161,0.0,0.003368,Netral,0.0,G_NETRAL
+Sweatproof / Tahan Keringat,Sweatproof / Tahan Keringat,feature,3,108,43,0.388889,2.465646,0.034941,0.023054,Netral,0.0,G_NETRAL
+Bruntusan / Fungal Acne,Bruntusan / Fungal Acne,feature,1,36,22,0.166667,2.640374,0.0,0.014614,Netral,0.0,G_NETRAL
+Melembapkan / Hydrating,Melembapkan / Hydrating,feature,4,306,244,0.666667,3.827114,0.034941,0.201313,Netral,0.0,G_NETRAL
+Nyaman di Kulit,Nyaman di Kulit,feature,3,41,31,0.296296,2.090615,0.0,0.012145,Netral,0.0,G_NETRAL
+Cepat Habis / Boros,Cepat Habis / Boros,feature,3,11,1,0.018519,0.756806,0.0,0.000218,Netral,0.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Kulit Kering Ketarik / Mengelupas,feature,1,190,193,0.611111,3.487105,0.046122,0.129929,Netral,0.0,G_NETRAL
+SPF & PA Rating,SPF & PA Rating,feature,0,685,655,0.833333,4.364937,0.733054,0.468387,Netral,0.0,G_NETRAL
+Sensasi Panas / Sunburn,Sensasi Panas / Sunburn,feature,0,27,13,0.111111,2.354174,0.0,0.012416,Netral,0.0,G_NETRAL
+Waterproof / Tahan Air,Waterproof / Tahan Air,feature,3,75,38,0.407407,2.62063,0.0,0.021291,Netral,0.0,G_NETRAL
+Harga Murah / Terjangkau,Harga Murah / Terjangkau,feature,3,179,96,0.666667,2.942384,0.073375,0.057147,Netral,0.0,G_NETRAL
+Kemasan Spray / Mist,Kemasan Spray / Mist,feature,4,109,119,0.555556,3.414392,0.037037,0.084156,Netral,0.0,G_NETRAL
+Tipe UV Filter,Tipe UV Filter,feature,0,569,351,0.796296,4.172389,0.12136,0.30325,Netral,0.0,G_NETRAL
+Lama Meresap,Lama Meresap,feature,4,2,2,0.037037,0.807083,0.0,0.001087,Netral,0.0,G_NETRAL
+Soothing / Calming,Soothing / Calming,feature,0,111,131,0.425926,3.750198,0.0,0.129051,Netral,0.0,G_NETRAL
+Travel Friendly / Praktis,Travel Friendly / Praktis,feature,1,85,49,0.425926,2.542091,0.0,0.030454,Netral,0.0,G_NETRAL
+Harga Mahal / Overpriced,Harga Mahal / Overpriced,feature,3,41,19,0.166667,2.28306,0.0,0.010206,Netral,0.0,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Isi Hemat / Awet & Ukuran Besar,feature,0,89,142,0.5,3.908031,0.030748,0.12487,Netral,0.0,G_NETRAL
+Kemasan Stick / Roll On,Kemasan Stick / Roll On,feature,0,56,47,0.462963,2.358685,0.0,0.032146,Netral,0.0,G_NETRAL
+Berminyak / Greasy,Berminyak / Greasy,feature,1,242,194,0.722222,3.557941,0.017878,0.125749,Netral,0.0,G_NETRAL
+Tekstur Serum,Tekstur Serum,feature,4,342,368,0.648148,4.084673,0.113906,0.329877,Netral,0.0,G_NETRAL
+Dewy / Glowing Finish,Dewy / Glowing Finish,feature,2,114,111,0.425926,3.211222,0.0,0.085041,Netral,0.0,G_NETRAL
+Tinted / Coverage,Tinted / Coverage,feature,0,531,289,0.666667,4.008265,0.037037,0.220898,Netral,0.0,G_NETRAL
+Kemasan Tube / Botol,Kemasan Tube / Botol,feature,0,220,86,0.407407,3.367003,0.0,0.080467,Netral,0.0,G_NETRAL
+Active Skincare Ingredients,Active Skincare Ingredients,feature,4,441,395,0.648148,4.169845,0.103424,0.361764,Netral,0.0,G_NETRAL
+Tekstur Creamy / Lotion,Tekstur Creamy / Lotion,feature,0,239,273,0.685185,3.831391,0.074074,0.207544,Netral,0.0,G_NETRAL
+Kemasan Cushion / Compact,Kemasan Cushion / Compact,feature,0,108,78,0.518519,3.17544,0.0,0.058422,Netral,0.0,G_NETRAL
+Tekstur Gel,Tekstur Gel,feature,0,171,239,0.611111,3.985068,0.032145,0.197694,Netral,0.0,G_NETRAL
+Tone-Up Effect,Tone-Up Effect,feature,0,357,255,0.666667,3.915222,0.032145,0.199232,Netral,0.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Non-Comedogenic / Aman Pori,feature,2,36,72,0.574074,2.54661,0.0,0.048241,Netral,0.0,G_NETRAL
+Pilling / Peeling,Pilling / Peeling,feature,4,34,40,0.351852,2.636463,0.0,0.030858,Netral,0.0,G_NETRAL
+Kandungan Parfum / Fragrance,Kandungan Parfum / Fragrance,feature,2,23,12,0.166667,1.373038,0.0,0.0036,Netral,0.0,G_NETRAL
+Tekstur Watery / Cair,Tekstur Watery / Cair,feature,0,168,166,0.555556,3.951554,0.0,0.154211,Netral,0.0,G_NETRAL
+Matte Finish / Oil Control,Matte Finish / Oil Control,feature,2,163,170,0.62963,3.735204,0.034242,0.132569,Netral,0.0,G_NETRAL
+Ringan / Lightweight,Ringan / Lightweight,feature,2,165,205,0.685185,3.989589,0.108083,0.159522,Netral,0.0,G_NETRAL
+Under-Makeup Friendly,Under-Makeup Friendly,feature,0,32,31,0.296296,2.140014,0.0,0.01912,Netral,0.0,G_NETRAL
+White Cast,White Cast,feature,0,109,69,0.425926,3.039193,0.0,0.047073,Netral,0.0,G_NETRAL
+Berat / Dempul,Berat / Dempul,feature,0,37,49,0.407407,2.454222,0.0,0.032816,Netral,0.0,G_NETRAL
+Mudah Diblend / Diratakan,Mudah Diblend / Diratakan,feature,0,30,49,0.425926,2.499474,0.0,0.031237,Netral,0.0,G_NETRAL
+No White Cast,No White Cast,feature,2,84,121,0.648148,3.420316,0.050431,0.076935,Netral,0.0,G_NETRAL
+Reapply Friendly,Reapply Friendly,feature,4,75,16,0.148148,2.208558,0.0,0.007897,Netral,0.0,G_NETRAL
+Iritasi / Kemerahan & Gatal,Iritasi / Kemerahan & Gatal,feature,1,128,147,0.648148,3.661246,0.0,0.124988,Netral,0.0,G_NETRAL
+Efek Gerah / Sumuk,Efek Gerah / Sumuk,feature,2,22,21,0.203704,1.929202,0.0,0.011941,Netral,0.0,G_NETRAL
+Komedo / Pore Clogging,Komedo / Pore Clogging,feature,1,56,48,0.388889,2.738958,0.0,0.029438,Netral,0.0,G_NETRAL
+Mudah Meresap / Cepat Meresap,Mudah Meresap / Cepat Meresap,feature,2,27,54,0.555556,2.218575,0.0,0.028462,Netral,0.0,G_NETRAL
+Sticky / Lengket,Sticky / Lengket,feature,2,26,14,0.166667,1.730665,0.0,0.009444,Netral,0.0,G_NETRAL
+Kebocoran / Kerusakan Kemasan,Kebocoran / Kerusakan Kemasan,feature,1,13,24,0.222222,2.325384,0.0,0.019306,Netral,0.0,G_NETRAL
+Kemasan Pump,Kemasan Pump,feature,1,7,3,0.055556,0.809359,0.0,0.00117,Netral,0.0,G_NETRAL
+Tidak Lengket,Tidak Lengket,feature,2,28,41,0.351852,3.008042,0.0,0.021919,Netral,0.0,G_NETRAL
+Higienis,Higienis,feature,1,16,7,0.074074,1.714651,0.0,0.005859,Netral,0.0,G_NETRAL
+Perih di Mata / Eye Stinging,Perih di Mata / Eye Stinging,feature,3,36,21,0.259259,1.545944,0.0,0.008985,Netral,0.0,G_NETRAL
+Kandungan Alkohol,Kandungan Alkohol,feature,2,8,8,0.092593,1.394058,0.0,0.003428,Netral,0.0,G_NETRAL
+Susah Diblend / Seret,Susah Diblend / Seret,feature,0,2,5,0.092593,0.829566,0.0,0.00263,Netral,0.0,G_NETRAL

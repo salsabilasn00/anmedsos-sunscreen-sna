@@ -1,0 +1,163 @@
+period,feature,polarity_node,edge_weight,feature_total_mentions,polarity_share_pct,pmi
+G_ALL,Jerawatan / Breakout,Netral,377,1411,26.72,0.1897
+G_ALL,Kusam / Oksidasi,Netral,128,792,16.16,-0.5356
+G_ALL,Higienis,Positif,58,76,76.32,0.124
+G_ALL,Tipe UV Filter,Positif,545,1163,46.86,-0.5796
+G_ALL,Harga Mahal / Overpriced,Positif,64,269,23.79,-1.5576
+G_ALL,Luntur / Meleleh,Netral,17,167,10.18,-1.2025
+G_ALL,Sweatproof / Tahan Keringat,Netral,108,424,25.47,0.1207
+G_ALL,Bruntusan / Fungal Acne,Netral,36,168,21.43,-0.1286
+G_ALL,Melembapkan / Hydrating,Netral,306,1194,25.63,0.1295
+G_ALL,Nyaman di Kulit,Netral,41,506,8.1,-1.5317
+G_ALL,Cepat Habis / Boros,Netral,11,110,10.0,-1.2282
+G_ALL,Harga Mahal / Overpriced,Negatif,164,269,60.97,3.2205
+G_ALL,Kulit Kering Ketarik / Mengelupas,Netral,190,579,32.82,0.4862
+G_ALL,SPF & PA Rating,Netral,685,1863,36.77,0.6503
+G_ALL,Komedo / Pore Clogging,Negatif,72,312,23.08,1.819
+G_ALL,Luntur / Meleleh,Negatif,52,167,31.14,2.2512
+G_ALL,Nyaman di Kulit,Positif,452,506,89.33,0.3511
+G_ALL,Sensasi Panas / Sunburn,Netral,27,161,16.77,-0.4823
+G_ALL,Waterproof / Tahan Air,Netral,75,237,31.65,0.4338
+G_ALL,Harga Murah / Terjangkau,Netral,179,1218,14.7,-0.6727
+G_ALL,Sweatproof / Tahan Keringat,Positif,301,424,70.99,0.0196
+G_ALL,Kusam / Oksidasi,Negatif,149,792,18.81,1.5243
+G_ALL,Sensasi Panas / Sunburn,Negatif,30,161,18.63,1.5104
+G_ALL,Kemasan Spray / Mist,Netral,109,206,52.91,1.1754
+G_ALL,Dewy / Glowing Finish,Positif,865,990,87.37,0.3192
+G_ALL,Kusam / Oksidasi,Positif,515,792,65.03,-0.107
+G_ALL,Reapply Friendly,Positif,133,225,59.11,-0.2446
+G_ALL,Mudah Diblend / Diratakan,Positif,399,435,91.72,0.3893
+G_ALL,No White Cast,Positif,1164,1252,92.97,0.4088
+G_ALL,Ringan / Lightweight,Positif,2213,2385,92.79,0.4059
+G_ALL,Tone-Up Effect,Positif,1088,1481,73.46,0.069
+G_ALL,Isi Hemat / Awet & Ukuran Besar,Positif,290,404,71.78,0.0356
+G_ALL,Harga Murah / Terjangkau,Positif,1004,1218,82.43,0.2352
+G_ALL,SPF & PA Rating,Positif,1138,1863,61.08,-0.1972
+G_ALL,Jerawatan / Breakout,Positif,852,1411,60.38,-0.2139
+G_ALL,Tinted / Coverage,Positif,641,1217,52.67,-0.411
+G_ALL,Berminyak / Greasy,Negatif,128,1034,12.38,0.9204
+G_ALL,Tipe UV Filter,Netral,569,1163,48.93,1.0624
+G_ALL,Perih di Mata / Eye Stinging,Positif,147,207,71.01,0.0201
+G_ALL,White Cast,Positif,639,891,71.72,0.0343
+G_ALL,Melembapkan / Hydrating,Positif,850,1194,71.19,0.0236
+G_ALL,Kemasan Spray / Mist,Positif,87,206,42.23,-0.7296
+G_ALL,Sensasi Panas / Sunburn,Positif,104,161,64.6,-0.1166
+G_ALL,Waterproof / Tahan Air,Positif,155,237,65.4,-0.0987
+G_ALL,Tidak Lengket,Positif,432,460,93.91,0.4233
+G_ALL,Matte Finish / Oil Control,Positif,569,744,76.48,0.127
+G_ALL,Lama Meresap,Netral,2,19,10.53,-1.1542
+G_ALL,Kemasan Stick / Roll On,Positif,55,111,49.55,-0.4991
+G_ALL,Mudah Meresap / Cepat Meresap,Positif,852,890,95.73,0.451
+G_ALL,Active Skincare Ingredients,Positif,756,1235,61.21,-0.1941
+G_ALL,Soothing / Calming,Netral,111,517,21.47,-0.1259
+G_ALL,Tekstur Serum,Positif,286,645,44.34,-0.6594
+G_ALL,Efek Gerah / Sumuk,Positif,298,379,78.63,0.167
+G_ALL,Under-Makeup Friendly,Positif,200,243,82.3,0.233
+G_ALL,Berminyak / Greasy,Positif,664,1034,64.22,-0.1251
+G_ALL,Soothing / Calming,Positif,401,517,77.56,0.1473
+G_ALL,Kemasan Tube / Botol,Positif,387,670,57.76,-0.2779
+G_ALL,Travel Friendly / Praktis,Netral,85,406,20.94,-0.1622
+G_ALL,Harga Mahal / Overpriced,Netral,41,269,15.24,-0.6202
+G_ALL,Isi Hemat / Awet & Ukuran Besar,Netral,89,404,22.03,-0.0887
+G_ALL,Kemasan Stick / Roll On,Netral,56,111,50.45,1.1067
+G_ALL,Luntur / Meleleh,Positif,98,167,58.68,-0.2551
+G_ALL,Berminyak / Greasy,Netral,242,1034,23.4,-0.0014
+G_ALL,Tekstur Serum,Netral,342,645,53.02,1.1784
+G_ALL,Dewy / Glowing Finish,Netral,114,990,11.52,-1.0246
+G_ALL,Tinted / Coverage,Netral,531,1217,43.63,0.8972
+G_ALL,Kemasan Tube / Botol,Netral,220,670,32.84,0.4871
+G_ALL,Active Skincare Ingredients,Netral,441,1235,35.71,0.6081
+G_ALL,Non-Comedogenic / Aman Pori,Positif,154,190,81.05,0.2108
+G_ALL,Iritasi / Kemerahan & Gatal,Negatif,77,693,11.11,0.7645
+G_ALL,Tekstur Creamy / Lotion,Netral,239,475,50.32,1.1028
+G_ALL,Kemasan Cushion / Compact,Netral,108,232,46.55,0.9907
+G_ALL,Tekstur Gel,Netral,171,476,35.92,0.6168
+G_ALL,Tone-Up Effect,Netral,357,1481,24.11,0.0412
+G_ALL,Non-Comedogenic / Aman Pori,Netral,36,190,18.95,-0.3062
+G_ALL,Pilling / Peeling,Netral,34,149,22.82,-0.038
+G_ALL,Pilling / Peeling,Positif,90,149,60.4,-0.2134
+G_ALL,Travel Friendly / Praktis,Positif,298,406,73.4,0.0677
+G_ALL,Harga Murah / Terjangkau,Negatif,35,1218,2.87,-1.1866
+G_ALL,Tekstur Watery / Cair,Positif,320,506,63.24,-0.1472
+G_ALL,Iritasi / Kemerahan & Gatal,Positif,488,693,70.42,0.0079
+G_ALL,Berat / Dempul,Positif,216,345,62.61,-0.1617
+G_ALL,Under-Makeup Friendly,Negatif,11,243,4.53,-0.5309
+G_ALL,Kandungan Parfum / Fragrance,Positif,119,152,78.29,0.1608
+G_ALL,Pilling / Peeling,Negatif,25,149,16.78,1.3591
+G_ALL,Kandungan Parfum / Fragrance,Netral,23,152,15.13,-0.6306
+G_ALL,Kulit Kering Ketarik / Mengelupas,Positif,331,579,57.17,-0.2928
+G_ALL,Lama Meresap,Negatif,9,19,47.37,2.8564
+G_ALL,Sticky / Lengket,Negatif,44,183,24.04,1.8782
+G_ALL,Cepat Habis / Boros,Positif,73,110,66.36,-0.0776
+G_ALL,White Cast,Negatif,143,891,16.05,1.295
+G_ALL,Tekstur Gel,Positif,286,476,60.08,-0.221
+G_ALL,Tekstur Watery / Cair,Netral,168,506,33.2,0.5031
+G_ALL,Active Skincare Ingredients,Negatif,38,1235,3.08,-1.0879
+G_ALL,Bruntusan / Fungal Acne,Negatif,52,168,30.95,2.2426
+G_ALL,Kebocoran / Kerusakan Kemasan,Negatif,18,48,37.5,2.5194
+G_ALL,Matte Finish / Oil Control,Netral,163,744,21.91,-0.0967
+G_ALL,Tekstur Creamy / Lotion,Positif,201,475,42.32,-0.7268
+G_ALL,Ringan / Lightweight,Netral,165,2385,6.92,-1.7597
+G_ALL,Sticky / Lengket,Positif,113,183,61.75,-0.1816
+G_ALL,Komedo / Pore Clogging,Positif,184,312,58.97,-0.2479
+G_ALL,Tipe UV Filter,Negatif,49,1163,4.21,-0.6345
+G_ALL,Susah Diblend / Seret,Negatif,8,22,36.36,2.475
+G_ALL,Under-Makeup Friendly,Netral,32,243,13.17,-0.8311
+G_ALL,White Cast,Netral,109,891,12.23,-0.9374
+G_ALL,Berat / Dempul,Netral,37,345,10.72,-1.1273
+G_ALL,Mudah Diblend / Diratakan,Netral,30,435,6.9,-1.7642
+G_ALL,Kemasan Pump,Positif,13,25,52.0,-0.4295
+G_ALL,Kemasan Cushion / Compact,Positif,120,232,51.72,-0.4372
+G_ALL,Tinted / Coverage,Negatif,45,1217,3.7,-0.8228
+G_ALL,Berat / Dempul,Negatif,92,345,26.67,2.0276
+G_ALL,No White Cast,Netral,84,1252,6.71,-1.804
+G_ALL,SPF & PA Rating,Negatif,40,1863,2.15,-1.607
+G_ALL,Tone-Up Effect,Negatif,36,1481,2.43,-1.428
+G_ALL,Nyaman di Kulit,Negatif,13,506,2.57,-1.3481
+G_ALL,Reapply Friendly,Netral,75,225,33.33,0.5088
+G_ALL,Iritasi / Kemerahan & Gatal,Netral,128,693,18.47,-0.343
+G_ALL,Kandungan Alkohol,Positif,93,105,88.57,0.3388
+G_ALL,Isi Hemat / Awet & Ukuran Besar,Negatif,25,404,6.19,-0.0799
+G_ALL,Bruntusan / Fungal Acne,Positif,80,168,47.62,-0.5565
+G_ALL,Efek Gerah / Sumuk,Negatif,59,379,15.57,1.251
+G_ALL,Jerawatan / Breakout,Negatif,182,1411,12.9,0.9797
+G_ALL,Efek Gerah / Sumuk,Netral,22,379,5.8,-2.0129
+G_ALL,Matte Finish / Oil Control,Negatif,12,744,1.61,-2.0198
+G_ALL,Susah Diblend / Seret,Positif,12,22,54.55,-0.3606
+G_ALL,Kemasan Tube / Botol,Negatif,63,670,9.4,0.5237
+G_ALL,Lama Meresap,Positif,8,19,42.11,-0.734
+G_ALL,Komedo / Pore Clogging,Netral,56,312,17.95,-0.3843
+G_ALL,Sweatproof / Tahan Keringat,Negatif,15,424,3.54,-0.8866
+G_ALL,Mudah Diblend / Diratakan,Negatif,6,435,1.38,-2.2455
+G_ALL,Melembapkan / Hydrating,Negatif,38,1194,3.18,-1.0392
+G_ALL,Tekstur Gel,Negatif,19,476,3.99,-0.7124
+G_ALL,Mudah Meresap / Cepat Meresap,Netral,27,890,3.03,-2.949
+G_ALL,Tekstur Creamy / Lotion,Negatif,35,475,7.37,0.1719
+G_ALL,Cepat Habis / Boros,Negatif,26,110,23.64,1.8535
+G_ALL,Sticky / Lengket,Netral,26,183,14.21,-0.7215
+G_ALL,Kebocoran / Kerusakan Kemasan,Netral,13,48,27.08,0.2092
+G_ALL,Kemasan Pump,Netral,7,25,28.0,0.2572
+G_ALL,Kandungan Parfum / Fragrance,Negatif,10,152,6.58,0.0084
+G_ALL,Kebocoran / Kerusakan Kemasan,Positif,17,48,35.42,-0.9836
+G_ALL,Tekstur Watery / Cair,Negatif,18,506,3.56,-0.8786
+G_ALL,Tekstur Serum,Negatif,17,645,2.64,-1.3113
+G_ALL,Perih di Mata / Eye Stinging,Negatif,24,207,11.59,0.8259
+G_ALL,Ringan / Lightweight,Negatif,7,2385,0.29,-4.478
+G_ALL,Tidak Lengket,Netral,28,460,6.09,-1.9444
+G_ALL,Kulit Kering Ketarik / Mengelupas,Negatif,58,579,10.02,0.615
+G_ALL,Kemasan Cushion / Compact,Negatif,4,232,1.72,-1.9235
+G_ALL,Kemasan Pump,Negatif,5,25,20.0,1.6125
+G_ALL,Travel Friendly / Praktis,Negatif,23,406,5.67,-0.2073
+G_ALL,Higienis,Netral,16,76,21.05,-0.1542
+G_ALL,Reapply Friendly,Negatif,17,225,7.56,0.2081
+G_ALL,Mudah Meresap / Cepat Meresap,Negatif,11,890,1.24,-2.4038
+G_ALL,Dewy / Glowing Finish,Negatif,11,990,1.11,-2.5574
+G_ALL,Kemasan Spray / Mist,Negatif,10,206,4.85,-0.4301
+G_ALL,Waterproof / Tahan Air,Negatif,7,237,2.95,-1.1469
+G_ALL,Perih di Mata / Eye Stinging,Netral,36,207,17.39,-0.4298
+G_ALL,No White Cast,Negatif,4,1252,0.32,-4.3556
+G_ALL,Kandungan Alkohol,Negatif,4,105,3.81,-0.7798
+G_ALL,Soothing / Calming,Negatif,5,517,0.97,-2.7577
+G_ALL,Higienis,Negatif,2,76,2.63,-1.3135
+G_ALL,Kandungan Alkohol,Netral,8,105,7.62,-1.6205
+G_ALL,Susah Diblend / Seret,Netral,2,22,9.09,-1.3657

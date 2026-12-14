@@ -1,0 +1,59 @@
+Id,Label,node_type,community,mention_count,weighted_degree,dominant_polarity,avg_polarity_score,period
+Jerawatan / Breakout,Jerawatan / Breakout,feature,0,1411,3279,Positif,0.4748,G_ALL
+Kusam / Oksidasi,Kusam / Oksidasi,feature,3,792,1879,Positif,0.4621,G_ALL
+Higienis,Higienis,feature,2,76,156,Positif,0.7368,G_ALL
+Tipe UV Filter,Tipe UV Filter,feature,0,1163,2703,Netral,0.4265,G_ALL
+Harga Mahal / Overpriced,Harga Mahal / Overpriced,feature,2,269,393,Negatif,-0.3717,G_ALL
+Luntur / Meleleh,Luntur / Meleleh,feature,2,167,341,Positif,0.2754,G_ALL
+Sweatproof / Tahan Keringat,Sweatproof / Tahan Keringat,feature,2,424,871,Positif,0.6745,G_ALL
+Bruntusan / Fungal Acne,Bruntusan / Fungal Acne,feature,0,168,370,Positif,0.1667,G_ALL
+Melembapkan / Hydrating,Melembapkan / Hydrating,feature,0,1194,2915,Positif,0.6801,G_ALL
+Nyaman di Kulit,Nyaman di Kulit,feature,1,506,1320,Positif,0.8676,G_ALL
+Cepat Habis / Boros,Cepat Habis / Boros,feature,2,110,226,Positif,0.4273,G_ALL
+Kulit Kering Ketarik / Mengelupas,Kulit Kering Ketarik / Mengelupas,feature,0,579,1270,Positif,0.4715,G_ALL
+SPF & PA Rating,SPF & PA Rating,feature,0,1863,5374,Positif,0.5894,G_ALL
+Komedo / Pore Clogging,Komedo / Pore Clogging,feature,1,312,753,Positif,0.359,G_ALL
+Sensasi Panas / Sunburn,Sensasi Panas / Sunburn,feature,2,161,323,Positif,0.4596,G_ALL
+Waterproof / Tahan Air,Waterproof / Tahan Air,feature,2,237,517,Positif,0.6245,G_ALL
+Harga Murah / Terjangkau,Harga Murah / Terjangkau,feature,2,1218,2091,Positif,0.7956,G_ALL
+Kemasan Spray / Mist,Kemasan Spray / Mist,feature,2,206,494,Netral,0.3738,G_ALL
+Dewy / Glowing Finish,Dewy / Glowing Finish,feature,3,990,2287,Positif,0.8626,G_ALL
+Reapply Friendly,Reapply Friendly,feature,2,225,419,Positif,0.5156,G_ALL
+Mudah Diblend / Diratakan,Mudah Diblend / Diratakan,feature,1,435,1191,Positif,0.9034,G_ALL
+No White Cast,No White Cast,feature,1,1252,3596,Positif,0.9265,G_ALL
+Ringan / Lightweight,Ringan / Lightweight,feature,1,2385,6330,Positif,0.9249,G_ALL
+Tone-Up Effect,Tone-Up Effect,feature,3,1481,3321,Positif,0.7103,G_ALL
+Isi Hemat / Awet & Ukuran Besar,Isi Hemat / Awet & Ukuran Besar,feature,0,404,1107,Positif,0.6559,G_ALL
+Tinted / Coverage,Tinted / Coverage,feature,3,1217,2202,Positif,0.4897,G_ALL
+Berminyak / Greasy,Berminyak / Greasy,feature,1,1034,2514,Positif,0.5184,G_ALL
+Perih di Mata / Eye Stinging,Perih di Mata / Eye Stinging,feature,1,207,472,Positif,0.5942,G_ALL
+White Cast,White Cast,feature,1,891,1889,Positif,0.5567,G_ALL
+Tidak Lengket,Tidak Lengket,feature,1,460,1415,Positif,0.9391,G_ALL
+Matte Finish / Oil Control,Matte Finish / Oil Control,feature,3,744,1896,Positif,0.7487,G_ALL
+Lama Meresap,Lama Meresap,feature,2,19,36,Negatif,-0.0526,G_ALL
+Kemasan Stick / Roll On,Kemasan Stick / Roll On,feature,2,111,227,Netral,0.4955,G_ALL
+Mudah Meresap / Cepat Meresap,Mudah Meresap / Cepat Meresap,feature,1,890,2822,Positif,0.9449,G_ALL
+Active Skincare Ingredients,Active Skincare Ingredients,feature,0,1235,3328,Positif,0.5814,G_ALL
+Soothing / Calming,Soothing / Calming,feature,0,517,1585,Positif,0.766,G_ALL
+Tekstur Serum,Tekstur Serum,feature,0,645,1695,Netral,0.4171,G_ALL
+Efek Gerah / Sumuk,Efek Gerah / Sumuk,feature,1,379,998,Positif,0.6306,G_ALL
+Under-Makeup Friendly,Under-Makeup Friendly,feature,3,243,574,Positif,0.7778,G_ALL
+Kemasan Tube / Botol,Kemasan Tube / Botol,feature,2,670,1132,Positif,0.4836,G_ALL
+Travel Friendly / Praktis,Travel Friendly / Praktis,feature,2,406,774,Positif,0.6773,G_ALL
+Non-Comedogenic / Aman Pori,Non-Comedogenic / Aman Pori,feature,0,190,615,Positif,0.8105,G_ALL
+Iritasi / Kemerahan & Gatal,Iritasi / Kemerahan & Gatal,feature,0,693,1757,Positif,0.5931,G_ALL
+Tekstur Creamy / Lotion,Tekstur Creamy / Lotion,feature,0,475,1260,Netral,0.3495,G_ALL
+Kemasan Cushion / Compact,Kemasan Cushion / Compact,feature,3,232,478,Positif,0.5,G_ALL
+Tekstur Gel,Tekstur Gel,feature,0,476,1441,Positif,0.5609,G_ALL
+Pilling / Peeling,Pilling / Peeling,feature,3,149,400,Positif,0.4362,G_ALL
+Tekstur Watery / Cair,Tekstur Watery / Cair,feature,1,506,1295,Positif,0.5968,G_ALL
+Berat / Dempul,Berat / Dempul,feature,1,345,821,Positif,0.3594,G_ALL
+Kandungan Parfum / Fragrance,Kandungan Parfum / Fragrance,feature,4,152,429,Positif,0.7171,G_ALL
+Sticky / Lengket,Sticky / Lengket,feature,1,183,451,Positif,0.377,G_ALL
+Kebocoran / Kerusakan Kemasan,Kebocoran / Kerusakan Kemasan,feature,0,48,118,Negatif,-0.0208,G_ALL
+Susah Diblend / Seret,Susah Diblend / Seret,feature,1,22,51,Positif,0.1818,G_ALL
+Kemasan Pump,Kemasan Pump,feature,2,25,52,Positif,0.32,G_ALL
+Kandungan Alkohol,Kandungan Alkohol,feature,4,105,378,Positif,0.8476,G_ALL
+Negatif,Negatif,sentiment,-1,2047,2047,Negatif,,G_ALL
+Netral,Netral,sentiment,-1,7332,7332,Netral,,G_ALL
+Positif,Positif,sentiment,-1,21918,21918,Positif,,G_ALL

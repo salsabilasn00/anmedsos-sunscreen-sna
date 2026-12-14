@@ -1,0 +1,1125 @@
+Source,Target,Type,Weight,distance,period
+Higienis,Harga Mahal / Overpriced,Undirected,1,1.0,G_POSITIF
+Higienis,Tipe UV Filter,Undirected,1,1.0,G_POSITIF
+Higienis,Luntur / Meleleh,Undirected,1,1.0,G_POSITIF
+Higienis,Ringan / Lightweight,Undirected,4,0.25,G_POSITIF
+Higienis,SPF & PA Rating,Undirected,7,0.142857,G_POSITIF
+Higienis,Sweatproof / Tahan Keringat,Undirected,1,1.0,G_POSITIF
+Higienis,Waterproof / Tahan Air,Undirected,1,1.0,G_POSITIF
+Higienis,Jerawatan / Breakout,Undirected,6,0.166667,G_POSITIF
+Higienis,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Higienis,Kemasan Stick / Roll On,Undirected,4,0.25,G_POSITIF
+Higienis,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+Higienis,Tone-Up Effect,Undirected,5,0.2,G_POSITIF
+Higienis,Tinted / Coverage,Undirected,2,0.5,G_POSITIF
+Higienis,Kemasan Spray / Mist,Undirected,3,0.333333,G_POSITIF
+Higienis,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Higienis,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Higienis,Kemasan Tube / Botol,Undirected,1,1.0,G_POSITIF
+Higienis,Nyaman di Kulit,Undirected,1,1.0,G_POSITIF
+Higienis,Berminyak / Greasy,Undirected,6,0.166667,G_POSITIF
+Higienis,White Cast,Undirected,2,0.5,G_POSITIF
+Higienis,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_POSITIF
+Higienis,Matte Finish / Oil Control,Undirected,1,1.0,G_POSITIF
+Higienis,Efek Gerah / Sumuk,Undirected,2,0.5,G_POSITIF
+Higienis,Kusam / Oksidasi,Undirected,3,0.333333,G_POSITIF
+Higienis,Dewy / Glowing Finish,Undirected,3,0.333333,G_POSITIF
+Higienis,Harga Murah / Terjangkau,Undirected,1,1.0,G_POSITIF
+Higienis,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_POSITIF
+Higienis,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Higienis,Mudah Diblend / Diratakan,Undirected,1,1.0,G_POSITIF
+Higienis,Reapply Friendly,Undirected,1,1.0,G_POSITIF
+Higienis,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Tipe UV Filter,Harga Mahal / Overpriced,Undirected,3,0.333333,G_POSITIF
+Tipe UV Filter,Kusam / Oksidasi,Undirected,15,0.066667,G_POSITIF
+Tipe UV Filter,SPF & PA Rating,Undirected,161,0.006211,G_POSITIF
+Tipe UV Filter,Tone-Up Effect,Undirected,57,0.017544,G_POSITIF
+Tipe UV Filter,Harga Murah / Terjangkau,Undirected,23,0.043478,G_POSITIF
+Tipe UV Filter,Isi Hemat / Awet & Ukuran Besar,Undirected,19,0.052632,G_POSITIF
+Tipe UV Filter,White Cast,Undirected,16,0.0625,G_POSITIF
+Tipe UV Filter,Melembapkan / Hydrating,Undirected,25,0.04,G_POSITIF
+Tipe UV Filter,Nyaman di Kulit,Undirected,18,0.055556,G_POSITIF
+Tipe UV Filter,Ringan / Lightweight,Undirected,78,0.012821,G_POSITIF
+Tipe UV Filter,Under-Makeup Friendly,Undirected,3,0.333333,G_POSITIF
+Tipe UV Filter,Tinted / Coverage,Undirected,28,0.035714,G_POSITIF
+Tipe UV Filter,No White Cast,Undirected,100,0.01,G_POSITIF
+Tipe UV Filter,Non-Comedogenic / Aman Pori,Undirected,23,0.043478,G_POSITIF
+Tipe UV Filter,Berat / Dempul,Undirected,9,0.111111,G_POSITIF
+Tipe UV Filter,Jerawatan / Breakout,Undirected,48,0.020833,G_POSITIF
+Tipe UV Filter,Matte Finish / Oil Control,Undirected,25,0.04,G_POSITIF
+Tipe UV Filter,Mudah Meresap / Cepat Meresap,Undirected,71,0.014085,G_POSITIF
+Tipe UV Filter,Soothing / Calming,Undirected,33,0.030303,G_POSITIF
+Tipe UV Filter,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Tipe UV Filter,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+Tipe UV Filter,Kemasan Tube / Botol,Undirected,4,0.25,G_POSITIF
+Tipe UV Filter,Iritasi / Kemerahan & Gatal,Undirected,66,0.015152,G_POSITIF
+Tipe UV Filter,Active Skincare Ingredients,Undirected,47,0.021277,G_POSITIF
+Tipe UV Filter,Efek Gerah / Sumuk,Undirected,6,0.166667,G_POSITIF
+Tipe UV Filter,Dewy / Glowing Finish,Undirected,26,0.038462,G_POSITIF
+Tipe UV Filter,Kandungan Alkohol,Undirected,12,0.083333,G_POSITIF
+Tipe UV Filter,Kandungan Parfum / Fragrance,Undirected,15,0.066667,G_POSITIF
+Tipe UV Filter,Berminyak / Greasy,Undirected,21,0.047619,G_POSITIF
+Tipe UV Filter,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Tipe UV Filter,Sweatproof / Tahan Keringat,Undirected,11,0.090909,G_POSITIF
+Tipe UV Filter,Waterproof / Tahan Air,Undirected,21,0.047619,G_POSITIF
+Tipe UV Filter,Tekstur Gel,Undirected,35,0.028571,G_POSITIF
+Tipe UV Filter,Kulit Kering Ketarik / Mengelupas,Undirected,12,0.083333,G_POSITIF
+Tipe UV Filter,Mudah Diblend / Diratakan,Undirected,13,0.076923,G_POSITIF
+Tipe UV Filter,Tekstur Serum,Undirected,17,0.058824,G_POSITIF
+Tipe UV Filter,Perih di Mata / Eye Stinging,Undirected,5,0.2,G_POSITIF
+Tipe UV Filter,Komedo / Pore Clogging,Undirected,4,0.25,G_POSITIF
+Tipe UV Filter,Tekstur Creamy / Lotion,Undirected,10,0.1,G_POSITIF
+Tipe UV Filter,Tekstur Watery / Cair,Undirected,14,0.071429,G_POSITIF
+Tipe UV Filter,Sensasi Panas / Sunburn,Undirected,1,1.0,G_POSITIF
+Tipe UV Filter,Tidak Lengket,Undirected,11,0.090909,G_POSITIF
+Tipe UV Filter,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Tipe UV Filter,Luntur / Meleleh,Undirected,4,0.25,G_POSITIF
+Tipe UV Filter,Kemasan Spray / Mist,Undirected,4,0.25,G_POSITIF
+Tipe UV Filter,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Tipe UV Filter,Travel Friendly / Praktis,Undirected,3,0.333333,G_POSITIF
+Tipe UV Filter,Reapply Friendly,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Kemasan Tube / Botol,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Harga Murah / Terjangkau,Undirected,13,0.076923,G_POSITIF
+Harga Mahal / Overpriced,Nyaman di Kulit,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Kusam / Oksidasi,Undirected,3,0.333333,G_POSITIF
+Harga Mahal / Overpriced,Tone-Up Effect,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Mudah Diblend / Diratakan,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Under-Makeup Friendly,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Efek Gerah / Sumuk,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,No White Cast,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,Ringan / Lightweight,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,SPF & PA Rating,Undirected,5,0.2,G_POSITIF
+Harga Mahal / Overpriced,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_POSITIF
+Harga Mahal / Overpriced,Travel Friendly / Praktis,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,Active Skincare Ingredients,Undirected,5,0.2,G_POSITIF
+Harga Mahal / Overpriced,Berminyak / Greasy,Undirected,2,0.5,G_POSITIF
+Harga Mahal / Overpriced,Reapply Friendly,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Dewy / Glowing Finish,Undirected,4,0.25,G_POSITIF
+Harga Mahal / Overpriced,Sweatproof / Tahan Keringat,Undirected,1,1.0,G_POSITIF
+Harga Mahal / Overpriced,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Dewy / Glowing Finish,Undirected,18,0.055556,G_POSITIF
+Nyaman di Kulit,No White Cast,Undirected,46,0.021739,G_POSITIF
+Nyaman di Kulit,Perih di Mata / Eye Stinging,Undirected,6,0.166667,G_POSITIF
+Nyaman di Kulit,SPF & PA Rating,Undirected,55,0.018182,G_POSITIF
+Nyaman di Kulit,Berminyak / Greasy,Undirected,31,0.032258,G_POSITIF
+Nyaman di Kulit,Ringan / Lightweight,Undirected,130,0.007692,G_POSITIF
+Nyaman di Kulit,Tidak Lengket,Undirected,28,0.035714,G_POSITIF
+Nyaman di Kulit,Tone-Up Effect,Undirected,16,0.0625,G_POSITIF
+Nyaman di Kulit,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_POSITIF
+Nyaman di Kulit,Melembapkan / Hydrating,Undirected,33,0.030303,G_POSITIF
+Nyaman di Kulit,Under-Makeup Friendly,Undirected,4,0.25,G_POSITIF
+Nyaman di Kulit,Berat / Dempul,Undirected,20,0.05,G_POSITIF
+Nyaman di Kulit,Kusam / Oksidasi,Undirected,21,0.047619,G_POSITIF
+Nyaman di Kulit,Tinted / Coverage,Undirected,7,0.142857,G_POSITIF
+Nyaman di Kulit,Mudah Diblend / Diratakan,Undirected,16,0.0625,G_POSITIF
+Nyaman di Kulit,Travel Friendly / Praktis,Undirected,6,0.166667,G_POSITIF
+Nyaman di Kulit,Jerawatan / Breakout,Undirected,41,0.02439,G_POSITIF
+Nyaman di Kulit,Active Skincare Ingredients,Undirected,23,0.043478,G_POSITIF
+Nyaman di Kulit,Harga Murah / Terjangkau,Undirected,18,0.055556,G_POSITIF
+Nyaman di Kulit,Reapply Friendly,Undirected,8,0.125,G_POSITIF
+Nyaman di Kulit,Sweatproof / Tahan Keringat,Undirected,26,0.038462,G_POSITIF
+Nyaman di Kulit,Tekstur Watery / Cair,Undirected,12,0.083333,G_POSITIF
+Nyaman di Kulit,Iritasi / Kemerahan & Gatal,Undirected,12,0.083333,G_POSITIF
+Nyaman di Kulit,Soothing / Calming,Undirected,14,0.071429,G_POSITIF
+Nyaman di Kulit,White Cast,Undirected,21,0.047619,G_POSITIF
+Nyaman di Kulit,Efek Gerah / Sumuk,Undirected,12,0.083333,G_POSITIF
+Nyaman di Kulit,Tekstur Serum,Undirected,8,0.125,G_POSITIF
+Nyaman di Kulit,Matte Finish / Oil Control,Undirected,12,0.083333,G_POSITIF
+Nyaman di Kulit,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Nyaman di Kulit,Komedo / Pore Clogging,Undirected,10,0.1,G_POSITIF
+Nyaman di Kulit,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Mudah Meresap / Cepat Meresap,Undirected,27,0.037037,G_POSITIF
+Nyaman di Kulit,Cepat Habis / Boros,Undirected,3,0.333333,G_POSITIF
+Nyaman di Kulit,Kulit Kering Ketarik / Mengelupas,Undirected,11,0.090909,G_POSITIF
+Nyaman di Kulit,Sticky / Lengket,Undirected,6,0.166667,G_POSITIF
+Nyaman di Kulit,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Kemasan Tube / Botol,Undirected,7,0.142857,G_POSITIF
+Nyaman di Kulit,Kemasan Spray / Mist,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Luntur / Meleleh,Undirected,7,0.142857,G_POSITIF
+Nyaman di Kulit,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Nyaman di Kulit,Non-Comedogenic / Aman Pori,Undirected,9,0.111111,G_POSITIF
+Nyaman di Kulit,Tekstur Creamy / Lotion,Undirected,7,0.142857,G_POSITIF
+Nyaman di Kulit,Sensasi Panas / Sunburn,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Waterproof / Tahan Air,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Tekstur Gel,Undirected,5,0.2,G_POSITIF
+Nyaman di Kulit,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Nyaman di Kulit,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Sweatproof / Tahan Keringat,Dewy / Glowing Finish,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Kusam / Oksidasi,Undirected,21,0.047619,G_POSITIF
+Sweatproof / Tahan Keringat,Kemasan Spray / Mist,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Reapply Friendly,Undirected,5,0.2,G_POSITIF
+Sweatproof / Tahan Keringat,Kemasan Stick / Roll On,Undirected,4,0.25,G_POSITIF
+Sweatproof / Tahan Keringat,Matte Finish / Oil Control,Undirected,10,0.1,G_POSITIF
+Sweatproof / Tahan Keringat,Tidak Lengket,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Luntur / Meleleh,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Ringan / Lightweight,Undirected,28,0.035714,G_POSITIF
+Sweatproof / Tahan Keringat,SPF & PA Rating,Undirected,36,0.027778,G_POSITIF
+Sweatproof / Tahan Keringat,Waterproof / Tahan Air,Undirected,27,0.037037,G_POSITIF
+Sweatproof / Tahan Keringat,Harga Murah / Terjangkau,Undirected,7,0.142857,G_POSITIF
+Sweatproof / Tahan Keringat,Perih di Mata / Eye Stinging,Undirected,10,0.1,G_POSITIF
+Sweatproof / Tahan Keringat,Tinted / Coverage,Undirected,5,0.2,G_POSITIF
+Sweatproof / Tahan Keringat,Tone-Up Effect,Undirected,12,0.083333,G_POSITIF
+Sweatproof / Tahan Keringat,Tekstur Watery / Cair,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,White Cast,Undirected,17,0.058824,G_POSITIF
+Sweatproof / Tahan Keringat,No White Cast,Undirected,21,0.047619,G_POSITIF
+Sweatproof / Tahan Keringat,Berminyak / Greasy,Undirected,7,0.142857,G_POSITIF
+Sweatproof / Tahan Keringat,Jerawatan / Breakout,Undirected,12,0.083333,G_POSITIF
+Sweatproof / Tahan Keringat,Sensasi Panas / Sunburn,Undirected,8,0.125,G_POSITIF
+Sweatproof / Tahan Keringat,Sticky / Lengket,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Melembapkan / Hydrating,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Pilling / Peeling,Undirected,5,0.2,G_POSITIF
+Sweatproof / Tahan Keringat,Efek Gerah / Sumuk,Undirected,3,0.333333,G_POSITIF
+Sweatproof / Tahan Keringat,Active Skincare Ingredients,Undirected,5,0.2,G_POSITIF
+Sweatproof / Tahan Keringat,Kemasan Tube / Botol,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Mudah Meresap / Cepat Meresap,Undirected,16,0.0625,G_POSITIF
+Sweatproof / Tahan Keringat,Tekstur Serum,Undirected,1,1.0,G_POSITIF
+Sweatproof / Tahan Keringat,Under-Makeup Friendly,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Non-Comedogenic / Aman Pori,Undirected,9,0.111111,G_POSITIF
+Sweatproof / Tahan Keringat,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Sweatproof / Tahan Keringat,Mudah Diblend / Diratakan,Undirected,9,0.111111,G_POSITIF
+Sweatproof / Tahan Keringat,Travel Friendly / Praktis,Undirected,6,0.166667,G_POSITIF
+Sweatproof / Tahan Keringat,Iritasi / Kemerahan & Gatal,Undirected,4,0.25,G_POSITIF
+Sweatproof / Tahan Keringat,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Sweatproof / Tahan Keringat,Komedo / Pore Clogging,Undirected,4,0.25,G_POSITIF
+Sweatproof / Tahan Keringat,Susah Diblend / Seret,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Soothing / Calming,Undirected,4,0.25,G_POSITIF
+Sweatproof / Tahan Keringat,Kulit Kering Ketarik / Mengelupas,Undirected,2,0.5,G_POSITIF
+Sweatproof / Tahan Keringat,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Sweatproof / Tahan Keringat,Tekstur Creamy / Lotion,Undirected,1,1.0,G_POSITIF
+Dewy / Glowing Finish,Kusam / Oksidasi,Undirected,43,0.023256,G_POSITIF
+Dewy / Glowing Finish,No White Cast,Undirected,63,0.015873,G_POSITIF
+Dewy / Glowing Finish,Perih di Mata / Eye Stinging,Undirected,10,0.1,G_POSITIF
+Dewy / Glowing Finish,SPF & PA Rating,Undirected,89,0.011236,G_POSITIF
+Dewy / Glowing Finish,Harga Murah / Terjangkau,Undirected,22,0.045455,G_POSITIF
+Dewy / Glowing Finish,Melembapkan / Hydrating,Undirected,84,0.011905,G_POSITIF
+Dewy / Glowing Finish,Tone-Up Effect,Undirected,119,0.008403,G_POSITIF
+Dewy / Glowing Finish,Berminyak / Greasy,Undirected,42,0.02381,G_POSITIF
+Dewy / Glowing Finish,Ringan / Lightweight,Undirected,92,0.01087,G_POSITIF
+Dewy / Glowing Finish,Tidak Lengket,Undirected,21,0.047619,G_POSITIF
+Dewy / Glowing Finish,Kemasan Tube / Botol,Undirected,11,0.090909,G_POSITIF
+Dewy / Glowing Finish,Mudah Diblend / Diratakan,Undirected,20,0.05,G_POSITIF
+Dewy / Glowing Finish,Travel Friendly / Praktis,Undirected,7,0.142857,G_POSITIF
+Dewy / Glowing Finish,Active Skincare Ingredients,Undirected,63,0.015873,G_POSITIF
+Dewy / Glowing Finish,Kulit Kering Ketarik / Mengelupas,Undirected,19,0.052632,G_POSITIF
+Dewy / Glowing Finish,Tinted / Coverage,Undirected,58,0.017241,G_POSITIF
+Dewy / Glowing Finish,Isi Hemat / Awet & Ukuran Besar,Undirected,22,0.045455,G_POSITIF
+Dewy / Glowing Finish,Mudah Meresap / Cepat Meresap,Undirected,53,0.018868,G_POSITIF
+Dewy / Glowing Finish,Matte Finish / Oil Control,Undirected,36,0.027778,G_POSITIF
+Dewy / Glowing Finish,Komedo / Pore Clogging,Undirected,7,0.142857,G_POSITIF
+Dewy / Glowing Finish,Berat / Dempul,Undirected,9,0.111111,G_POSITIF
+Dewy / Glowing Finish,Tekstur Watery / Cair,Undirected,5,0.2,G_POSITIF
+Dewy / Glowing Finish,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Dewy / Glowing Finish,Iritasi / Kemerahan & Gatal,Undirected,21,0.047619,G_POSITIF
+Dewy / Glowing Finish,Kandungan Alkohol,Undirected,9,0.111111,G_POSITIF
+Dewy / Glowing Finish,Kandungan Parfum / Fragrance,Undirected,9,0.111111,G_POSITIF
+Dewy / Glowing Finish,Non-Comedogenic / Aman Pori,Undirected,9,0.111111,G_POSITIF
+Dewy / Glowing Finish,Efek Gerah / Sumuk,Undirected,10,0.1,G_POSITIF
+Dewy / Glowing Finish,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Dewy / Glowing Finish,Kemasan Cushion / Compact,Undirected,9,0.111111,G_POSITIF
+Dewy / Glowing Finish,White Cast,Undirected,23,0.043478,G_POSITIF
+Dewy / Glowing Finish,Under-Makeup Friendly,Undirected,12,0.083333,G_POSITIF
+Dewy / Glowing Finish,Tekstur Creamy / Lotion,Undirected,13,0.076923,G_POSITIF
+Dewy / Glowing Finish,Pilling / Peeling,Undirected,4,0.25,G_POSITIF
+Dewy / Glowing Finish,Tekstur Serum,Undirected,28,0.035714,G_POSITIF
+Dewy / Glowing Finish,Kemasan Spray / Mist,Undirected,4,0.25,G_POSITIF
+Dewy / Glowing Finish,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Dewy / Glowing Finish,Reapply Friendly,Undirected,1,1.0,G_POSITIF
+Dewy / Glowing Finish,Jerawatan / Breakout,Undirected,30,0.033333,G_POSITIF
+Dewy / Glowing Finish,Soothing / Calming,Undirected,15,0.066667,G_POSITIF
+Dewy / Glowing Finish,Sensasi Panas / Sunburn,Undirected,4,0.25,G_POSITIF
+Dewy / Glowing Finish,Waterproof / Tahan Air,Undirected,8,0.125,G_POSITIF
+Dewy / Glowing Finish,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Dewy / Glowing Finish,Tekstur Gel,Undirected,4,0.25,G_POSITIF
+Dewy / Glowing Finish,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Kusam / Oksidasi,Jerawatan / Breakout,Undirected,50,0.02,G_POSITIF
+Kusam / Oksidasi,Ringan / Lightweight,Undirected,73,0.013699,G_POSITIF
+Kusam / Oksidasi,Tinted / Coverage,Undirected,25,0.04,G_POSITIF
+Kusam / Oksidasi,SPF & PA Rating,Undirected,52,0.019231,G_POSITIF
+Kusam / Oksidasi,Tone-Up Effect,Undirected,71,0.014085,G_POSITIF
+Kusam / Oksidasi,Harga Murah / Terjangkau,Undirected,12,0.083333,G_POSITIF
+Kusam / Oksidasi,Melembapkan / Hydrating,Undirected,38,0.026316,G_POSITIF
+Kusam / Oksidasi,Active Skincare Ingredients,Undirected,47,0.021277,G_POSITIF
+Kusam / Oksidasi,Sensasi Panas / Sunburn,Undirected,9,0.111111,G_POSITIF
+Kusam / Oksidasi,Berat / Dempul,Undirected,8,0.125,G_POSITIF
+Kusam / Oksidasi,Kemasan Tube / Botol,Undirected,6,0.166667,G_POSITIF
+Kusam / Oksidasi,Mudah Diblend / Diratakan,Undirected,18,0.055556,G_POSITIF
+Kusam / Oksidasi,Isi Hemat / Awet & Ukuran Besar,Undirected,5,0.2,G_POSITIF
+Kusam / Oksidasi,Matte Finish / Oil Control,Undirected,33,0.030303,G_POSITIF
+Kusam / Oksidasi,Mudah Meresap / Cepat Meresap,Undirected,28,0.035714,G_POSITIF
+Kusam / Oksidasi,Tidak Lengket,Undirected,17,0.058824,G_POSITIF
+Kusam / Oksidasi,Berminyak / Greasy,Undirected,44,0.022727,G_POSITIF
+Kusam / Oksidasi,No White Cast,Undirected,42,0.02381,G_POSITIF
+Kusam / Oksidasi,Soothing / Calming,Undirected,11,0.090909,G_POSITIF
+Kusam / Oksidasi,Tekstur Watery / Cair,Undirected,5,0.2,G_POSITIF
+Kusam / Oksidasi,White Cast,Undirected,28,0.035714,G_POSITIF
+Kusam / Oksidasi,Tekstur Creamy / Lotion,Undirected,8,0.125,G_POSITIF
+Kusam / Oksidasi,Efek Gerah / Sumuk,Undirected,25,0.04,G_POSITIF
+Kusam / Oksidasi,Komedo / Pore Clogging,Undirected,13,0.076923,G_POSITIF
+Kusam / Oksidasi,Tekstur Gel,Undirected,8,0.125,G_POSITIF
+Kusam / Oksidasi,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Kusam / Oksidasi,Kulit Kering Ketarik / Mengelupas,Undirected,15,0.066667,G_POSITIF
+Kusam / Oksidasi,Luntur / Meleleh,Undirected,7,0.142857,G_POSITIF
+Kusam / Oksidasi,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Kusam / Oksidasi,Pilling / Peeling,Undirected,5,0.2,G_POSITIF
+Kusam / Oksidasi,Non-Comedogenic / Aman Pori,Undirected,12,0.083333,G_POSITIF
+Kusam / Oksidasi,Bruntusan / Fungal Acne,Undirected,10,0.1,G_POSITIF
+Kusam / Oksidasi,Iritasi / Kemerahan & Gatal,Undirected,11,0.090909,G_POSITIF
+Kusam / Oksidasi,Perih di Mata / Eye Stinging,Undirected,7,0.142857,G_POSITIF
+Kusam / Oksidasi,Waterproof / Tahan Air,Undirected,3,0.333333,G_POSITIF
+Kusam / Oksidasi,Tekstur Serum,Undirected,12,0.083333,G_POSITIF
+Kusam / Oksidasi,Kandungan Alkohol,Undirected,6,0.166667,G_POSITIF
+Kusam / Oksidasi,Kemasan Cushion / Compact,Undirected,2,0.5,G_POSITIF
+Kusam / Oksidasi,Reapply Friendly,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Mudah Diblend / Diratakan,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,No White Cast,Undirected,8,0.125,G_POSITIF
+Reapply Friendly,Ringan / Lightweight,Undirected,9,0.111111,G_POSITIF
+Reapply Friendly,Tone-Up Effect,Undirected,6,0.166667,G_POSITIF
+Reapply Friendly,Kemasan Spray / Mist,Undirected,17,0.058824,G_POSITIF
+Reapply Friendly,Berminyak / Greasy,Undirected,5,0.2,G_POSITIF
+Reapply Friendly,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Jerawatan / Breakout,Undirected,4,0.25,G_POSITIF
+Reapply Friendly,Travel Friendly / Praktis,Undirected,10,0.1,G_POSITIF
+Reapply Friendly,Soothing / Calming,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,White Cast,Undirected,8,0.125,G_POSITIF
+Reapply Friendly,Sensasi Panas / Sunburn,Undirected,9,0.111111,G_POSITIF
+Reapply Friendly,Waterproof / Tahan Air,Undirected,4,0.25,G_POSITIF
+Reapply Friendly,Tekstur Watery / Cair,Undirected,2,0.5,G_POSITIF
+Reapply Friendly,SPF & PA Rating,Undirected,11,0.090909,G_POSITIF
+Reapply Friendly,Kemasan Tube / Botol,Undirected,2,0.5,G_POSITIF
+Reapply Friendly,Luntur / Meleleh,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Kemasan Cushion / Compact,Undirected,4,0.25,G_POSITIF
+Reapply Friendly,Active Skincare Ingredients,Undirected,2,0.5,G_POSITIF
+Reapply Friendly,Melembapkan / Hydrating,Undirected,4,0.25,G_POSITIF
+Reapply Friendly,Isi Hemat / Awet & Ukuran Besar,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Tekstur Serum,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Tidak Lengket,Undirected,5,0.2,G_POSITIF
+Reapply Friendly,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+Reapply Friendly,Harga Murah / Terjangkau,Undirected,4,0.25,G_POSITIF
+Reapply Friendly,Kebocoran / Kerusakan Kemasan,Undirected,3,0.333333,G_POSITIF
+Reapply Friendly,Kemasan Pump,Undirected,2,0.5,G_POSITIF
+Reapply Friendly,Kulit Kering Ketarik / Mengelupas,Undirected,5,0.2,G_POSITIF
+Reapply Friendly,Tinted / Coverage,Undirected,3,0.333333,G_POSITIF
+Reapply Friendly,Tekstur Creamy / Lotion,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Matte Finish / Oil Control,Undirected,3,0.333333,G_POSITIF
+Reapply Friendly,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Tekstur Gel,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Reapply Friendly,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Mudah Diblend / Diratakan,No White Cast,Undirected,65,0.015385,G_POSITIF
+Mudah Diblend / Diratakan,Ringan / Lightweight,Undirected,114,0.008772,G_POSITIF
+Mudah Diblend / Diratakan,Tone-Up Effect,Undirected,27,0.037037,G_POSITIF
+Mudah Diblend / Diratakan,Tinted / Coverage,Undirected,30,0.033333,G_POSITIF
+Mudah Diblend / Diratakan,Berminyak / Greasy,Undirected,14,0.071429,G_POSITIF
+Mudah Diblend / Diratakan,Melembapkan / Hydrating,Undirected,10,0.1,G_POSITIF
+Mudah Diblend / Diratakan,Travel Friendly / Praktis,Undirected,5,0.2,G_POSITIF
+Mudah Diblend / Diratakan,Efek Gerah / Sumuk,Undirected,21,0.047619,G_POSITIF
+Mudah Diblend / Diratakan,SPF & PA Rating,Undirected,29,0.034483,G_POSITIF
+Mudah Diblend / Diratakan,Active Skincare Ingredients,Undirected,8,0.125,G_POSITIF
+Mudah Diblend / Diratakan,Matte Finish / Oil Control,Undirected,22,0.045455,G_POSITIF
+Mudah Diblend / Diratakan,Tekstur Gel,Undirected,8,0.125,G_POSITIF
+Mudah Diblend / Diratakan,Harga Murah / Terjangkau,Undirected,15,0.066667,G_POSITIF
+Mudah Diblend / Diratakan,Kulit Kering Ketarik / Mengelupas,Undirected,5,0.2,G_POSITIF
+Mudah Diblend / Diratakan,Tekstur Creamy / Lotion,Undirected,10,0.1,G_POSITIF
+Mudah Diblend / Diratakan,Tekstur Watery / Cair,Undirected,20,0.05,G_POSITIF
+Mudah Diblend / Diratakan,Tidak Lengket,Undirected,23,0.043478,G_POSITIF
+Mudah Diblend / Diratakan,Mudah Meresap / Cepat Meresap,Undirected,43,0.023256,G_POSITIF
+Mudah Diblend / Diratakan,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Mudah Diblend / Diratakan,Sticky / Lengket,Undirected,6,0.166667,G_POSITIF
+Mudah Diblend / Diratakan,Tekstur Serum,Undirected,8,0.125,G_POSITIF
+Mudah Diblend / Diratakan,White Cast,Undirected,23,0.043478,G_POSITIF
+Mudah Diblend / Diratakan,Jerawatan / Breakout,Undirected,10,0.1,G_POSITIF
+Mudah Diblend / Diratakan,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_POSITIF
+Mudah Diblend / Diratakan,Kemasan Cushion / Compact,Undirected,6,0.166667,G_POSITIF
+Mudah Diblend / Diratakan,Berat / Dempul,Undirected,18,0.055556,G_POSITIF
+Mudah Diblend / Diratakan,Soothing / Calming,Undirected,3,0.333333,G_POSITIF
+Mudah Diblend / Diratakan,Pilling / Peeling,Undirected,6,0.166667,G_POSITIF
+Mudah Diblend / Diratakan,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Mudah Diblend / Diratakan,Luntur / Meleleh,Undirected,7,0.142857,G_POSITIF
+Mudah Diblend / Diratakan,Iritasi / Kemerahan & Gatal,Undirected,13,0.076923,G_POSITIF
+Mudah Diblend / Diratakan,Kemasan Tube / Botol,Undirected,7,0.142857,G_POSITIF
+Mudah Diblend / Diratakan,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Mudah Diblend / Diratakan,Sensasi Panas / Sunburn,Undirected,3,0.333333,G_POSITIF
+Mudah Diblend / Diratakan,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_POSITIF
+Mudah Diblend / Diratakan,Perih di Mata / Eye Stinging,Undirected,13,0.076923,G_POSITIF
+Mudah Diblend / Diratakan,Komedo / Pore Clogging,Undirected,8,0.125,G_POSITIF
+Mudah Diblend / Diratakan,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Mudah Diblend / Diratakan,Waterproof / Tahan Air,Undirected,1,1.0,G_POSITIF
+No White Cast,Ringan / Lightweight,Undirected,378,0.002646,G_POSITIF
+No White Cast,Tone-Up Effect,Undirected,90,0.011111,G_POSITIF
+No White Cast,Perih di Mata / Eye Stinging,Undirected,27,0.037037,G_POSITIF
+No White Cast,SPF & PA Rating,Undirected,191,0.005236,G_POSITIF
+No White Cast,Efek Gerah / Sumuk,Undirected,48,0.020833,G_POSITIF
+No White Cast,Under-Makeup Friendly,Undirected,16,0.0625,G_POSITIF
+No White Cast,Tinted / Coverage,Undirected,10,0.1,G_POSITIF
+No White Cast,Berminyak / Greasy,Undirected,66,0.015152,G_POSITIF
+No White Cast,Tidak Lengket,Undirected,89,0.011236,G_POSITIF
+No White Cast,Active Skincare Ingredients,Undirected,70,0.014286,G_POSITIF
+No White Cast,Harga Murah / Terjangkau,Undirected,38,0.026316,G_POSITIF
+No White Cast,Jerawatan / Breakout,Undirected,56,0.017857,G_POSITIF
+No White Cast,White Cast,Undirected,29,0.034483,G_POSITIF
+No White Cast,Tekstur Watery / Cair,Undirected,39,0.025641,G_POSITIF
+No White Cast,Melembapkan / Hydrating,Undirected,73,0.013699,G_POSITIF
+No White Cast,Mudah Meresap / Cepat Meresap,Undirected,188,0.005319,G_POSITIF
+No White Cast,Soothing / Calming,Undirected,33,0.030303,G_POSITIF
+No White Cast,Kulit Kering Ketarik / Mengelupas,Undirected,12,0.083333,G_POSITIF
+No White Cast,Non-Comedogenic / Aman Pori,Undirected,30,0.033333,G_POSITIF
+No White Cast,Iritasi / Kemerahan & Gatal,Undirected,49,0.020408,G_POSITIF
+No White Cast,Berat / Dempul,Undirected,7,0.142857,G_POSITIF
+No White Cast,Matte Finish / Oil Control,Undirected,72,0.013889,G_POSITIF
+No White Cast,Komedo / Pore Clogging,Undirected,15,0.066667,G_POSITIF
+No White Cast,Tekstur Creamy / Lotion,Undirected,18,0.055556,G_POSITIF
+No White Cast,Kandungan Alkohol,Undirected,20,0.05,G_POSITIF
+No White Cast,Kandungan Parfum / Fragrance,Undirected,18,0.055556,G_POSITIF
+No White Cast,Pilling / Peeling,Undirected,17,0.058824,G_POSITIF
+No White Cast,Kemasan Tube / Botol,Undirected,12,0.083333,G_POSITIF
+No White Cast,Isi Hemat / Awet & Ukuran Besar,Undirected,23,0.043478,G_POSITIF
+No White Cast,Tekstur Gel,Undirected,30,0.033333,G_POSITIF
+No White Cast,Bruntusan / Fungal Acne,Undirected,8,0.125,G_POSITIF
+No White Cast,Luntur / Meleleh,Undirected,10,0.1,G_POSITIF
+No White Cast,Kemasan Pump,Undirected,2,0.5,G_POSITIF
+No White Cast,Travel Friendly / Praktis,Undirected,10,0.1,G_POSITIF
+No White Cast,Sticky / Lengket,Undirected,15,0.066667,G_POSITIF
+No White Cast,Tekstur Serum,Undirected,26,0.038462,G_POSITIF
+No White Cast,Cepat Habis / Boros,Undirected,6,0.166667,G_POSITIF
+No White Cast,Sensasi Panas / Sunburn,Undirected,3,0.333333,G_POSITIF
+No White Cast,Waterproof / Tahan Air,Undirected,15,0.066667,G_POSITIF
+No White Cast,Kemasan Spray / Mist,Undirected,4,0.25,G_POSITIF
+No White Cast,Kemasan Stick / Roll On,Undirected,3,0.333333,G_POSITIF
+No White Cast,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Ringan / Lightweight,Tone-Up Effect,Undirected,105,0.009524,G_POSITIF
+Ringan / Lightweight,Jerawatan / Breakout,Undirected,151,0.006623,G_POSITIF
+Ringan / Lightweight,Tinted / Coverage,Undirected,76,0.013158,G_POSITIF
+Ringan / Lightweight,Matte Finish / Oil Control,Undirected,118,0.008475,G_POSITIF
+Ringan / Lightweight,SPF & PA Rating,Undirected,279,0.003584,G_POSITIF
+Ringan / Lightweight,Tidak Lengket,Undirected,168,0.005952,G_POSITIF
+Ringan / Lightweight,Sensasi Panas / Sunburn,Undirected,10,0.1,G_POSITIF
+Ringan / Lightweight,Luntur / Meleleh,Undirected,11,0.090909,G_POSITIF
+Ringan / Lightweight,Waterproof / Tahan Air,Undirected,15,0.066667,G_POSITIF
+Ringan / Lightweight,Under-Makeup Friendly,Undirected,30,0.033333,G_POSITIF
+Ringan / Lightweight,Melembapkan / Hydrating,Undirected,140,0.007143,G_POSITIF
+Ringan / Lightweight,Non-Comedogenic / Aman Pori,Undirected,25,0.04,G_POSITIF
+Ringan / Lightweight,Berminyak / Greasy,Undirected,185,0.005405,G_POSITIF
+Ringan / Lightweight,Active Skincare Ingredients,Undirected,117,0.008547,G_POSITIF
+Ringan / Lightweight,Harga Murah / Terjangkau,Undirected,80,0.0125,G_POSITIF
+Ringan / Lightweight,White Cast,Undirected,137,0.007299,G_POSITIF
+Ringan / Lightweight,Isi Hemat / Awet & Ukuran Besar,Undirected,29,0.034483,G_POSITIF
+Ringan / Lightweight,Iritasi / Kemerahan & Gatal,Undirected,61,0.016393,G_POSITIF
+Ringan / Lightweight,Kandungan Parfum / Fragrance,Undirected,17,0.058824,G_POSITIF
+Ringan / Lightweight,Travel Friendly / Praktis,Undirected,27,0.037037,G_POSITIF
+Ringan / Lightweight,Efek Gerah / Sumuk,Undirected,107,0.009346,G_POSITIF
+Ringan / Lightweight,Mudah Meresap / Cepat Meresap,Undirected,298,0.003356,G_POSITIF
+Ringan / Lightweight,Soothing / Calming,Undirected,83,0.012048,G_POSITIF
+Ringan / Lightweight,Tekstur Gel,Undirected,90,0.011111,G_POSITIF
+Ringan / Lightweight,Sticky / Lengket,Undirected,39,0.025641,G_POSITIF
+Ringan / Lightweight,Berat / Dempul,Undirected,53,0.018868,G_POSITIF
+Ringan / Lightweight,Tekstur Watery / Cair,Undirected,90,0.011111,G_POSITIF
+Ringan / Lightweight,Komedo / Pore Clogging,Undirected,52,0.019231,G_POSITIF
+Ringan / Lightweight,Tekstur Serum,Undirected,59,0.016949,G_POSITIF
+Ringan / Lightweight,Bruntusan / Fungal Acne,Undirected,12,0.083333,G_POSITIF
+Ringan / Lightweight,Cepat Habis / Boros,Undirected,11,0.090909,G_POSITIF
+Ringan / Lightweight,Perih di Mata / Eye Stinging,Undirected,28,0.035714,G_POSITIF
+Ringan / Lightweight,Kulit Kering Ketarik / Mengelupas,Undirected,12,0.083333,G_POSITIF
+Ringan / Lightweight,Kemasan Cushion / Compact,Undirected,10,0.1,G_POSITIF
+Ringan / Lightweight,Pilling / Peeling,Undirected,20,0.05,G_POSITIF
+Ringan / Lightweight,Kemasan Tube / Botol,Undirected,19,0.052632,G_POSITIF
+Ringan / Lightweight,Kemasan Spray / Mist,Undirected,9,0.111111,G_POSITIF
+Ringan / Lightweight,Tekstur Creamy / Lotion,Undirected,31,0.032258,G_POSITIF
+Ringan / Lightweight,Kandungan Alkohol,Undirected,12,0.083333,G_POSITIF
+Ringan / Lightweight,Kemasan Stick / Roll On,Undirected,2,0.5,G_POSITIF
+Ringan / Lightweight,Lama Meresap,Undirected,2,0.5,G_POSITIF
+Ringan / Lightweight,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+Tone-Up Effect,Harga Murah / Terjangkau,Undirected,42,0.02381,G_POSITIF
+Tone-Up Effect,Isi Hemat / Awet & Ukuran Besar,Undirected,38,0.026316,G_POSITIF
+Tone-Up Effect,SPF & PA Rating,Undirected,155,0.006452,G_POSITIF
+Tone-Up Effect,White Cast,Undirected,79,0.012658,G_POSITIF
+Tone-Up Effect,Melembapkan / Hydrating,Undirected,76,0.013158,G_POSITIF
+Tone-Up Effect,Active Skincare Ingredients,Undirected,97,0.010309,G_POSITIF
+Tone-Up Effect,Tinted / Coverage,Undirected,42,0.02381,G_POSITIF
+Tone-Up Effect,Pilling / Peeling,Undirected,3,0.333333,G_POSITIF
+Tone-Up Effect,Berminyak / Greasy,Undirected,28,0.035714,G_POSITIF
+Tone-Up Effect,Tidak Lengket,Undirected,32,0.03125,G_POSITIF
+Tone-Up Effect,Kemasan Tube / Botol,Undirected,14,0.071429,G_POSITIF
+Tone-Up Effect,Travel Friendly / Praktis,Undirected,9,0.111111,G_POSITIF
+Tone-Up Effect,Jerawatan / Breakout,Undirected,50,0.02,G_POSITIF
+Tone-Up Effect,Under-Makeup Friendly,Undirected,19,0.052632,G_POSITIF
+Tone-Up Effect,Kulit Kering Ketarik / Mengelupas,Undirected,19,0.052632,G_POSITIF
+Tone-Up Effect,Tekstur Watery / Cair,Undirected,17,0.058824,G_POSITIF
+Tone-Up Effect,Matte Finish / Oil Control,Undirected,44,0.022727,G_POSITIF
+Tone-Up Effect,Berat / Dempul,Undirected,4,0.25,G_POSITIF
+Tone-Up Effect,Mudah Meresap / Cepat Meresap,Undirected,50,0.02,G_POSITIF
+Tone-Up Effect,Kemasan Stick / Roll On,Undirected,3,0.333333,G_POSITIF
+Tone-Up Effect,Soothing / Calming,Undirected,36,0.027778,G_POSITIF
+Tone-Up Effect,Tekstur Creamy / Lotion,Undirected,25,0.04,G_POSITIF
+Tone-Up Effect,Bruntusan / Fungal Acne,Undirected,10,0.1,G_POSITIF
+Tone-Up Effect,Non-Comedogenic / Aman Pori,Undirected,18,0.055556,G_POSITIF
+Tone-Up Effect,Efek Gerah / Sumuk,Undirected,5,0.2,G_POSITIF
+Tone-Up Effect,Iritasi / Kemerahan & Gatal,Undirected,22,0.045455,G_POSITIF
+Tone-Up Effect,Kemasan Cushion / Compact,Undirected,15,0.066667,G_POSITIF
+Tone-Up Effect,Komedo / Pore Clogging,Undirected,6,0.166667,G_POSITIF
+Tone-Up Effect,Tekstur Serum,Undirected,32,0.03125,G_POSITIF
+Tone-Up Effect,Tekstur Gel,Undirected,22,0.045455,G_POSITIF
+Tone-Up Effect,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Tone-Up Effect,Waterproof / Tahan Air,Undirected,3,0.333333,G_POSITIF
+Tone-Up Effect,Perih di Mata / Eye Stinging,Undirected,2,0.5,G_POSITIF
+Tone-Up Effect,Kemasan Spray / Mist,Undirected,3,0.333333,G_POSITIF
+Tone-Up Effect,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Tone-Up Effect,Sensasi Panas / Sunburn,Undirected,2,0.5,G_POSITIF
+Tone-Up Effect,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Tone-Up Effect,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Harga Murah / Terjangkau,Undirected,40,0.025,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,SPF & PA Rating,Undirected,70,0.014286,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,White Cast,Undirected,4,0.25,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Active Skincare Ingredients,Undirected,42,0.02381,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Jerawatan / Breakout,Undirected,16,0.0625,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Melembapkan / Hydrating,Undirected,15,0.066667,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Matte Finish / Oil Control,Undirected,8,0.125,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Soothing / Calming,Undirected,16,0.0625,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kemasan Tube / Botol,Undirected,17,0.058824,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Travel Friendly / Praktis,Undirected,7,0.142857,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Berminyak / Greasy,Undirected,13,0.076923,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tekstur Watery / Cair,Undirected,15,0.066667,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tekstur Creamy / Lotion,Undirected,18,0.055556,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tinted / Coverage,Undirected,11,0.090909,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Mudah Meresap / Cepat Meresap,Undirected,12,0.083333,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kemasan Spray / Mist,Undirected,3,0.333333,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tekstur Serum,Undirected,17,0.058824,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tidak Lengket,Undirected,3,0.333333,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kulit Kering Ketarik / Mengelupas,Undirected,5,0.2,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Tekstur Gel,Undirected,6,0.166667,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Iritasi / Kemerahan & Gatal,Undirected,10,0.1,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Non-Comedogenic / Aman Pori,Undirected,6,0.166667,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kemasan Cushion / Compact,Undirected,9,0.111111,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Isi Hemat / Awet & Ukuran Besar,Efek Gerah / Sumuk,Undirected,2,0.5,G_POSITIF
+Harga Murah / Terjangkau,SPF & PA Rating,Undirected,52,0.019231,G_POSITIF
+Harga Murah / Terjangkau,White Cast,Undirected,18,0.055556,G_POSITIF
+Harga Murah / Terjangkau,Melembapkan / Hydrating,Undirected,25,0.04,G_POSITIF
+Harga Murah / Terjangkau,Active Skincare Ingredients,Undirected,39,0.025641,G_POSITIF
+Harga Murah / Terjangkau,Tinted / Coverage,Undirected,23,0.043478,G_POSITIF
+Harga Murah / Terjangkau,Travel Friendly / Praktis,Undirected,13,0.076923,G_POSITIF
+Harga Murah / Terjangkau,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Harga Murah / Terjangkau,Jerawatan / Breakout,Undirected,32,0.03125,G_POSITIF
+Harga Murah / Terjangkau,Sensasi Panas / Sunburn,Undirected,2,0.5,G_POSITIF
+Harga Murah / Terjangkau,Efek Gerah / Sumuk,Undirected,6,0.166667,G_POSITIF
+Harga Murah / Terjangkau,Mudah Meresap / Cepat Meresap,Undirected,34,0.029412,G_POSITIF
+Harga Murah / Terjangkau,Berminyak / Greasy,Undirected,15,0.066667,G_POSITIF
+Harga Murah / Terjangkau,Tidak Lengket,Undirected,20,0.05,G_POSITIF
+Harga Murah / Terjangkau,Soothing / Calming,Undirected,13,0.076923,G_POSITIF
+Harga Murah / Terjangkau,Tekstur Gel,Undirected,13,0.076923,G_POSITIF
+Harga Murah / Terjangkau,Kulit Kering Ketarik / Mengelupas,Undirected,8,0.125,G_POSITIF
+Harga Murah / Terjangkau,Tekstur Creamy / Lotion,Undirected,6,0.166667,G_POSITIF
+Harga Murah / Terjangkau,Tekstur Watery / Cair,Undirected,11,0.090909,G_POSITIF
+Harga Murah / Terjangkau,Cepat Habis / Boros,Undirected,5,0.2,G_POSITIF
+Harga Murah / Terjangkau,Iritasi / Kemerahan & Gatal,Undirected,16,0.0625,G_POSITIF
+Harga Murah / Terjangkau,Matte Finish / Oil Control,Undirected,15,0.066667,G_POSITIF
+Harga Murah / Terjangkau,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Harga Murah / Terjangkau,Berat / Dempul,Undirected,3,0.333333,G_POSITIF
+Harga Murah / Terjangkau,Pilling / Peeling,Undirected,3,0.333333,G_POSITIF
+Harga Murah / Terjangkau,Kemasan Tube / Botol,Undirected,12,0.083333,G_POSITIF
+Harga Murah / Terjangkau,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_POSITIF
+Harga Murah / Terjangkau,Tekstur Serum,Undirected,10,0.1,G_POSITIF
+Harga Murah / Terjangkau,Kandungan Parfum / Fragrance,Undirected,5,0.2,G_POSITIF
+Harga Murah / Terjangkau,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Harga Murah / Terjangkau,Perih di Mata / Eye Stinging,Undirected,6,0.166667,G_POSITIF
+Harga Murah / Terjangkau,Waterproof / Tahan Air,Undirected,2,0.5,G_POSITIF
+Harga Murah / Terjangkau,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Harga Murah / Terjangkau,Komedo / Pore Clogging,Undirected,7,0.142857,G_POSITIF
+Harga Murah / Terjangkau,Lama Meresap,Undirected,2,0.5,G_POSITIF
+Harga Murah / Terjangkau,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Harga Murah / Terjangkau,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Harga Murah / Terjangkau,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Harga Murah / Terjangkau,Kemasan Spray / Mist,Undirected,1,1.0,G_POSITIF
+SPF & PA Rating,Tinted / Coverage,Undirected,63,0.015873,G_POSITIF
+SPF & PA Rating,Perih di Mata / Eye Stinging,Undirected,11,0.090909,G_POSITIF
+SPF & PA Rating,Matte Finish / Oil Control,Undirected,70,0.014286,G_POSITIF
+SPF & PA Rating,Tidak Lengket,Undirected,58,0.017241,G_POSITIF
+SPF & PA Rating,Berminyak / Greasy,Undirected,78,0.012821,G_POSITIF
+SPF & PA Rating,Jerawatan / Breakout,Undirected,119,0.008403,G_POSITIF
+SPF & PA Rating,Kemasan Tube / Botol,Undirected,21,0.047619,G_POSITIF
+SPF & PA Rating,Soothing / Calming,Undirected,109,0.009174,G_POSITIF
+SPF & PA Rating,Luntur / Meleleh,Undirected,9,0.111111,G_POSITIF
+SPF & PA Rating,Waterproof / Tahan Air,Undirected,35,0.028571,G_POSITIF
+SPF & PA Rating,Melembapkan / Hydrating,Undirected,119,0.008403,G_POSITIF
+SPF & PA Rating,Active Skincare Ingredients,Undirected,222,0.004505,G_POSITIF
+SPF & PA Rating,Travel Friendly / Praktis,Undirected,17,0.058824,G_POSITIF
+SPF & PA Rating,White Cast,Undirected,37,0.027027,G_POSITIF
+SPF & PA Rating,Sensasi Panas / Sunburn,Undirected,11,0.090909,G_POSITIF
+SPF & PA Rating,Under-Makeup Friendly,Undirected,26,0.038462,G_POSITIF
+SPF & PA Rating,Kandungan Parfum / Fragrance,Undirected,13,0.076923,G_POSITIF
+SPF & PA Rating,Efek Gerah / Sumuk,Undirected,14,0.071429,G_POSITIF
+SPF & PA Rating,Mudah Meresap / Cepat Meresap,Undirected,121,0.008264,G_POSITIF
+SPF & PA Rating,Non-Comedogenic / Aman Pori,Undirected,32,0.03125,G_POSITIF
+SPF & PA Rating,Tekstur Gel,Undirected,57,0.017544,G_POSITIF
+SPF & PA Rating,Iritasi / Kemerahan & Gatal,Undirected,69,0.014493,G_POSITIF
+SPF & PA Rating,Kemasan Cushion / Compact,Undirected,5,0.2,G_POSITIF
+SPF & PA Rating,Sticky / Lengket,Undirected,8,0.125,G_POSITIF
+SPF & PA Rating,Tekstur Serum,Undirected,81,0.012346,G_POSITIF
+SPF & PA Rating,Komedo / Pore Clogging,Undirected,14,0.071429,G_POSITIF
+SPF & PA Rating,Tekstur Watery / Cair,Undirected,45,0.022222,G_POSITIF
+SPF & PA Rating,Kandungan Alkohol,Undirected,25,0.04,G_POSITIF
+SPF & PA Rating,Kulit Kering Ketarik / Mengelupas,Undirected,27,0.037037,G_POSITIF
+SPF & PA Rating,Berat / Dempul,Undirected,14,0.071429,G_POSITIF
+SPF & PA Rating,Kemasan Spray / Mist,Undirected,13,0.076923,G_POSITIF
+SPF & PA Rating,Tekstur Creamy / Lotion,Undirected,37,0.027027,G_POSITIF
+SPF & PA Rating,Pilling / Peeling,Undirected,10,0.1,G_POSITIF
+SPF & PA Rating,Bruntusan / Fungal Acne,Undirected,6,0.166667,G_POSITIF
+SPF & PA Rating,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+SPF & PA Rating,Kemasan Stick / Roll On,Undirected,3,0.333333,G_POSITIF
+SPF & PA Rating,Lama Meresap,Undirected,1,1.0,G_POSITIF
+SPF & PA Rating,Cepat Habis / Boros,Undirected,3,0.333333,G_POSITIF
+Jerawatan / Breakout,Tinted / Coverage,Undirected,27,0.037037,G_POSITIF
+Jerawatan / Breakout,Active Skincare Ingredients,Undirected,88,0.011364,G_POSITIF
+Jerawatan / Breakout,Berminyak / Greasy,Undirected,73,0.013699,G_POSITIF
+Jerawatan / Breakout,Kemasan Tube / Botol,Undirected,15,0.066667,G_POSITIF
+Jerawatan / Breakout,Soothing / Calming,Undirected,99,0.010101,G_POSITIF
+Jerawatan / Breakout,Non-Comedogenic / Aman Pori,Undirected,28,0.035714,G_POSITIF
+Jerawatan / Breakout,White Cast,Undirected,24,0.041667,G_POSITIF
+Jerawatan / Breakout,Iritasi / Kemerahan & Gatal,Undirected,85,0.011765,G_POSITIF
+Jerawatan / Breakout,Matte Finish / Oil Control,Undirected,44,0.022727,G_POSITIF
+Jerawatan / Breakout,Melembapkan / Hydrating,Undirected,51,0.019608,G_POSITIF
+Jerawatan / Breakout,Berat / Dempul,Undirected,7,0.142857,G_POSITIF
+Jerawatan / Breakout,Tekstur Gel,Undirected,42,0.02381,G_POSITIF
+Jerawatan / Breakout,Bruntusan / Fungal Acne,Undirected,21,0.047619,G_POSITIF
+Jerawatan / Breakout,Mudah Meresap / Cepat Meresap,Undirected,62,0.016129,G_POSITIF
+Jerawatan / Breakout,Efek Gerah / Sumuk,Undirected,17,0.058824,G_POSITIF
+Jerawatan / Breakout,Under-Makeup Friendly,Undirected,2,0.5,G_POSITIF
+Jerawatan / Breakout,Tidak Lengket,Undirected,9,0.111111,G_POSITIF
+Jerawatan / Breakout,Tekstur Serum,Undirected,24,0.041667,G_POSITIF
+Jerawatan / Breakout,Komedo / Pore Clogging,Undirected,37,0.027027,G_POSITIF
+Jerawatan / Breakout,Tekstur Creamy / Lotion,Undirected,9,0.111111,G_POSITIF
+Jerawatan / Breakout,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Jerawatan / Breakout,Kulit Kering Ketarik / Mengelupas,Undirected,24,0.041667,G_POSITIF
+Jerawatan / Breakout,Tekstur Watery / Cair,Undirected,9,0.111111,G_POSITIF
+Jerawatan / Breakout,Kemasan Spray / Mist,Undirected,2,0.5,G_POSITIF
+Jerawatan / Breakout,Pilling / Peeling,Undirected,5,0.2,G_POSITIF
+Jerawatan / Breakout,Kemasan Stick / Roll On,Undirected,4,0.25,G_POSITIF
+Jerawatan / Breakout,Cepat Habis / Boros,Undirected,4,0.25,G_POSITIF
+Jerawatan / Breakout,Kebocoran / Kerusakan Kemasan,Undirected,3,0.333333,G_POSITIF
+Jerawatan / Breakout,Kandungan Alkohol,Undirected,10,0.1,G_POSITIF
+Jerawatan / Breakout,Kandungan Parfum / Fragrance,Undirected,9,0.111111,G_POSITIF
+Jerawatan / Breakout,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Jerawatan / Breakout,Perih di Mata / Eye Stinging,Undirected,3,0.333333,G_POSITIF
+Jerawatan / Breakout,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Jerawatan / Breakout,Waterproof / Tahan Air,Undirected,2,0.5,G_POSITIF
+Jerawatan / Breakout,Travel Friendly / Praktis,Undirected,1,1.0,G_POSITIF
+Jerawatan / Breakout,Sensasi Panas / Sunburn,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,Active Skincare Ingredients,Undirected,16,0.0625,G_POSITIF
+Tinted / Coverage,Matte Finish / Oil Control,Undirected,27,0.037037,G_POSITIF
+Tinted / Coverage,Travel Friendly / Praktis,Undirected,19,0.052632,G_POSITIF
+Tinted / Coverage,Soothing / Calming,Undirected,3,0.333333,G_POSITIF
+Tinted / Coverage,Berat / Dempul,Undirected,14,0.071429,G_POSITIF
+Tinted / Coverage,Under-Makeup Friendly,Undirected,15,0.066667,G_POSITIF
+Tinted / Coverage,Kemasan Cushion / Compact,Undirected,23,0.043478,G_POSITIF
+Tinted / Coverage,Berminyak / Greasy,Undirected,12,0.083333,G_POSITIF
+Tinted / Coverage,Tekstur Creamy / Lotion,Undirected,14,0.071429,G_POSITIF
+Tinted / Coverage,Kulit Kering Ketarik / Mengelupas,Undirected,10,0.1,G_POSITIF
+Tinted / Coverage,Pilling / Peeling,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,White Cast,Undirected,14,0.071429,G_POSITIF
+Tinted / Coverage,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Tinted / Coverage,Bruntusan / Fungal Acne,Undirected,4,0.25,G_POSITIF
+Tinted / Coverage,Mudah Meresap / Cepat Meresap,Undirected,12,0.083333,G_POSITIF
+Tinted / Coverage,Efek Gerah / Sumuk,Undirected,7,0.142857,G_POSITIF
+Tinted / Coverage,Tekstur Gel,Undirected,6,0.166667,G_POSITIF
+Tinted / Coverage,Tekstur Serum,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,Komedo / Pore Clogging,Undirected,7,0.142857,G_POSITIF
+Tinted / Coverage,Kemasan Stick / Roll On,Undirected,4,0.25,G_POSITIF
+Tinted / Coverage,Kemasan Tube / Botol,Undirected,5,0.2,G_POSITIF
+Tinted / Coverage,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,Melembapkan / Hydrating,Undirected,4,0.25,G_POSITIF
+Tinted / Coverage,Tidak Lengket,Undirected,4,0.25,G_POSITIF
+Tinted / Coverage,Iritasi / Kemerahan & Gatal,Undirected,15,0.066667,G_POSITIF
+Tinted / Coverage,Tekstur Watery / Cair,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,Luntur / Meleleh,Undirected,1,1.0,G_POSITIF
+Tinted / Coverage,Kemasan Spray / Mist,Undirected,2,0.5,G_POSITIF
+Tinted / Coverage,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Tinted / Coverage,Waterproof / Tahan Air,Undirected,2,0.5,G_POSITIF
+Perih di Mata / Eye Stinging,Melembapkan / Hydrating,Undirected,10,0.1,G_POSITIF
+Perih di Mata / Eye Stinging,Mudah Meresap / Cepat Meresap,Undirected,8,0.125,G_POSITIF
+Perih di Mata / Eye Stinging,White Cast,Undirected,5,0.2,G_POSITIF
+Perih di Mata / Eye Stinging,Matte Finish / Oil Control,Undirected,6,0.166667,G_POSITIF
+Perih di Mata / Eye Stinging,Pilling / Peeling,Undirected,4,0.25,G_POSITIF
+Perih di Mata / Eye Stinging,Efek Gerah / Sumuk,Undirected,12,0.083333,G_POSITIF
+Perih di Mata / Eye Stinging,Travel Friendly / Praktis,Undirected,1,1.0,G_POSITIF
+Perih di Mata / Eye Stinging,Luntur / Meleleh,Undirected,5,0.2,G_POSITIF
+Perih di Mata / Eye Stinging,Berminyak / Greasy,Undirected,5,0.2,G_POSITIF
+Perih di Mata / Eye Stinging,Kulit Kering Ketarik / Mengelupas,Undirected,4,0.25,G_POSITIF
+Perih di Mata / Eye Stinging,Sensasi Panas / Sunburn,Undirected,2,0.5,G_POSITIF
+Perih di Mata / Eye Stinging,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_POSITIF
+Perih di Mata / Eye Stinging,Tidak Lengket,Undirected,7,0.142857,G_POSITIF
+Perih di Mata / Eye Stinging,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Perih di Mata / Eye Stinging,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+Perih di Mata / Eye Stinging,Kandungan Parfum / Fragrance,Undirected,4,0.25,G_POSITIF
+Perih di Mata / Eye Stinging,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Perih di Mata / Eye Stinging,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Perih di Mata / Eye Stinging,Active Skincare Ingredients,Undirected,5,0.2,G_POSITIF
+Perih di Mata / Eye Stinging,Waterproof / Tahan Air,Undirected,1,1.0,G_POSITIF
+Perih di Mata / Eye Stinging,Under-Makeup Friendly,Undirected,3,0.333333,G_POSITIF
+Perih di Mata / Eye Stinging,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_POSITIF
+Perih di Mata / Eye Stinging,Soothing / Calming,Undirected,2,0.5,G_POSITIF
+Perih di Mata / Eye Stinging,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Perih di Mata / Eye Stinging,Tekstur Creamy / Lotion,Undirected,2,0.5,G_POSITIF
+Perih di Mata / Eye Stinging,Kemasan Spray / Mist,Undirected,1,1.0,G_POSITIF
+White Cast,Active Skincare Ingredients,Undirected,11,0.090909,G_POSITIF
+White Cast,Berat / Dempul,Undirected,16,0.0625,G_POSITIF
+White Cast,Mudah Meresap / Cepat Meresap,Undirected,68,0.014706,G_POSITIF
+White Cast,Kulit Kering Ketarik / Mengelupas,Undirected,3,0.333333,G_POSITIF
+White Cast,Tekstur Watery / Cair,Undirected,19,0.052632,G_POSITIF
+White Cast,Tekstur Gel,Undirected,11,0.090909,G_POSITIF
+White Cast,Melembapkan / Hydrating,Undirected,13,0.076923,G_POSITIF
+White Cast,Tidak Lengket,Undirected,30,0.033333,G_POSITIF
+White Cast,Kemasan Tube / Botol,Undirected,5,0.2,G_POSITIF
+White Cast,Sticky / Lengket,Undirected,6,0.166667,G_POSITIF
+White Cast,Non-Comedogenic / Aman Pori,Undirected,7,0.142857,G_POSITIF
+White Cast,Kandungan Parfum / Fragrance,Undirected,5,0.2,G_POSITIF
+White Cast,Berminyak / Greasy,Undirected,30,0.033333,G_POSITIF
+White Cast,Matte Finish / Oil Control,Undirected,24,0.041667,G_POSITIF
+White Cast,Pilling / Peeling,Undirected,3,0.333333,G_POSITIF
+White Cast,Efek Gerah / Sumuk,Undirected,19,0.052632,G_POSITIF
+White Cast,Iritasi / Kemerahan & Gatal,Undirected,15,0.066667,G_POSITIF
+White Cast,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+White Cast,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+White Cast,Sensasi Panas / Sunburn,Undirected,9,0.111111,G_POSITIF
+White Cast,Komedo / Pore Clogging,Undirected,11,0.090909,G_POSITIF
+White Cast,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+White Cast,Soothing / Calming,Undirected,10,0.1,G_POSITIF
+White Cast,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+White Cast,Waterproof / Tahan Air,Undirected,6,0.166667,G_POSITIF
+White Cast,Luntur / Meleleh,Undirected,4,0.25,G_POSITIF
+White Cast,Tekstur Serum,Undirected,6,0.166667,G_POSITIF
+White Cast,Kemasan Stick / Roll On,Undirected,1,1.0,G_POSITIF
+White Cast,Under-Makeup Friendly,Undirected,4,0.25,G_POSITIF
+White Cast,Tekstur Creamy / Lotion,Undirected,1,1.0,G_POSITIF
+White Cast,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+White Cast,Kemasan Spray / Mist,Undirected,2,0.5,G_POSITIF
+Melembapkan / Hydrating,Active Skincare Ingredients,Undirected,137,0.007299,G_POSITIF
+Melembapkan / Hydrating,Mudah Meresap / Cepat Meresap,Undirected,47,0.021277,G_POSITIF
+Melembapkan / Hydrating,Tekstur Watery / Cair,Undirected,19,0.052632,G_POSITIF
+Melembapkan / Hydrating,Kemasan Stick / Roll On,Undirected,2,0.5,G_POSITIF
+Melembapkan / Hydrating,Under-Makeup Friendly,Undirected,18,0.055556,G_POSITIF
+Melembapkan / Hydrating,Iritasi / Kemerahan & Gatal,Undirected,38,0.026316,G_POSITIF
+Melembapkan / Hydrating,Kandungan Parfum / Fragrance,Undirected,7,0.142857,G_POSITIF
+Melembapkan / Hydrating,Berminyak / Greasy,Undirected,37,0.027027,G_POSITIF
+Melembapkan / Hydrating,Travel Friendly / Praktis,Undirected,14,0.071429,G_POSITIF
+Melembapkan / Hydrating,Kulit Kering Ketarik / Mengelupas,Undirected,65,0.015385,G_POSITIF
+Melembapkan / Hydrating,Efek Gerah / Sumuk,Undirected,16,0.0625,G_POSITIF
+Melembapkan / Hydrating,Soothing / Calming,Undirected,62,0.016129,G_POSITIF
+Melembapkan / Hydrating,Matte Finish / Oil Control,Undirected,24,0.041667,G_POSITIF
+Melembapkan / Hydrating,Tekstur Gel,Undirected,17,0.058824,G_POSITIF
+Melembapkan / Hydrating,Tekstur Creamy / Lotion,Undirected,29,0.034483,G_POSITIF
+Melembapkan / Hydrating,Berat / Dempul,Undirected,13,0.076923,G_POSITIF
+Melembapkan / Hydrating,Tidak Lengket,Undirected,35,0.028571,G_POSITIF
+Melembapkan / Hydrating,Sticky / Lengket,Undirected,7,0.142857,G_POSITIF
+Melembapkan / Hydrating,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Melembapkan / Hydrating,Komedo / Pore Clogging,Undirected,12,0.083333,G_POSITIF
+Melembapkan / Hydrating,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Melembapkan / Hydrating,Pilling / Peeling,Undirected,8,0.125,G_POSITIF
+Melembapkan / Hydrating,Sensasi Panas / Sunburn,Undirected,2,0.5,G_POSITIF
+Melembapkan / Hydrating,Tekstur Serum,Undirected,43,0.023256,G_POSITIF
+Melembapkan / Hydrating,Kemasan Spray / Mist,Undirected,10,0.1,G_POSITIF
+Melembapkan / Hydrating,Non-Comedogenic / Aman Pori,Undirected,14,0.071429,G_POSITIF
+Melembapkan / Hydrating,Kemasan Tube / Botol,Undirected,10,0.1,G_POSITIF
+Melembapkan / Hydrating,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Melembapkan / Hydrating,Waterproof / Tahan Air,Undirected,11,0.090909,G_POSITIF
+Melembapkan / Hydrating,Kandungan Alkohol,Undirected,4,0.25,G_POSITIF
+Melembapkan / Hydrating,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+Melembapkan / Hydrating,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+Melembapkan / Hydrating,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Kemasan Spray / Mist,Travel Friendly / Praktis,Undirected,15,0.066667,G_POSITIF
+Kemasan Spray / Mist,Tekstur Serum,Undirected,11,0.090909,G_POSITIF
+Kemasan Spray / Mist,Kulit Kering Ketarik / Mengelupas,Undirected,5,0.2,G_POSITIF
+Kemasan Spray / Mist,Kemasan Tube / Botol,Undirected,6,0.166667,G_POSITIF
+Kemasan Spray / Mist,Luntur / Meleleh,Undirected,7,0.142857,G_POSITIF
+Kemasan Spray / Mist,Active Skincare Ingredients,Undirected,4,0.25,G_POSITIF
+Kemasan Spray / Mist,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_POSITIF
+Kemasan Spray / Mist,Soothing / Calming,Undirected,1,1.0,G_POSITIF
+Kemasan Spray / Mist,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Kemasan Spray / Mist,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Kemasan Spray / Mist,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_POSITIF
+Kemasan Spray / Mist,Tidak Lengket,Undirected,3,0.333333,G_POSITIF
+Kemasan Spray / Mist,Tekstur Creamy / Lotion,Undirected,6,0.166667,G_POSITIF
+Kemasan Spray / Mist,Tekstur Gel,Undirected,5,0.2,G_POSITIF
+Kemasan Spray / Mist,Berminyak / Greasy,Undirected,2,0.5,G_POSITIF
+Kemasan Spray / Mist,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Kemasan Spray / Mist,Tekstur Watery / Cair,Undirected,1,1.0,G_POSITIF
+Kemasan Spray / Mist,Matte Finish / Oil Control,Undirected,3,0.333333,G_POSITIF
+Kemasan Spray / Mist,Under-Makeup Friendly,Undirected,2,0.5,G_POSITIF
+Kemasan Spray / Mist,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Waterproof / Tahan Air,Undirected,4,0.25,G_POSITIF
+Sensasi Panas / Sunburn,Matte Finish / Oil Control,Undirected,7,0.142857,G_POSITIF
+Sensasi Panas / Sunburn,Tidak Lengket,Undirected,7,0.142857,G_POSITIF
+Sensasi Panas / Sunburn,Soothing / Calming,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Tekstur Serum,Undirected,2,0.5,G_POSITIF
+Sensasi Panas / Sunburn,Active Skincare Ingredients,Undirected,4,0.25,G_POSITIF
+Sensasi Panas / Sunburn,Iritasi / Kemerahan & Gatal,Undirected,5,0.2,G_POSITIF
+Sensasi Panas / Sunburn,Cepat Habis / Boros,Undirected,3,0.333333,G_POSITIF
+Sensasi Panas / Sunburn,Berat / Dempul,Undirected,2,0.5,G_POSITIF
+Sensasi Panas / Sunburn,Berminyak / Greasy,Undirected,3,0.333333,G_POSITIF
+Sensasi Panas / Sunburn,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Sensasi Panas / Sunburn,Tekstur Gel,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Tekstur Watery / Cair,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Travel Friendly / Praktis,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Efek Gerah / Sumuk,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Tekstur Creamy / Lotion,Undirected,1,1.0,G_POSITIF
+Sensasi Panas / Sunburn,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Luntur / Meleleh,Undirected,5,0.2,G_POSITIF
+Waterproof / Tahan Air,Iritasi / Kemerahan & Gatal,Undirected,11,0.090909,G_POSITIF
+Waterproof / Tahan Air,Kandungan Alkohol,Undirected,8,0.125,G_POSITIF
+Waterproof / Tahan Air,Active Skincare Ingredients,Undirected,7,0.142857,G_POSITIF
+Waterproof / Tahan Air,Tidak Lengket,Undirected,6,0.166667,G_POSITIF
+Waterproof / Tahan Air,Tekstur Serum,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Matte Finish / Oil Control,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Non-Comedogenic / Aman Pori,Undirected,5,0.2,G_POSITIF
+Waterproof / Tahan Air,Soothing / Calming,Undirected,5,0.2,G_POSITIF
+Waterproof / Tahan Air,Tekstur Gel,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Tekstur Watery / Cair,Undirected,3,0.333333,G_POSITIF
+Waterproof / Tahan Air,Tekstur Creamy / Lotion,Undirected,4,0.25,G_POSITIF
+Waterproof / Tahan Air,Komedo / Pore Clogging,Undirected,3,0.333333,G_POSITIF
+Waterproof / Tahan Air,Mudah Meresap / Cepat Meresap,Undirected,3,0.333333,G_POSITIF
+Waterproof / Tahan Air,Pilling / Peeling,Undirected,4,0.25,G_POSITIF
+Waterproof / Tahan Air,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Kemasan Tube / Botol,Undirected,2,0.5,G_POSITIF
+Waterproof / Tahan Air,Berminyak / Greasy,Undirected,1,1.0,G_POSITIF
+Waterproof / Tahan Air,Kandungan Parfum / Fragrance,Undirected,4,0.25,G_POSITIF
+Waterproof / Tahan Air,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Tidak Lengket,Matte Finish / Oil Control,Undirected,21,0.047619,G_POSITIF
+Tidak Lengket,Kemasan Stick / Roll On,Undirected,2,0.5,G_POSITIF
+Tidak Lengket,Berminyak / Greasy,Undirected,32,0.03125,G_POSITIF
+Tidak Lengket,Mudah Meresap / Cepat Meresap,Undirected,101,0.009901,G_POSITIF
+Tidak Lengket,Tekstur Watery / Cair,Undirected,29,0.034483,G_POSITIF
+Tidak Lengket,Soothing / Calming,Undirected,11,0.090909,G_POSITIF
+Tidak Lengket,Tekstur Gel,Undirected,14,0.071429,G_POSITIF
+Tidak Lengket,Kulit Kering Ketarik / Mengelupas,Undirected,5,0.2,G_POSITIF
+Tidak Lengket,Tekstur Creamy / Lotion,Undirected,8,0.125,G_POSITIF
+Tidak Lengket,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_POSITIF
+Tidak Lengket,Berat / Dempul,Undirected,9,0.111111,G_POSITIF
+Tidak Lengket,Efek Gerah / Sumuk,Undirected,19,0.052632,G_POSITIF
+Tidak Lengket,Under-Makeup Friendly,Undirected,5,0.2,G_POSITIF
+Tidak Lengket,Kemasan Cushion / Compact,Undirected,2,0.5,G_POSITIF
+Tidak Lengket,Pilling / Peeling,Undirected,4,0.25,G_POSITIF
+Tidak Lengket,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Tidak Lengket,Iritasi / Kemerahan & Gatal,Undirected,8,0.125,G_POSITIF
+Tidak Lengket,Active Skincare Ingredients,Undirected,30,0.033333,G_POSITIF
+Tidak Lengket,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Tidak Lengket,Komedo / Pore Clogging,Undirected,4,0.25,G_POSITIF
+Tidak Lengket,Tekstur Serum,Undirected,12,0.083333,G_POSITIF
+Tidak Lengket,Kemasan Tube / Botol,Undirected,1,1.0,G_POSITIF
+Tidak Lengket,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+Tidak Lengket,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Matte Finish / Oil Control,Kemasan Stick / Roll On,Undirected,4,0.25,G_POSITIF
+Matte Finish / Oil Control,Active Skincare Ingredients,Undirected,31,0.032258,G_POSITIF
+Matte Finish / Oil Control,Soothing / Calming,Undirected,25,0.04,G_POSITIF
+Matte Finish / Oil Control,Berat / Dempul,Undirected,13,0.076923,G_POSITIF
+Matte Finish / Oil Control,Tekstur Gel,Undirected,25,0.04,G_POSITIF
+Matte Finish / Oil Control,Travel Friendly / Praktis,Undirected,3,0.333333,G_POSITIF
+Matte Finish / Oil Control,Sticky / Lengket,Undirected,5,0.2,G_POSITIF
+Matte Finish / Oil Control,Tekstur Serum,Undirected,21,0.047619,G_POSITIF
+Matte Finish / Oil Control,Berminyak / Greasy,Undirected,57,0.017544,G_POSITIF
+Matte Finish / Oil Control,Mudah Meresap / Cepat Meresap,Undirected,32,0.03125,G_POSITIF
+Matte Finish / Oil Control,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Matte Finish / Oil Control,Tekstur Watery / Cair,Undirected,13,0.076923,G_POSITIF
+Matte Finish / Oil Control,Kemasan Cushion / Compact,Undirected,9,0.111111,G_POSITIF
+Matte Finish / Oil Control,Pilling / Peeling,Undirected,5,0.2,G_POSITIF
+Matte Finish / Oil Control,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Matte Finish / Oil Control,Komedo / Pore Clogging,Undirected,13,0.076923,G_POSITIF
+Matte Finish / Oil Control,Efek Gerah / Sumuk,Undirected,15,0.066667,G_POSITIF
+Matte Finish / Oil Control,Iritasi / Kemerahan & Gatal,Undirected,14,0.071429,G_POSITIF
+Matte Finish / Oil Control,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Matte Finish / Oil Control,Tekstur Creamy / Lotion,Undirected,5,0.2,G_POSITIF
+Matte Finish / Oil Control,Kulit Kering Ketarik / Mengelupas,Undirected,14,0.071429,G_POSITIF
+Matte Finish / Oil Control,Under-Makeup Friendly,Undirected,11,0.090909,G_POSITIF
+Matte Finish / Oil Control,Kemasan Tube / Botol,Undirected,7,0.142857,G_POSITIF
+Matte Finish / Oil Control,Non-Comedogenic / Aman Pori,Undirected,10,0.1,G_POSITIF
+Matte Finish / Oil Control,Kandungan Alkohol,Undirected,5,0.2,G_POSITIF
+Matte Finish / Oil Control,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Matte Finish / Oil Control,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Matte Finish / Oil Control,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Tekstur Watery / Cair,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Travel Friendly / Praktis,Undirected,9,0.111111,G_POSITIF
+Kemasan Stick / Roll On,Tekstur Gel,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Kulit Kering Ketarik / Mengelupas,Undirected,2,0.5,G_POSITIF
+Kemasan Stick / Roll On,Tekstur Creamy / Lotion,Undirected,6,0.166667,G_POSITIF
+Kemasan Stick / Roll On,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Berminyak / Greasy,Undirected,1,1.0,G_POSITIF
+Kemasan Stick / Roll On,Soothing / Calming,Undirected,3,0.333333,G_POSITIF
+Kemasan Stick / Roll On,Active Skincare Ingredients,Undirected,2,0.5,G_POSITIF
+Mudah Meresap / Cepat Meresap,Active Skincare Ingredients,Undirected,47,0.021277,G_POSITIF
+Mudah Meresap / Cepat Meresap,Tekstur Watery / Cair,Undirected,72,0.013889,G_POSITIF
+Mudah Meresap / Cepat Meresap,Tekstur Serum,Undirected,30,0.033333,G_POSITIF
+Mudah Meresap / Cepat Meresap,Under-Makeup Friendly,Undirected,18,0.055556,G_POSITIF
+Mudah Meresap / Cepat Meresap,Berat / Dempul,Undirected,16,0.0625,G_POSITIF
+Mudah Meresap / Cepat Meresap,Efek Gerah / Sumuk,Undirected,40,0.025,G_POSITIF
+Mudah Meresap / Cepat Meresap,Soothing / Calming,Undirected,49,0.020408,G_POSITIF
+Mudah Meresap / Cepat Meresap,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+Mudah Meresap / Cepat Meresap,Berminyak / Greasy,Undirected,66,0.015152,G_POSITIF
+Mudah Meresap / Cepat Meresap,Sticky / Lengket,Undirected,25,0.04,G_POSITIF
+Mudah Meresap / Cepat Meresap,Kulit Kering Ketarik / Mengelupas,Undirected,15,0.066667,G_POSITIF
+Mudah Meresap / Cepat Meresap,Tekstur Gel,Undirected,47,0.021277,G_POSITIF
+Mudah Meresap / Cepat Meresap,Tekstur Creamy / Lotion,Undirected,21,0.047619,G_POSITIF
+Mudah Meresap / Cepat Meresap,Luntur / Meleleh,Undirected,11,0.090909,G_POSITIF
+Mudah Meresap / Cepat Meresap,Non-Comedogenic / Aman Pori,Undirected,15,0.066667,G_POSITIF
+Mudah Meresap / Cepat Meresap,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Mudah Meresap / Cepat Meresap,Kemasan Tube / Botol,Undirected,6,0.166667,G_POSITIF
+Mudah Meresap / Cepat Meresap,Komedo / Pore Clogging,Undirected,23,0.043478,G_POSITIF
+Mudah Meresap / Cepat Meresap,Iritasi / Kemerahan & Gatal,Undirected,32,0.03125,G_POSITIF
+Mudah Meresap / Cepat Meresap,Kandungan Alkohol,Undirected,13,0.076923,G_POSITIF
+Mudah Meresap / Cepat Meresap,Kandungan Parfum / Fragrance,Undirected,14,0.071429,G_POSITIF
+Mudah Meresap / Cepat Meresap,Kemasan Cushion / Compact,Undirected,5,0.2,G_POSITIF
+Mudah Meresap / Cepat Meresap,Pilling / Peeling,Undirected,12,0.083333,G_POSITIF
+Mudah Meresap / Cepat Meresap,Susah Diblend / Seret,Undirected,2,0.5,G_POSITIF
+Mudah Meresap / Cepat Meresap,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+Active Skincare Ingredients,Kulit Kering Ketarik / Mengelupas,Undirected,28,0.035714,G_POSITIF
+Active Skincare Ingredients,Tekstur Gel,Undirected,23,0.043478,G_POSITIF
+Active Skincare Ingredients,Berminyak / Greasy,Undirected,44,0.022727,G_POSITIF
+Active Skincare Ingredients,Soothing / Calming,Undirected,70,0.014286,G_POSITIF
+Active Skincare Ingredients,Tekstur Serum,Undirected,77,0.012987,G_POSITIF
+Active Skincare Ingredients,Tekstur Creamy / Lotion,Undirected,39,0.025641,G_POSITIF
+Active Skincare Ingredients,Berat / Dempul,Undirected,8,0.125,G_POSITIF
+Active Skincare Ingredients,Tekstur Watery / Cair,Undirected,14,0.071429,G_POSITIF
+Active Skincare Ingredients,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Active Skincare Ingredients,Efek Gerah / Sumuk,Undirected,13,0.076923,G_POSITIF
+Active Skincare Ingredients,Cepat Habis / Boros,Undirected,4,0.25,G_POSITIF
+Active Skincare Ingredients,Kemasan Tube / Botol,Undirected,11,0.090909,G_POSITIF
+Active Skincare Ingredients,Iritasi / Kemerahan & Gatal,Undirected,63,0.015873,G_POSITIF
+Active Skincare Ingredients,Kebocoran / Kerusakan Kemasan,Undirected,8,0.125,G_POSITIF
+Active Skincare Ingredients,Kandungan Alkohol,Undirected,12,0.083333,G_POSITIF
+Active Skincare Ingredients,Luntur / Meleleh,Undirected,3,0.333333,G_POSITIF
+Active Skincare Ingredients,Travel Friendly / Praktis,Undirected,6,0.166667,G_POSITIF
+Active Skincare Ingredients,Kandungan Parfum / Fragrance,Undirected,8,0.125,G_POSITIF
+Active Skincare Ingredients,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Active Skincare Ingredients,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Active Skincare Ingredients,Non-Comedogenic / Aman Pori,Undirected,10,0.1,G_POSITIF
+Active Skincare Ingredients,Bruntusan / Fungal Acne,Undirected,5,0.2,G_POSITIF
+Active Skincare Ingredients,Lama Meresap,Undirected,2,0.5,G_POSITIF
+Active Skincare Ingredients,Komedo / Pore Clogging,Undirected,10,0.1,G_POSITIF
+Active Skincare Ingredients,Pilling / Peeling,Undirected,5,0.2,G_POSITIF
+Active Skincare Ingredients,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Tekstur Serum,Under-Makeup Friendly,Undirected,6,0.166667,G_POSITIF
+Tekstur Serum,Sticky / Lengket,Undirected,5,0.2,G_POSITIF
+Tekstur Serum,Cepat Habis / Boros,Undirected,2,0.5,G_POSITIF
+Tekstur Serum,Kemasan Tube / Botol,Undirected,9,0.111111,G_POSITIF
+Tekstur Serum,Efek Gerah / Sumuk,Undirected,5,0.2,G_POSITIF
+Tekstur Serum,Tekstur Creamy / Lotion,Undirected,11,0.090909,G_POSITIF
+Tekstur Serum,Tekstur Gel,Undirected,5,0.2,G_POSITIF
+Tekstur Serum,Travel Friendly / Praktis,Undirected,13,0.076923,G_POSITIF
+Tekstur Serum,Tekstur Watery / Cair,Undirected,6,0.166667,G_POSITIF
+Tekstur Serum,Berat / Dempul,Undirected,4,0.25,G_POSITIF
+Tekstur Serum,Soothing / Calming,Undirected,11,0.090909,G_POSITIF
+Tekstur Serum,Kulit Kering Ketarik / Mengelupas,Undirected,11,0.090909,G_POSITIF
+Tekstur Serum,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Tekstur Serum,Iritasi / Kemerahan & Gatal,Undirected,10,0.1,G_POSITIF
+Tekstur Serum,Berminyak / Greasy,Undirected,15,0.066667,G_POSITIF
+Tekstur Serum,Non-Comedogenic / Aman Pori,Undirected,5,0.2,G_POSITIF
+Tekstur Serum,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+Tekstur Serum,Pilling / Peeling,Undirected,2,0.5,G_POSITIF
+Tekstur Serum,Kandungan Parfum / Fragrance,Undirected,4,0.25,G_POSITIF
+Tekstur Serum,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Efek Gerah / Sumuk,Under-Makeup Friendly,Undirected,2,0.5,G_POSITIF
+Efek Gerah / Sumuk,Berminyak / Greasy,Undirected,33,0.030303,G_POSITIF
+Efek Gerah / Sumuk,Soothing / Calming,Undirected,6,0.166667,G_POSITIF
+Efek Gerah / Sumuk,Iritasi / Kemerahan & Gatal,Undirected,4,0.25,G_POSITIF
+Efek Gerah / Sumuk,Berat / Dempul,Undirected,14,0.071429,G_POSITIF
+Efek Gerah / Sumuk,Luntur / Meleleh,Undirected,4,0.25,G_POSITIF
+Efek Gerah / Sumuk,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Efek Gerah / Sumuk,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+Efek Gerah / Sumuk,Tekstur Gel,Undirected,11,0.090909,G_POSITIF
+Efek Gerah / Sumuk,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Efek Gerah / Sumuk,Kemasan Tube / Botol,Undirected,1,1.0,G_POSITIF
+Efek Gerah / Sumuk,Tekstur Creamy / Lotion,Undirected,7,0.142857,G_POSITIF
+Efek Gerah / Sumuk,Sticky / Lengket,Undirected,6,0.166667,G_POSITIF
+Efek Gerah / Sumuk,Tekstur Watery / Cair,Undirected,14,0.071429,G_POSITIF
+Efek Gerah / Sumuk,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_POSITIF
+Efek Gerah / Sumuk,Komedo / Pore Clogging,Undirected,4,0.25,G_POSITIF
+Efek Gerah / Sumuk,Cepat Habis / Boros,Undirected,4,0.25,G_POSITIF
+Efek Gerah / Sumuk,Kulit Kering Ketarik / Mengelupas,Undirected,2,0.5,G_POSITIF
+Efek Gerah / Sumuk,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Pilling / Peeling,Undirected,9,0.111111,G_POSITIF
+Under-Makeup Friendly,Lama Meresap,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Luntur / Meleleh,Undirected,5,0.2,G_POSITIF
+Under-Makeup Friendly,Kemasan Tube / Botol,Undirected,6,0.166667,G_POSITIF
+Under-Makeup Friendly,Soothing / Calming,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Tekstur Gel,Undirected,7,0.142857,G_POSITIF
+Under-Makeup Friendly,Tekstur Watery / Cair,Undirected,4,0.25,G_POSITIF
+Under-Makeup Friendly,Kulit Kering Ketarik / Mengelupas,Undirected,6,0.166667,G_POSITIF
+Under-Makeup Friendly,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Travel Friendly / Praktis,Undirected,2,0.5,G_POSITIF
+Under-Makeup Friendly,Tekstur Creamy / Lotion,Undirected,9,0.111111,G_POSITIF
+Under-Makeup Friendly,Berminyak / Greasy,Undirected,8,0.125,G_POSITIF
+Under-Makeup Friendly,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Under-Makeup Friendly,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Berminyak / Greasy,Kemasan Tube / Botol,Undirected,4,0.25,G_POSITIF
+Berminyak / Greasy,Soothing / Calming,Undirected,28,0.035714,G_POSITIF
+Berminyak / Greasy,Travel Friendly / Praktis,Undirected,4,0.25,G_POSITIF
+Berminyak / Greasy,Berat / Dempul,Undirected,16,0.0625,G_POSITIF
+Berminyak / Greasy,Iritasi / Kemerahan & Gatal,Undirected,12,0.083333,G_POSITIF
+Berminyak / Greasy,Tekstur Gel,Undirected,38,0.026316,G_POSITIF
+Berminyak / Greasy,Pilling / Peeling,Undirected,7,0.142857,G_POSITIF
+Berminyak / Greasy,Komedo / Pore Clogging,Undirected,16,0.0625,G_POSITIF
+Berminyak / Greasy,Sticky / Lengket,Undirected,19,0.052632,G_POSITIF
+Berminyak / Greasy,Kulit Kering Ketarik / Mengelupas,Undirected,16,0.0625,G_POSITIF
+Berminyak / Greasy,Kandungan Alkohol,Undirected,6,0.166667,G_POSITIF
+Berminyak / Greasy,Kandungan Parfum / Fragrance,Undirected,8,0.125,G_POSITIF
+Berminyak / Greasy,Non-Comedogenic / Aman Pori,Undirected,6,0.166667,G_POSITIF
+Berminyak / Greasy,Tekstur Creamy / Lotion,Undirected,8,0.125,G_POSITIF
+Berminyak / Greasy,Tekstur Watery / Cair,Undirected,21,0.047619,G_POSITIF
+Berminyak / Greasy,Susah Diblend / Seret,Undirected,3,0.333333,G_POSITIF
+Berminyak / Greasy,Kemasan Cushion / Compact,Undirected,4,0.25,G_POSITIF
+Berminyak / Greasy,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Berminyak / Greasy,Kemasan Pump,Undirected,1,1.0,G_POSITIF
+Berminyak / Greasy,Luntur / Meleleh,Undirected,1,1.0,G_POSITIF
+Soothing / Calming,Kemasan Tube / Botol,Undirected,6,0.166667,G_POSITIF
+Soothing / Calming,Tekstur Gel,Undirected,47,0.021277,G_POSITIF
+Soothing / Calming,Iritasi / Kemerahan & Gatal,Undirected,46,0.021739,G_POSITIF
+Soothing / Calming,Komedo / Pore Clogging,Undirected,16,0.0625,G_POSITIF
+Soothing / Calming,Tekstur Watery / Cair,Undirected,8,0.125,G_POSITIF
+Soothing / Calming,Kulit Kering Ketarik / Mengelupas,Undirected,9,0.111111,G_POSITIF
+Soothing / Calming,Berat / Dempul,Undirected,5,0.2,G_POSITIF
+Soothing / Calming,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Soothing / Calming,Kandungan Alkohol,Undirected,4,0.25,G_POSITIF
+Soothing / Calming,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Soothing / Calming,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Soothing / Calming,Tekstur Creamy / Lotion,Undirected,4,0.25,G_POSITIF
+Soothing / Calming,Travel Friendly / Praktis,Undirected,2,0.5,G_POSITIF
+Soothing / Calming,Non-Comedogenic / Aman Pori,Undirected,14,0.071429,G_POSITIF
+Soothing / Calming,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Soothing / Calming,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Travel Friendly / Praktis,Undirected,30,0.033333,G_POSITIF
+Kemasan Tube / Botol,Cepat Habis / Boros,Undirected,39,0.025641,G_POSITIF
+Kemasan Tube / Botol,Bruntusan / Fungal Acne,Undirected,4,0.25,G_POSITIF
+Kemasan Tube / Botol,Tekstur Watery / Cair,Undirected,5,0.2,G_POSITIF
+Kemasan Tube / Botol,Kemasan Pump,Undirected,4,0.25,G_POSITIF
+Kemasan Tube / Botol,Luntur / Meleleh,Undirected,2,0.5,G_POSITIF
+Kemasan Tube / Botol,Tekstur Gel,Undirected,4,0.25,G_POSITIF
+Kemasan Tube / Botol,Tekstur Creamy / Lotion,Undirected,6,0.166667,G_POSITIF
+Kemasan Tube / Botol,Iritasi / Kemerahan & Gatal,Undirected,12,0.083333,G_POSITIF
+Kemasan Tube / Botol,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Berat / Dempul,Undirected,2,0.5,G_POSITIF
+Kemasan Tube / Botol,Non-Comedogenic / Aman Pori,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Pilling / Peeling,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Kemasan Tube / Botol,Kulit Kering Ketarik / Mengelupas,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Tekstur Gel,Undirected,2,0.5,G_POSITIF
+Luntur / Meleleh,Tekstur Watery / Cair,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Pilling / Peeling,Undirected,2,0.5,G_POSITIF
+Luntur / Meleleh,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Luntur / Meleleh,Kulit Kering Ketarik / Mengelupas,Undirected,4,0.25,G_POSITIF
+Luntur / Meleleh,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Kandungan Alkohol,Undirected,4,0.25,G_POSITIF
+Luntur / Meleleh,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Luntur / Meleleh,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Non-Comedogenic / Aman Pori,Tekstur Watery / Cair,Undirected,4,0.25,G_POSITIF
+Non-Comedogenic / Aman Pori,Iritasi / Kemerahan & Gatal,Undirected,15,0.066667,G_POSITIF
+Non-Comedogenic / Aman Pori,Tekstur Gel,Undirected,4,0.25,G_POSITIF
+Non-Comedogenic / Aman Pori,Kandungan Alkohol,Undirected,6,0.166667,G_POSITIF
+Non-Comedogenic / Aman Pori,Kandungan Parfum / Fragrance,Undirected,4,0.25,G_POSITIF
+Non-Comedogenic / Aman Pori,Kulit Kering Ketarik / Mengelupas,Undirected,1,1.0,G_POSITIF
+Non-Comedogenic / Aman Pori,Komedo / Pore Clogging,Undirected,4,0.25,G_POSITIF
+Non-Comedogenic / Aman Pori,Tekstur Creamy / Lotion,Undirected,1,1.0,G_POSITIF
+Non-Comedogenic / Aman Pori,Pilling / Peeling,Undirected,3,0.333333,G_POSITIF
+Non-Comedogenic / Aman Pori,Bruntusan / Fungal Acne,Undirected,2,0.5,G_POSITIF
+Non-Comedogenic / Aman Pori,Berat / Dempul,Undirected,1,1.0,G_POSITIF
+Non-Comedogenic / Aman Pori,Sticky / Lengket,Undirected,1,1.0,G_POSITIF
+Pilling / Peeling,Kemasan Cushion / Compact,Undirected,6,0.166667,G_POSITIF
+Pilling / Peeling,Kulit Kering Ketarik / Mengelupas,Undirected,4,0.25,G_POSITIF
+Pilling / Peeling,Tekstur Gel,Undirected,2,0.5,G_POSITIF
+Pilling / Peeling,Tekstur Creamy / Lotion,Undirected,7,0.142857,G_POSITIF
+Pilling / Peeling,Tekstur Watery / Cair,Undirected,6,0.166667,G_POSITIF
+Pilling / Peeling,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+Pilling / Peeling,Kandungan Parfum / Fragrance,Undirected,3,0.333333,G_POSITIF
+Pilling / Peeling,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Pilling / Peeling,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Pilling / Peeling,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Travel Friendly / Praktis,Berat / Dempul,Undirected,3,0.333333,G_POSITIF
+Travel Friendly / Praktis,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Travel Friendly / Praktis,Kemasan Pump,Undirected,3,0.333333,G_POSITIF
+Travel Friendly / Praktis,Bruntusan / Fungal Acne,Undirected,4,0.25,G_POSITIF
+Travel Friendly / Praktis,Tekstur Gel,Undirected,8,0.125,G_POSITIF
+Travel Friendly / Praktis,Tekstur Creamy / Lotion,Undirected,5,0.2,G_POSITIF
+Travel Friendly / Praktis,Kulit Kering Ketarik / Mengelupas,Undirected,3,0.333333,G_POSITIF
+Travel Friendly / Praktis,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Travel Friendly / Praktis,Kandungan Parfum / Fragrance,Undirected,4,0.25,G_POSITIF
+Travel Friendly / Praktis,Kebocoran / Kerusakan Kemasan,Undirected,3,0.333333,G_POSITIF
+Tekstur Watery / Cair,Kulit Kering Ketarik / Mengelupas,Undirected,3,0.333333,G_POSITIF
+Tekstur Watery / Cair,Tekstur Creamy / Lotion,Undirected,16,0.0625,G_POSITIF
+Tekstur Watery / Cair,Tekstur Gel,Undirected,33,0.030303,G_POSITIF
+Tekstur Watery / Cair,Berat / Dempul,Undirected,7,0.142857,G_POSITIF
+Tekstur Watery / Cair,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Tekstur Watery / Cair,Komedo / Pore Clogging,Undirected,6,0.166667,G_POSITIF
+Tekstur Watery / Cair,Sticky / Lengket,Undirected,4,0.25,G_POSITIF
+Tekstur Watery / Cair,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_POSITIF
+Tekstur Watery / Cair,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Tekstur Watery / Cair,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Iritasi / Kemerahan & Gatal,Kandungan Parfum / Fragrance,Undirected,22,0.045455,G_POSITIF
+Iritasi / Kemerahan & Gatal,Bruntusan / Fungal Acne,Undirected,8,0.125,G_POSITIF
+Iritasi / Kemerahan & Gatal,Kandungan Alkohol,Undirected,21,0.047619,G_POSITIF
+Iritasi / Kemerahan & Gatal,Kulit Kering Ketarik / Mengelupas,Undirected,21,0.047619,G_POSITIF
+Iritasi / Kemerahan & Gatal,Tekstur Creamy / Lotion,Undirected,8,0.125,G_POSITIF
+Iritasi / Kemerahan & Gatal,Berat / Dempul,Undirected,7,0.142857,G_POSITIF
+Iritasi / Kemerahan & Gatal,Komedo / Pore Clogging,Undirected,5,0.2,G_POSITIF
+Iritasi / Kemerahan & Gatal,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+Iritasi / Kemerahan & Gatal,Tekstur Gel,Undirected,5,0.2,G_POSITIF
+Iritasi / Kemerahan & Gatal,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Berat / Dempul,Tekstur Creamy / Lotion,Undirected,5,0.2,G_POSITIF
+Berat / Dempul,Tekstur Gel,Undirected,7,0.142857,G_POSITIF
+Berat / Dempul,Sticky / Lengket,Undirected,8,0.125,G_POSITIF
+Berat / Dempul,Kulit Kering Ketarik / Mengelupas,Undirected,2,0.5,G_POSITIF
+Berat / Dempul,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Berat / Dempul,Kandungan Parfum / Fragrance,Undirected,2,0.5,G_POSITIF
+Berat / Dempul,Kemasan Cushion / Compact,Undirected,4,0.25,G_POSITIF
+Kandungan Parfum / Fragrance,Kandungan Alkohol,Undirected,46,0.021739,G_POSITIF
+Kandungan Parfum / Fragrance,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Kandungan Parfum / Fragrance,Tekstur Creamy / Lotion,Undirected,2,0.5,G_POSITIF
+Kandungan Parfum / Fragrance,Sticky / Lengket,Undirected,5,0.2,G_POSITIF
+Kandungan Parfum / Fragrance,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Kandungan Parfum / Fragrance,Tekstur Gel,Undirected,2,0.5,G_POSITIF
+Kandungan Parfum / Fragrance,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Kandungan Parfum / Fragrance,Komedo / Pore Clogging,Undirected,1,1.0,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Tekstur Creamy / Lotion,Undirected,10,0.1,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Tekstur Gel,Undirected,15,0.066667,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Sticky / Lengket,Undirected,2,0.5,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Bruntusan / Fungal Acne,Undirected,3,0.333333,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Kemasan Cushion / Compact,Undirected,4,0.25,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Komedo / Pore Clogging,Undirected,2,0.5,G_POSITIF
+Kulit Kering Ketarik / Mengelupas,Cepat Habis / Boros,Undirected,1,1.0,G_POSITIF
+Cepat Habis / Boros,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Cepat Habis / Boros,Tekstur Gel,Undirected,3,0.333333,G_POSITIF
+Tekstur Gel,Tekstur Creamy / Lotion,Undirected,21,0.047619,G_POSITIF
+Tekstur Gel,Sticky / Lengket,Undirected,7,0.142857,G_POSITIF
+Tekstur Gel,Komedo / Pore Clogging,Undirected,5,0.2,G_POSITIF
+Tekstur Gel,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF
+Tekstur Gel,Kandungan Alkohol,Undirected,2,0.5,G_POSITIF
+Tekstur Gel,Kemasan Cushion / Compact,Undirected,1,1.0,G_POSITIF
+Tekstur Gel,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Tekstur Creamy / Lotion,Kandungan Alkohol,Undirected,1,1.0,G_POSITIF
+Tekstur Creamy / Lotion,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Tekstur Creamy / Lotion,Sticky / Lengket,Undirected,3,0.333333,G_POSITIF
+Tekstur Creamy / Lotion,Bruntusan / Fungal Acne,Undirected,1,1.0,G_POSITIF
+Tekstur Creamy / Lotion,Susah Diblend / Seret,Undirected,1,1.0,G_POSITIF
+Tekstur Creamy / Lotion,Komedo / Pore Clogging,Undirected,3,0.333333,G_POSITIF
+Sticky / Lengket,Komedo / Pore Clogging,Undirected,2,0.5,G_POSITIF
+Sticky / Lengket,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+Sticky / Lengket,Kemasan Cushion / Compact,Undirected,3,0.333333,G_POSITIF
+Komedo / Pore Clogging,Bruntusan / Fungal Acne,Undirected,4,0.25,G_POSITIF
+Komedo / Pore Clogging,Kemasan Cushion / Compact,Undirected,2,0.5,G_POSITIF
+Kemasan Pump,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_POSITIF
+Kemasan Cushion / Compact,Kandungan Alkohol,Undirected,3,0.333333,G_POSITIF
+Kandungan Alkohol,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_POSITIF

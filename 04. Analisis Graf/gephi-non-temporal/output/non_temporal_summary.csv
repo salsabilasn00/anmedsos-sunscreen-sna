@@ -1,0 +1,5 @@
+period,clauses_with_feature,feat_nodes,feat_edges,density,louvain_communities,louvain_modularity_Q
+G_ALL,18636,55,1198,0.8067,5,0.1066
+G_POSITIF,11922,55,1124,0.7569,4,0.1063
+G_NEGATIF,1453,52,356,0.2685,5,0.2152
+G_NETRAL,5261,55,632,0.4256,5,0.1392

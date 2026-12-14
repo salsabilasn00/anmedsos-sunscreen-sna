@@ -1,0 +1,633 @@
+Source,Target,Type,Weight,distance,period
+Jerawatan / Breakout,Melembapkan / Hydrating,Undirected,13,0.076923,G_NETRAL
+Jerawatan / Breakout,Nyaman di Kulit,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Harga Murah / Terjangkau,Undirected,3,0.333333,G_NETRAL
+Jerawatan / Breakout,SPF & PA Rating,Undirected,22,0.045455,G_NETRAL
+Jerawatan / Breakout,Sweatproof / Tahan Keringat,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Kemasan Tube / Botol,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Active Skincare Ingredients,Undirected,16,0.0625,G_NETRAL
+Jerawatan / Breakout,Berminyak / Greasy,Undirected,35,0.028571,G_NETRAL
+Jerawatan / Breakout,Bruntusan / Fungal Acne,Undirected,8,0.125,G_NETRAL
+Jerawatan / Breakout,Soothing / Calming,Undirected,6,0.166667,G_NETRAL
+Jerawatan / Breakout,Iritasi / Kemerahan & Gatal,Undirected,23,0.043478,G_NETRAL
+Jerawatan / Breakout,Kebocoran / Kerusakan Kemasan,Undirected,4,0.25,G_NETRAL
+Jerawatan / Breakout,Kulit Kering Ketarik / Mengelupas,Undirected,20,0.05,G_NETRAL
+Jerawatan / Breakout,Tipe UV Filter,Undirected,15,0.066667,G_NETRAL
+Jerawatan / Breakout,Tinted / Coverage,Undirected,20,0.05,G_NETRAL
+Jerawatan / Breakout,Higienis,Undirected,3,0.333333,G_NETRAL
+Jerawatan / Breakout,Ringan / Lightweight,Undirected,12,0.083333,G_NETRAL
+Jerawatan / Breakout,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_NETRAL
+Jerawatan / Breakout,Tekstur Gel,Undirected,7,0.142857,G_NETRAL
+Jerawatan / Breakout,Waterproof / Tahan Air,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Tekstur Serum,Undirected,6,0.166667,G_NETRAL
+Jerawatan / Breakout,Matte Finish / Oil Control,Undirected,2,0.5,G_NETRAL
+Jerawatan / Breakout,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Komedo / Pore Clogging,Undirected,9,0.111111,G_NETRAL
+Jerawatan / Breakout,Dewy / Glowing Finish,Undirected,4,0.25,G_NETRAL
+Jerawatan / Breakout,Tone-Up Effect,Undirected,9,0.111111,G_NETRAL
+Jerawatan / Breakout,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Kemasan Cushion / Compact,Undirected,3,0.333333,G_NETRAL
+Jerawatan / Breakout,Isi Hemat / Awet & Ukuran Besar,Undirected,6,0.166667,G_NETRAL
+Jerawatan / Breakout,Kusam / Oksidasi,Undirected,12,0.083333,G_NETRAL
+Jerawatan / Breakout,Sticky / Lengket,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Travel Friendly / Praktis,Undirected,5,0.2,G_NETRAL
+Jerawatan / Breakout,Kemasan Spray / Mist,Undirected,2,0.5,G_NETRAL
+Jerawatan / Breakout,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Mudah Diblend / Diratakan,Undirected,2,0.5,G_NETRAL
+Jerawatan / Breakout,Tekstur Creamy / Lotion,Undirected,5,0.2,G_NETRAL
+Jerawatan / Breakout,White Cast,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Kemasan Stick / Roll On,Undirected,1,1.0,G_NETRAL
+Jerawatan / Breakout,Tekstur Watery / Cair,Undirected,2,0.5,G_NETRAL
+Jerawatan / Breakout,No White Cast,Undirected,2,0.5,G_NETRAL
+Jerawatan / Breakout,Berat / Dempul,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Berminyak / Greasy,Undirected,10,0.1,G_NETRAL
+Kusam / Oksidasi,Dewy / Glowing Finish,Undirected,3,0.333333,G_NETRAL
+Kusam / Oksidasi,Tekstur Serum,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Tipe UV Filter,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,Tone-Up Effect,Undirected,7,0.142857,G_NETRAL
+Kusam / Oksidasi,Active Skincare Ingredients,Undirected,8,0.125,G_NETRAL
+Kusam / Oksidasi,Melembapkan / Hydrating,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Kulit Kering Ketarik / Mengelupas,Undirected,12,0.083333,G_NETRAL
+Kusam / Oksidasi,SPF & PA Rating,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,Tinted / Coverage,Undirected,8,0.125,G_NETRAL
+Kusam / Oksidasi,White Cast,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,Perih di Mata / Eye Stinging,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Travel Friendly / Praktis,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Matte Finish / Oil Control,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Ringan / Lightweight,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,No White Cast,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Efek Gerah / Sumuk,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_NETRAL
+Kusam / Oksidasi,Harga Murah / Terjangkau,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Tekstur Creamy / Lotion,Undirected,2,0.5,G_NETRAL
+Kusam / Oksidasi,Komedo / Pore Clogging,Undirected,3,0.333333,G_NETRAL
+Kusam / Oksidasi,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Kusam / Oksidasi,Waterproof / Tahan Air,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Sweatproof / Tahan Keringat,Undirected,2,0.5,G_NETRAL
+Luntur / Meleleh,Dewy / Glowing Finish,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Kulit Kering Ketarik / Mengelupas,Undirected,2,0.5,G_NETRAL
+Luntur / Meleleh,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Berminyak / Greasy,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Nyaman di Kulit,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Tipe UV Filter,Undirected,1,1.0,G_NETRAL
+Luntur / Meleleh,Waterproof / Tahan Air,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Waterproof / Tahan Air,Undirected,7,0.142857,G_NETRAL
+Sweatproof / Tahan Keringat,Tipe UV Filter,Undirected,2,0.5,G_NETRAL
+Sweatproof / Tahan Keringat,Kulit Kering Ketarik / Mengelupas,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Tidak Lengket,Undirected,2,0.5,G_NETRAL
+Sweatproof / Tahan Keringat,Perih di Mata / Eye Stinging,Undirected,4,0.25,G_NETRAL
+Sweatproof / Tahan Keringat,No White Cast,Undirected,2,0.5,G_NETRAL
+Sweatproof / Tahan Keringat,Nyaman di Kulit,Undirected,3,0.333333,G_NETRAL
+Sweatproof / Tahan Keringat,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Sweatproof / Tahan Keringat,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Kemasan Spray / Mist,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Berminyak / Greasy,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Tinted / Coverage,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,SPF & PA Rating,Undirected,5,0.2,G_NETRAL
+Sweatproof / Tahan Keringat,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Active Skincare Ingredients,Undirected,2,0.5,G_NETRAL
+Sweatproof / Tahan Keringat,Tekstur Creamy / Lotion,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Tekstur Gel,Undirected,1,1.0,G_NETRAL
+Sweatproof / Tahan Keringat,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Bruntusan / Fungal Acne,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_NETRAL
+Bruntusan / Fungal Acne,Non-Comedogenic / Aman Pori,Undirected,1,1.0,G_NETRAL
+Bruntusan / Fungal Acne,Komedo / Pore Clogging,Undirected,3,0.333333,G_NETRAL
+Bruntusan / Fungal Acne,SPF & PA Rating,Undirected,2,0.5,G_NETRAL
+Bruntusan / Fungal Acne,Berminyak / Greasy,Undirected,2,0.5,G_NETRAL
+Bruntusan / Fungal Acne,No White Cast,Undirected,1,1.0,G_NETRAL
+Bruntusan / Fungal Acne,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+Bruntusan / Fungal Acne,Tipe UV Filter,Undirected,2,0.5,G_NETRAL
+Melembapkan / Hydrating,Nyaman di Kulit,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Kemasan Spray / Mist,Undirected,12,0.083333,G_NETRAL
+Melembapkan / Hydrating,Lama Meresap,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Active Skincare Ingredients,Undirected,24,0.041667,G_NETRAL
+Melembapkan / Hydrating,Harga Murah / Terjangkau,Undirected,3,0.333333,G_NETRAL
+Melembapkan / Hydrating,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_NETRAL
+Melembapkan / Hydrating,Pilling / Peeling,Undirected,3,0.333333,G_NETRAL
+Melembapkan / Hydrating,Tekstur Creamy / Lotion,Undirected,23,0.043478,G_NETRAL
+Melembapkan / Hydrating,Tekstur Serum,Undirected,42,0.02381,G_NETRAL
+Melembapkan / Hydrating,Tone-Up Effect,Undirected,8,0.125,G_NETRAL
+Melembapkan / Hydrating,Tekstur Gel,Undirected,9,0.111111,G_NETRAL
+Melembapkan / Hydrating,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,SPF & PA Rating,Undirected,15,0.066667,G_NETRAL
+Melembapkan / Hydrating,Soothing / Calming,Undirected,7,0.142857,G_NETRAL
+Melembapkan / Hydrating,Kulit Kering Ketarik / Mengelupas,Undirected,15,0.066667,G_NETRAL
+Melembapkan / Hydrating,Ringan / Lightweight,Undirected,6,0.166667,G_NETRAL
+Melembapkan / Hydrating,Tekstur Watery / Cair,Undirected,6,0.166667,G_NETRAL
+Melembapkan / Hydrating,Tinted / Coverage,Undirected,5,0.2,G_NETRAL
+Melembapkan / Hydrating,Tipe UV Filter,Undirected,7,0.142857,G_NETRAL
+Melembapkan / Hydrating,Berminyak / Greasy,Undirected,7,0.142857,G_NETRAL
+Melembapkan / Hydrating,Dewy / Glowing Finish,Undirected,4,0.25,G_NETRAL
+Melembapkan / Hydrating,Komedo / Pore Clogging,Undirected,3,0.333333,G_NETRAL
+Melembapkan / Hydrating,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_NETRAL
+Melembapkan / Hydrating,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Melembapkan / Hydrating,No White Cast,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Travel Friendly / Praktis,Undirected,3,0.333333,G_NETRAL
+Melembapkan / Hydrating,Matte Finish / Oil Control,Undirected,4,0.25,G_NETRAL
+Melembapkan / Hydrating,Kemasan Stick / Roll On,Undirected,2,0.5,G_NETRAL
+Melembapkan / Hydrating,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Kemasan Cushion / Compact,Undirected,2,0.5,G_NETRAL
+Melembapkan / Hydrating,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,White Cast,Undirected,1,1.0,G_NETRAL
+Melembapkan / Hydrating,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Nyaman di Kulit,Kulit Kering Ketarik / Mengelupas,Undirected,4,0.25,G_NETRAL
+Nyaman di Kulit,Tone-Up Effect,Undirected,4,0.25,G_NETRAL
+Nyaman di Kulit,Reapply Friendly,Undirected,3,0.333333,G_NETRAL
+Nyaman di Kulit,No White Cast,Undirected,2,0.5,G_NETRAL
+Nyaman di Kulit,Harga Murah / Terjangkau,Undirected,3,0.333333,G_NETRAL
+Nyaman di Kulit,Berminyak / Greasy,Undirected,2,0.5,G_NETRAL
+Nyaman di Kulit,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Nyaman di Kulit,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Nyaman di Kulit,SPF & PA Rating,Undirected,1,1.0,G_NETRAL
+Nyaman di Kulit,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Nyaman di Kulit,Perih di Mata / Eye Stinging,Undirected,2,0.5,G_NETRAL
+Nyaman di Kulit,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Cepat Habis / Boros,Harga Murah / Terjangkau,Undirected,1,1.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Active Skincare Ingredients,Undirected,13,0.076923,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Dewy / Glowing Finish,Undirected,6,0.166667,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Kemasan Tube / Botol,Undirected,6,0.166667,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Iritasi / Kemerahan & Gatal,Undirected,10,0.1,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Kebocoran / Kerusakan Kemasan,Undirected,3,0.333333,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tekstur Serum,Undirected,9,0.111111,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tinted / Coverage,Undirected,10,0.1,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Under-Makeup Friendly,Undirected,2,0.5,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,SPF & PA Rating,Undirected,8,0.125,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Soothing / Calming,Undirected,1,1.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tekstur Creamy / Lotion,Undirected,13,0.076923,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tone-Up Effect,Undirected,10,0.1,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Berminyak / Greasy,Undirected,11,0.090909,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tipe UV Filter,Undirected,5,0.2,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Pilling / Peeling,Undirected,5,0.2,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tekstur Gel,Undirected,5,0.2,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Harga Murah / Terjangkau,Undirected,2,0.5,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Mudah Meresap / Cepat Meresap,Undirected,4,0.25,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Tidak Lengket,Undirected,2,0.5,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,No White Cast,Undirected,3,0.333333,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Kemasan Cushion / Compact,Undirected,2,0.5,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,White Cast,Undirected,2,0.5,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Kemasan Spray / Mist,Undirected,1,1.0,G_NETRAL
+Kulit Kering Ketarik / Mengelupas,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+SPF & PA Rating,Harga Murah / Terjangkau,Undirected,8,0.125,G_NETRAL
+SPF & PA Rating,Soothing / Calming,Undirected,26,0.038462,G_NETRAL
+SPF & PA Rating,Travel Friendly / Praktis,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Active Skincare Ingredients,Undirected,58,0.017241,G_NETRAL
+SPF & PA Rating,Matte Finish / Oil Control,Undirected,24,0.041667,G_NETRAL
+SPF & PA Rating,Ringan / Lightweight,Undirected,39,0.025641,G_NETRAL
+SPF & PA Rating,Tekstur Gel,Undirected,39,0.025641,G_NETRAL
+SPF & PA Rating,Tinted / Coverage,Undirected,34,0.029412,G_NETRAL
+SPF & PA Rating,Tipe UV Filter,Undirected,71,0.014085,G_NETRAL
+SPF & PA Rating,Berminyak / Greasy,Undirected,13,0.076923,G_NETRAL
+SPF & PA Rating,Iritasi / Kemerahan & Gatal,Undirected,18,0.055556,G_NETRAL
+SPF & PA Rating,Tone-Up Effect,Undirected,28,0.035714,G_NETRAL
+SPF & PA Rating,Tekstur Creamy / Lotion,Undirected,21,0.047619,G_NETRAL
+SPF & PA Rating,Isi Hemat / Awet & Ukuran Besar,Undirected,35,0.028571,G_NETRAL
+SPF & PA Rating,Tekstur Serum,Undirected,42,0.02381,G_NETRAL
+SPF & PA Rating,Berat / Dempul,Undirected,4,0.25,G_NETRAL
+SPF & PA Rating,White Cast,Undirected,6,0.166667,G_NETRAL
+SPF & PA Rating,Tekstur Watery / Cair,Undirected,39,0.025641,G_NETRAL
+SPF & PA Rating,No White Cast,Undirected,14,0.071429,G_NETRAL
+SPF & PA Rating,Under-Makeup Friendly,Undirected,4,0.25,G_NETRAL
+SPF & PA Rating,Kemasan Tube / Botol,Undirected,14,0.071429,G_NETRAL
+SPF & PA Rating,Sticky / Lengket,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Kemasan Cushion / Compact,Undirected,8,0.125,G_NETRAL
+SPF & PA Rating,Harga Mahal / Overpriced,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Waterproof / Tahan Air,Undirected,6,0.166667,G_NETRAL
+SPF & PA Rating,Non-Comedogenic / Aman Pori,Undirected,6,0.166667,G_NETRAL
+SPF & PA Rating,Sensasi Panas / Sunburn,Undirected,5,0.2,G_NETRAL
+SPF & PA Rating,Reapply Friendly,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+SPF & PA Rating,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Dewy / Glowing Finish,Undirected,6,0.166667,G_NETRAL
+SPF & PA Rating,Kemasan Spray / Mist,Undirected,7,0.142857,G_NETRAL
+SPF & PA Rating,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+SPF & PA Rating,Tidak Lengket,Undirected,2,0.5,G_NETRAL
+SPF & PA Rating,Mudah Meresap / Cepat Meresap,Undirected,3,0.333333,G_NETRAL
+SPF & PA Rating,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+SPF & PA Rating,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+SPF & PA Rating,Kemasan Stick / Roll On,Undirected,4,0.25,G_NETRAL
+Sensasi Panas / Sunburn,Waterproof / Tahan Air,Undirected,3,0.333333,G_NETRAL
+Sensasi Panas / Sunburn,Active Skincare Ingredients,Undirected,1,1.0,G_NETRAL
+Sensasi Panas / Sunburn,Tekstur Creamy / Lotion,Undirected,1,1.0,G_NETRAL
+Sensasi Panas / Sunburn,Kemasan Tube / Botol,Undirected,2,0.5,G_NETRAL
+Sensasi Panas / Sunburn,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Tipe UV Filter,Undirected,3,0.333333,G_NETRAL
+Waterproof / Tahan Air,Isi Hemat / Awet & Ukuran Besar,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Tone-Up Effect,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Non-Comedogenic / Aman Pori,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Tekstur Gel,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,No White Cast,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Kemasan Cushion / Compact,Undirected,2,0.5,G_NETRAL
+Waterproof / Tahan Air,Harga Mahal / Overpriced,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Harga Murah / Terjangkau,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Tinted / Coverage,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Travel Friendly / Praktis,Undirected,1,1.0,G_NETRAL
+Waterproof / Tahan Air,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Soothing / Calming,Undirected,2,0.5,G_NETRAL
+Harga Murah / Terjangkau,Harga Mahal / Overpriced,Undirected,10,0.1,G_NETRAL
+Harga Murah / Terjangkau,Isi Hemat / Awet & Ukuran Besar,Undirected,5,0.2,G_NETRAL
+Harga Murah / Terjangkau,Tipe UV Filter,Undirected,4,0.25,G_NETRAL
+Harga Murah / Terjangkau,Active Skincare Ingredients,Undirected,2,0.5,G_NETRAL
+Harga Murah / Terjangkau,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_NETRAL
+Harga Murah / Terjangkau,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Tekstur Creamy / Lotion,Undirected,5,0.2,G_NETRAL
+Harga Murah / Terjangkau,Tekstur Serum,Undirected,4,0.25,G_NETRAL
+Harga Murah / Terjangkau,Tone-Up Effect,Undirected,8,0.125,G_NETRAL
+Harga Murah / Terjangkau,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,No White Cast,Undirected,5,0.2,G_NETRAL
+Harga Murah / Terjangkau,Tinted / Coverage,Undirected,3,0.333333,G_NETRAL
+Harga Murah / Terjangkau,Kemasan Tube / Botol,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Travel Friendly / Praktis,Undirected,2,0.5,G_NETRAL
+Harga Murah / Terjangkau,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Harga Murah / Terjangkau,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+Harga Murah / Terjangkau,Berminyak / Greasy,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,White Cast,Undirected,3,0.333333,G_NETRAL
+Harga Murah / Terjangkau,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Kemasan Spray / Mist,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Dewy / Glowing Finish,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Kemasan Stick / Roll On,Undirected,1,1.0,G_NETRAL
+Harga Murah / Terjangkau,Reapply Friendly,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Lama Meresap,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Kemasan Cushion / Compact,Undirected,5,0.2,G_NETRAL
+Kemasan Spray / Mist,Kemasan Stick / Roll On,Undirected,4,0.25,G_NETRAL
+Kemasan Spray / Mist,Tekstur Creamy / Lotion,Undirected,10,0.1,G_NETRAL
+Kemasan Spray / Mist,Tekstur Gel,Undirected,8,0.125,G_NETRAL
+Kemasan Spray / Mist,Tekstur Serum,Undirected,18,0.055556,G_NETRAL
+Kemasan Spray / Mist,Tone-Up Effect,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Under-Makeup Friendly,Undirected,4,0.25,G_NETRAL
+Kemasan Spray / Mist,Dewy / Glowing Finish,Undirected,3,0.333333,G_NETRAL
+Kemasan Spray / Mist,Kemasan Tube / Botol,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Travel Friendly / Praktis,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Reapply Friendly,Undirected,6,0.166667,G_NETRAL
+Kemasan Spray / Mist,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Kemasan Spray / Mist,Active Skincare Ingredients,Undirected,3,0.333333,G_NETRAL
+Kemasan Spray / Mist,Isi Hemat / Awet & Ukuran Besar,Undirected,2,0.5,G_NETRAL
+Kemasan Spray / Mist,Perih di Mata / Eye Stinging,Undirected,2,0.5,G_NETRAL
+Kemasan Spray / Mist,Matte Finish / Oil Control,Undirected,4,0.25,G_NETRAL
+Kemasan Spray / Mist,No White Cast,Undirected,4,0.25,G_NETRAL
+Kemasan Spray / Mist,Tinted / Coverage,Undirected,5,0.2,G_NETRAL
+Kemasan Spray / Mist,Tekstur Watery / Cair,Undirected,5,0.2,G_NETRAL
+Kemasan Spray / Mist,Ringan / Lightweight,Undirected,2,0.5,G_NETRAL
+Kemasan Spray / Mist,Tipe UV Filter,Undirected,2,0.5,G_NETRAL
+Kemasan Spray / Mist,Mudah Diblend / Diratakan,Undirected,2,0.5,G_NETRAL
+Kemasan Spray / Mist,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Harga Mahal / Overpriced,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Isi Hemat / Awet & Ukuran Besar,Undirected,3,0.333333,G_NETRAL
+Tipe UV Filter,Berat / Dempul,Undirected,5,0.2,G_NETRAL
+Tipe UV Filter,Tekstur Creamy / Lotion,Undirected,15,0.066667,G_NETRAL
+Tipe UV Filter,White Cast,Undirected,10,0.1,G_NETRAL
+Tipe UV Filter,Soothing / Calming,Undirected,10,0.1,G_NETRAL
+Tipe UV Filter,Tone-Up Effect,Undirected,24,0.041667,G_NETRAL
+Tipe UV Filter,Tekstur Serum,Undirected,11,0.090909,G_NETRAL
+Tipe UV Filter,Iritasi / Kemerahan & Gatal,Undirected,17,0.058824,G_NETRAL
+Tipe UV Filter,Kemasan Tube / Botol,Undirected,5,0.2,G_NETRAL
+Tipe UV Filter,Tinted / Coverage,Undirected,31,0.032258,G_NETRAL
+Tipe UV Filter,Tekstur Gel,Undirected,12,0.083333,G_NETRAL
+Tipe UV Filter,Matte Finish / Oil Control,Undirected,11,0.090909,G_NETRAL
+Tipe UV Filter,Active Skincare Ingredients,Undirected,25,0.04,G_NETRAL
+Tipe UV Filter,Pilling / Peeling,Undirected,2,0.5,G_NETRAL
+Tipe UV Filter,Berminyak / Greasy,Undirected,12,0.083333,G_NETRAL
+Tipe UV Filter,Dewy / Glowing Finish,Undirected,6,0.166667,G_NETRAL
+Tipe UV Filter,Mudah Diblend / Diratakan,Undirected,6,0.166667,G_NETRAL
+Tipe UV Filter,Efek Gerah / Sumuk,Undirected,3,0.333333,G_NETRAL
+Tipe UV Filter,No White Cast,Undirected,3,0.333333,G_NETRAL
+Tipe UV Filter,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Tekstur Watery / Cair,Undirected,2,0.5,G_NETRAL
+Tipe UV Filter,Kemasan Stick / Roll On,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Kebocoran / Kerusakan Kemasan,Undirected,2,0.5,G_NETRAL
+Tipe UV Filter,Kandungan Alkohol,Undirected,2,0.5,G_NETRAL
+Tipe UV Filter,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Susah Diblend / Seret,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Ringan / Lightweight,Undirected,9,0.111111,G_NETRAL
+Tipe UV Filter,Travel Friendly / Praktis,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Tipe UV Filter,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_NETRAL
+Soothing / Calming,Tekstur Gel,Undirected,17,0.058824,G_NETRAL
+Soothing / Calming,Ringan / Lightweight,Undirected,4,0.25,G_NETRAL
+Soothing / Calming,Tekstur Creamy / Lotion,Undirected,4,0.25,G_NETRAL
+Soothing / Calming,Active Skincare Ingredients,Undirected,12,0.083333,G_NETRAL
+Soothing / Calming,Isi Hemat / Awet & Ukuran Besar,Undirected,4,0.25,G_NETRAL
+Soothing / Calming,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Soothing / Calming,Berminyak / Greasy,Undirected,5,0.2,G_NETRAL
+Soothing / Calming,Matte Finish / Oil Control,Undirected,7,0.142857,G_NETRAL
+Soothing / Calming,Tone-Up Effect,Undirected,5,0.2,G_NETRAL
+Soothing / Calming,Kemasan Tube / Botol,Undirected,2,0.5,G_NETRAL
+Soothing / Calming,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Soothing / Calming,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_NETRAL
+Soothing / Calming,Tekstur Serum,Undirected,9,0.111111,G_NETRAL
+Soothing / Calming,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Soothing / Calming,Kemasan Stick / Roll On,Undirected,2,0.5,G_NETRAL
+Soothing / Calming,Dewy / Glowing Finish,Undirected,1,1.0,G_NETRAL
+Soothing / Calming,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Tinted / Coverage,Undirected,4,0.25,G_NETRAL
+Travel Friendly / Praktis,Tekstur Watery / Cair,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Kemasan Stick / Roll On,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Kemasan Tube / Botol,Undirected,3,0.333333,G_NETRAL
+Travel Friendly / Praktis,Isi Hemat / Awet & Ukuran Besar,Undirected,7,0.142857,G_NETRAL
+Travel Friendly / Praktis,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Active Skincare Ingredients,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Tekstur Creamy / Lotion,Undirected,4,0.25,G_NETRAL
+Travel Friendly / Praktis,Tekstur Serum,Undirected,3,0.333333,G_NETRAL
+Travel Friendly / Praktis,Tone-Up Effect,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Travel Friendly / Praktis,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+Travel Friendly / Praktis,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Harga Mahal / Overpriced,Isi Hemat / Awet & Ukuran Besar,Undirected,1,1.0,G_NETRAL
+Harga Mahal / Overpriced,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Harga Mahal / Overpriced,Tekstur Serum,Undirected,1,1.0,G_NETRAL
+Harga Mahal / Overpriced,Tinted / Coverage,Undirected,1,1.0,G_NETRAL
+Harga Mahal / Overpriced,White Cast,Undirected,1,1.0,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Kemasan Stick / Roll On,Undirected,2,0.5,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tekstur Serum,Undirected,4,0.25,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tone-Up Effect,Undirected,4,0.25,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Komedo / Pore Clogging,Undirected,3,0.333333,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Berminyak / Greasy,Undirected,6,0.166667,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tekstur Gel,Undirected,3,0.333333,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tekstur Watery / Cair,Undirected,23,0.043478,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Active Skincare Ingredients,Undirected,7,0.142857,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tekstur Creamy / Lotion,Undirected,3,0.333333,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Isi Hemat / Awet & Ukuran Besar,Tinted / Coverage,Undirected,3,0.333333,G_NETRAL
+Kemasan Stick / Roll On,Kemasan Cushion / Compact,Undirected,3,0.333333,G_NETRAL
+Kemasan Stick / Roll On,Tekstur Creamy / Lotion,Undirected,6,0.166667,G_NETRAL
+Kemasan Stick / Roll On,Tekstur Gel,Undirected,2,0.5,G_NETRAL
+Kemasan Stick / Roll On,Tinted / Coverage,Undirected,3,0.333333,G_NETRAL
+Kemasan Stick / Roll On,Kemasan Tube / Botol,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,No White Cast,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Under-Makeup Friendly,Undirected,2,0.5,G_NETRAL
+Kemasan Stick / Roll On,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Active Skincare Ingredients,Undirected,2,0.5,G_NETRAL
+Kemasan Stick / Roll On,Non-Comedogenic / Aman Pori,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Tekstur Serum,Undirected,2,0.5,G_NETRAL
+Kemasan Stick / Roll On,Ringan / Lightweight,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Tekstur Watery / Cair,Undirected,1,1.0,G_NETRAL
+Kemasan Stick / Roll On,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Dewy / Glowing Finish,Undirected,7,0.142857,G_NETRAL
+Berminyak / Greasy,Tekstur Serum,Undirected,6,0.166667,G_NETRAL
+Berminyak / Greasy,Kemasan Tube / Botol,Undirected,2,0.5,G_NETRAL
+Berminyak / Greasy,Tekstur Gel,Undirected,7,0.142857,G_NETRAL
+Berminyak / Greasy,Active Skincare Ingredients,Undirected,6,0.166667,G_NETRAL
+Berminyak / Greasy,White Cast,Undirected,4,0.25,G_NETRAL
+Berminyak / Greasy,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Komedo / Pore Clogging,Undirected,6,0.166667,G_NETRAL
+Berminyak / Greasy,Tone-Up Effect,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_NETRAL
+Berminyak / Greasy,Efek Gerah / Sumuk,Undirected,4,0.25,G_NETRAL
+Berminyak / Greasy,No White Cast,Undirected,2,0.5,G_NETRAL
+Berminyak / Greasy,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Berminyak / Greasy,Reapply Friendly,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Tinted / Coverage,Undirected,3,0.333333,G_NETRAL
+Berminyak / Greasy,Tidak Lengket,Undirected,3,0.333333,G_NETRAL
+Berminyak / Greasy,Ringan / Lightweight,Undirected,6,0.166667,G_NETRAL
+Berminyak / Greasy,Sticky / Lengket,Undirected,2,0.5,G_NETRAL
+Berminyak / Greasy,Matte Finish / Oil Control,Undirected,5,0.2,G_NETRAL
+Berminyak / Greasy,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Kemasan Cushion / Compact,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Tekstur Watery / Cair,Undirected,8,0.125,G_NETRAL
+Berminyak / Greasy,Berat / Dempul,Undirected,2,0.5,G_NETRAL
+Berminyak / Greasy,Susah Diblend / Seret,Undirected,1,1.0,G_NETRAL
+Berminyak / Greasy,Tekstur Creamy / Lotion,Undirected,1,1.0,G_NETRAL
+Tekstur Serum,Dewy / Glowing Finish,Undirected,8,0.125,G_NETRAL
+Tekstur Serum,Active Skincare Ingredients,Undirected,86,0.011628,G_NETRAL
+Tekstur Serum,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_NETRAL
+Tekstur Serum,Pilling / Peeling,Undirected,3,0.333333,G_NETRAL
+Tekstur Serum,Tekstur Creamy / Lotion,Undirected,18,0.055556,G_NETRAL
+Tekstur Serum,Tone-Up Effect,Undirected,16,0.0625,G_NETRAL
+Tekstur Serum,Tinted / Coverage,Undirected,11,0.090909,G_NETRAL
+Tekstur Serum,Mudah Meresap / Cepat Meresap,Undirected,4,0.25,G_NETRAL
+Tekstur Serum,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+Tekstur Serum,Kemasan Tube / Botol,Undirected,6,0.166667,G_NETRAL
+Tekstur Serum,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+Tekstur Serum,Tekstur Watery / Cair,Undirected,6,0.166667,G_NETRAL
+Tekstur Serum,Ringan / Lightweight,Undirected,10,0.1,G_NETRAL
+Tekstur Serum,Tidak Lengket,Undirected,2,0.5,G_NETRAL
+Tekstur Serum,Berat / Dempul,Undirected,2,0.5,G_NETRAL
+Tekstur Serum,No White Cast,Undirected,3,0.333333,G_NETRAL
+Tekstur Serum,Tekstur Gel,Undirected,5,0.2,G_NETRAL
+Tekstur Serum,Matte Finish / Oil Control,Undirected,10,0.1,G_NETRAL
+Tekstur Serum,Iritasi / Kemerahan & Gatal,Undirected,7,0.142857,G_NETRAL
+Tekstur Serum,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Tekstur Serum,Kemasan Cushion / Compact,Undirected,3,0.333333,G_NETRAL
+Dewy / Glowing Finish,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Dewy / Glowing Finish,Matte Finish / Oil Control,Undirected,22,0.045455,G_NETRAL
+Dewy / Glowing Finish,Active Skincare Ingredients,Undirected,9,0.111111,G_NETRAL
+Dewy / Glowing Finish,Tinted / Coverage,Undirected,8,0.125,G_NETRAL
+Dewy / Glowing Finish,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Dewy / Glowing Finish,Tone-Up Effect,Undirected,7,0.142857,G_NETRAL
+Dewy / Glowing Finish,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Dewy / Glowing Finish,Tekstur Watery / Cair,Undirected,2,0.5,G_NETRAL
+Dewy / Glowing Finish,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Dewy / Glowing Finish,Tekstur Creamy / Lotion,Undirected,4,0.25,G_NETRAL
+Dewy / Glowing Finish,No White Cast,Undirected,1,1.0,G_NETRAL
+Tinted / Coverage,Tone-Up Effect,Undirected,22,0.045455,G_NETRAL
+Tinted / Coverage,Matte Finish / Oil Control,Undirected,8,0.125,G_NETRAL
+Tinted / Coverage,Kemasan Cushion / Compact,Undirected,15,0.066667,G_NETRAL
+Tinted / Coverage,Iritasi / Kemerahan & Gatal,Undirected,9,0.111111,G_NETRAL
+Tinted / Coverage,Active Skincare Ingredients,Undirected,8,0.125,G_NETRAL
+Tinted / Coverage,Pilling / Peeling,Undirected,2,0.5,G_NETRAL
+Tinted / Coverage,Non-Comedogenic / Aman Pori,Undirected,2,0.5,G_NETRAL
+Tinted / Coverage,Kemasan Tube / Botol,Undirected,9,0.111111,G_NETRAL
+Tinted / Coverage,Mudah Diblend / Diratakan,Undirected,5,0.2,G_NETRAL
+Tinted / Coverage,Tekstur Creamy / Lotion,Undirected,19,0.052632,G_NETRAL
+Tinted / Coverage,Ringan / Lightweight,Undirected,11,0.090909,G_NETRAL
+Tinted / Coverage,White Cast,Undirected,3,0.333333,G_NETRAL
+Tinted / Coverage,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+Tinted / Coverage,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Tinted / Coverage,No White Cast,Undirected,8,0.125,G_NETRAL
+Tinted / Coverage,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Tinted / Coverage,Tekstur Watery / Cair,Undirected,7,0.142857,G_NETRAL
+Tinted / Coverage,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Tinted / Coverage,Tekstur Gel,Undirected,5,0.2,G_NETRAL
+Kemasan Tube / Botol,Active Skincare Ingredients,Undirected,8,0.125,G_NETRAL
+Kemasan Tube / Botol,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Kemasan Tube / Botol,Tone-Up Effect,Undirected,8,0.125,G_NETRAL
+Kemasan Tube / Botol,Kemasan Pump,Undirected,1,1.0,G_NETRAL
+Kemasan Tube / Botol,Tekstur Creamy / Lotion,Undirected,2,0.5,G_NETRAL
+Kemasan Tube / Botol,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+Kemasan Tube / Botol,Tekstur Gel,Undirected,9,0.111111,G_NETRAL
+Kemasan Tube / Botol,Ringan / Lightweight,Undirected,2,0.5,G_NETRAL
+Kemasan Tube / Botol,Tekstur Watery / Cair,Undirected,1,1.0,G_NETRAL
+Active Skincare Ingredients,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_NETRAL
+Active Skincare Ingredients,Pilling / Peeling,Undirected,7,0.142857,G_NETRAL
+Active Skincare Ingredients,Tekstur Creamy / Lotion,Undirected,18,0.055556,G_NETRAL
+Active Skincare Ingredients,Tone-Up Effect,Undirected,12,0.083333,G_NETRAL
+Active Skincare Ingredients,Tekstur Gel,Undirected,16,0.0625,G_NETRAL
+Active Skincare Ingredients,Kebocoran / Kerusakan Kemasan,Undirected,5,0.2,G_NETRAL
+Active Skincare Ingredients,Higienis,Undirected,1,1.0,G_NETRAL
+Active Skincare Ingredients,Reapply Friendly,Undirected,1,1.0,G_NETRAL
+Active Skincare Ingredients,Matte Finish / Oil Control,Undirected,5,0.2,G_NETRAL
+Active Skincare Ingredients,Iritasi / Kemerahan & Gatal,Undirected,12,0.083333,G_NETRAL
+Active Skincare Ingredients,Tekstur Watery / Cair,Undirected,11,0.090909,G_NETRAL
+Active Skincare Ingredients,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Active Skincare Ingredients,Ringan / Lightweight,Undirected,5,0.2,G_NETRAL
+Active Skincare Ingredients,Kemasan Cushion / Compact,Undirected,3,0.333333,G_NETRAL
+Active Skincare Ingredients,No White Cast,Undirected,2,0.5,G_NETRAL
+Active Skincare Ingredients,Sticky / Lengket,Undirected,1,1.0,G_NETRAL
+Tekstur Creamy / Lotion,Kemasan Cushion / Compact,Undirected,7,0.142857,G_NETRAL
+Tekstur Creamy / Lotion,Tekstur Gel,Undirected,22,0.045455,G_NETRAL
+Tekstur Creamy / Lotion,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_NETRAL
+Tekstur Creamy / Lotion,Pilling / Peeling,Undirected,2,0.5,G_NETRAL
+Tekstur Creamy / Lotion,Tone-Up Effect,Undirected,17,0.058824,G_NETRAL
+Tekstur Creamy / Lotion,Berat / Dempul,Undirected,5,0.2,G_NETRAL
+Tekstur Creamy / Lotion,White Cast,Undirected,1,1.0,G_NETRAL
+Tekstur Creamy / Lotion,Tekstur Watery / Cair,Undirected,17,0.058824,G_NETRAL
+Tekstur Creamy / Lotion,Under-Makeup Friendly,Undirected,4,0.25,G_NETRAL
+Tekstur Creamy / Lotion,Kemasan Pump,Undirected,1,1.0,G_NETRAL
+Tekstur Creamy / Lotion,Matte Finish / Oil Control,Undirected,5,0.2,G_NETRAL
+Tekstur Creamy / Lotion,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Tekstur Creamy / Lotion,No White Cast,Undirected,4,0.25,G_NETRAL
+Tekstur Creamy / Lotion,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+Tekstur Creamy / Lotion,Ringan / Lightweight,Undirected,2,0.5,G_NETRAL
+Tekstur Creamy / Lotion,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Tekstur Creamy / Lotion,Kandungan Alkohol,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Tekstur Gel,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Tone-Up Effect,Undirected,3,0.333333,G_NETRAL
+Kemasan Cushion / Compact,Under-Makeup Friendly,Undirected,2,0.5,G_NETRAL
+Kemasan Cushion / Compact,Ringan / Lightweight,Undirected,5,0.2,G_NETRAL
+Kemasan Cushion / Compact,Tekstur Watery / Cair,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Berat / Dempul,Undirected,2,0.5,G_NETRAL
+Kemasan Cushion / Compact,Non-Comedogenic / Aman Pori,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Kemasan Cushion / Compact,No White Cast,Undirected,1,1.0,G_NETRAL
+Tekstur Gel,Tone-Up Effect,Undirected,10,0.1,G_NETRAL
+Tekstur Gel,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_NETRAL
+Tekstur Gel,Tekstur Watery / Cair,Undirected,13,0.076923,G_NETRAL
+Tekstur Gel,Pilling / Peeling,Undirected,2,0.5,G_NETRAL
+Tekstur Gel,Higienis,Undirected,1,1.0,G_NETRAL
+Tekstur Gel,Non-Comedogenic / Aman Pori,Undirected,4,0.25,G_NETRAL
+Tekstur Gel,Matte Finish / Oil Control,Undirected,11,0.090909,G_NETRAL
+Tekstur Gel,Berat / Dempul,Undirected,6,0.166667,G_NETRAL
+Tekstur Gel,No White Cast,Undirected,6,0.166667,G_NETRAL
+Tekstur Gel,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Tekstur Gel,Susah Diblend / Seret,Undirected,1,1.0,G_NETRAL
+Tekstur Gel,Ringan / Lightweight,Undirected,8,0.125,G_NETRAL
+Tekstur Gel,White Cast,Undirected,1,1.0,G_NETRAL
+Tekstur Gel,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+Tekstur Gel,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Tone-Up Effect,Non-Comedogenic / Aman Pori,Undirected,3,0.333333,G_NETRAL
+Tone-Up Effect,Pilling / Peeling,Undirected,2,0.5,G_NETRAL
+Tone-Up Effect,Under-Makeup Friendly,Undirected,3,0.333333,G_NETRAL
+Tone-Up Effect,Matte Finish / Oil Control,Undirected,6,0.166667,G_NETRAL
+Tone-Up Effect,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+Tone-Up Effect,White Cast,Undirected,12,0.083333,G_NETRAL
+Tone-Up Effect,Perih di Mata / Eye Stinging,Undirected,2,0.5,G_NETRAL
+Tone-Up Effect,No White Cast,Undirected,3,0.333333,G_NETRAL
+Tone-Up Effect,Iritasi / Kemerahan & Gatal,Undirected,5,0.2,G_NETRAL
+Tone-Up Effect,Mudah Diblend / Diratakan,Undirected,3,0.333333,G_NETRAL
+Tone-Up Effect,Ringan / Lightweight,Undirected,3,0.333333,G_NETRAL
+Tone-Up Effect,Higienis,Undirected,2,0.5,G_NETRAL
+Tone-Up Effect,Tekstur Watery / Cair,Undirected,2,0.5,G_NETRAL
+Tone-Up Effect,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Pilling / Peeling,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Matte Finish / Oil Control,Undirected,4,0.25,G_NETRAL
+Non-Comedogenic / Aman Pori,Ringan / Lightweight,Undirected,5,0.2,G_NETRAL
+Non-Comedogenic / Aman Pori,No White Cast,Undirected,3,0.333333,G_NETRAL
+Non-Comedogenic / Aman Pori,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_NETRAL
+Non-Comedogenic / Aman Pori,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Sticky / Lengket,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Tekstur Watery / Cair,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Kandungan Parfum / Fragrance,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,White Cast,Undirected,1,1.0,G_NETRAL
+Non-Comedogenic / Aman Pori,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Pilling / Peeling,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Pilling / Peeling,Under-Makeup Friendly,Undirected,2,0.5,G_NETRAL
+Pilling / Peeling,No White Cast,Undirected,1,1.0,G_NETRAL
+Pilling / Peeling,Ringan / Lightweight,Undirected,1,1.0,G_NETRAL
+Kandungan Parfum / Fragrance,Kandungan Alkohol,Undirected,3,0.333333,G_NETRAL
+Kandungan Parfum / Fragrance,Matte Finish / Oil Control,Undirected,1,1.0,G_NETRAL
+Kandungan Parfum / Fragrance,Ringan / Lightweight,Undirected,2,0.5,G_NETRAL
+Kandungan Parfum / Fragrance,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Ringan / Lightweight,Undirected,2,0.5,G_NETRAL
+Tekstur Watery / Cair,Iritasi / Kemerahan & Gatal,Undirected,2,0.5,G_NETRAL
+Tekstur Watery / Cair,Matte Finish / Oil Control,Undirected,3,0.333333,G_NETRAL
+Tekstur Watery / Cair,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Tekstur Watery / Cair,No White Cast,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Berat / Dempul,Undirected,3,0.333333,G_NETRAL
+Tekstur Watery / Cair,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+Tekstur Watery / Cair,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Matte Finish / Oil Control,Ringan / Lightweight,Undirected,9,0.111111,G_NETRAL
+Matte Finish / Oil Control,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Matte Finish / Oil Control,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Matte Finish / Oil Control,No White Cast,Undirected,10,0.1,G_NETRAL
+Matte Finish / Oil Control,Mudah Meresap / Cepat Meresap,Undirected,2,0.5,G_NETRAL
+Matte Finish / Oil Control,Under-Makeup Friendly,Undirected,1,1.0,G_NETRAL
+Matte Finish / Oil Control,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+Matte Finish / Oil Control,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Ringan / Lightweight,Tidak Lengket,Undirected,12,0.083333,G_NETRAL
+Ringan / Lightweight,No White Cast,Undirected,12,0.083333,G_NETRAL
+Ringan / Lightweight,White Cast,Undirected,4,0.25,G_NETRAL
+Ringan / Lightweight,Sticky / Lengket,Undirected,3,0.333333,G_NETRAL
+Ringan / Lightweight,Mudah Meresap / Cepat Meresap,Undirected,4,0.25,G_NETRAL
+Ringan / Lightweight,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Ringan / Lightweight,Efek Gerah / Sumuk,Undirected,1,1.0,G_NETRAL
+Ringan / Lightweight,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+Ringan / Lightweight,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+Ringan / Lightweight,Berat / Dempul,Undirected,1,1.0,G_NETRAL
+Under-Makeup Friendly,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Under-Makeup Friendly,No White Cast,Undirected,1,1.0,G_NETRAL
+White Cast,Berat / Dempul,Undirected,6,0.166667,G_NETRAL
+White Cast,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+White Cast,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+White Cast,Sticky / Lengket,Undirected,1,1.0,G_NETRAL
+White Cast,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+White Cast,Kandungan Alkohol,Undirected,1,1.0,G_NETRAL
+White Cast,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+White Cast,No White Cast,Undirected,1,1.0,G_NETRAL
+Berat / Dempul,Iritasi / Kemerahan & Gatal,Undirected,1,1.0,G_NETRAL
+Berat / Dempul,Mudah Diblend / Diratakan,Undirected,1,1.0,G_NETRAL
+Berat / Dempul,Susah Diblend / Seret,Undirected,1,1.0,G_NETRAL
+Mudah Diblend / Diratakan,No White Cast,Undirected,4,0.25,G_NETRAL
+Mudah Diblend / Diratakan,Susah Diblend / Seret,Undirected,1,1.0,G_NETRAL
+Mudah Diblend / Diratakan,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+No White Cast,Mudah Meresap / Cepat Meresap,Undirected,6,0.166667,G_NETRAL
+No White Cast,Efek Gerah / Sumuk,Undirected,4,0.25,G_NETRAL
+No White Cast,Sticky / Lengket,Undirected,2,0.5,G_NETRAL
+No White Cast,Tidak Lengket,Undirected,3,0.333333,G_NETRAL
+No White Cast,Iritasi / Kemerahan & Gatal,Undirected,3,0.333333,G_NETRAL
+Reapply Friendly,Tidak Lengket,Undirected,1,1.0,G_NETRAL
+Reapply Friendly,Komedo / Pore Clogging,Undirected,1,1.0,G_NETRAL
+Iritasi / Kemerahan & Gatal,Komedo / Pore Clogging,Undirected,2,0.5,G_NETRAL
+Iritasi / Kemerahan & Gatal,Kebocoran / Kerusakan Kemasan,Undirected,3,0.333333,G_NETRAL
+Iritasi / Kemerahan & Gatal,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Iritasi / Kemerahan & Gatal,Mudah Meresap / Cepat Meresap,Undirected,1,1.0,G_NETRAL
+Efek Gerah / Sumuk,Tidak Lengket,Undirected,2,0.5,G_NETRAL
+Mudah Meresap / Cepat Meresap,Tidak Lengket,Undirected,3,0.333333,G_NETRAL
+Mudah Meresap / Cepat Meresap,Kebocoran / Kerusakan Kemasan,Undirected,1,1.0,G_NETRAL
+Mudah Meresap / Cepat Meresap,Kandungan Alkohol,Undirected,1,1.0,G_NETRAL
+Sticky / Lengket,Perih di Mata / Eye Stinging,Undirected,1,1.0,G_NETRAL
+Kebocoran / Kerusakan Kemasan,Kemasan Pump,Undirected,1,1.0,G_NETRAL
