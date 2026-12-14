@@ -28,7 +28,7 @@ SUNSCREEN_REGEX = re.compile(
     re.IGNORECASE
 )
 
-# 1. Blacklist kata khas Malaysia (Melayu) & mata uang Ringgit (RM)
+
 MALAY_BLACKLIST_REGEX = re.compile(
     r"\b(korang|korg|awak|takde|takkan|kat\s+watsons|kat\s+guardian|kat\s+mana|macam\s+mana|"
     r"guna\s+sunscreen|berkesan|kesan\s+buruk|pelindung\s+suria|pencuci\s+muka|"
@@ -38,7 +38,7 @@ MALAY_BLACKLIST_REGEX = re.compile(
     re.IGNORECASE
 )
 
-# 2. Penanda wajib Bahasa Indonesia (agar post full Inggris/luar negeri & Melayu terfilter)
+
 INDO_MARKER_REGEX = re.compile(
     r"\b(aku|gua|gue|gw|saya|kalian|banget|bgt|bgtt|buat|udah|udh|sudah|"
     r"gak|ga|ngga|nggak|enggak|tdk|tidak|bukan|kalo|kalau|klo|pakai|pake|make|"
@@ -50,7 +50,6 @@ INDO_MARKER_REGEX = re.compile(
 
 
 def is_valid_indonesian_sunscreen_post(text: str) -> bool:
-    """Memastikan teks membahas sunscreen DAN menggunakan Bahasa Indonesia (bukan Malaysia/Inggris murni)."""
     if not isinstance(text, str) or not text.strip():
         return False
     if not SUNSCREEN_REGEX.search(text):
@@ -188,7 +187,7 @@ def scrape_thread_conversations(context: BrowserContext, post_url: str, main_pk:
     unique_tree = {}
     for item in chains:
         c_pk = item["data"]["pk"]
-        # Filter juga komentar yang berbahasa Melayu/Malaysia jika ada
+
         if MALAY_BLACKLIST_REGEX.search(item["data"]["content"]):
             continue
         if c_pk not in unique_tree:
@@ -289,7 +288,7 @@ def scrape_keyword(
         print(f"[INFO] Keyword '{keyword}' sudah mencapai batas {max_posts} post.")
         return
 
-    # Gunakan cache data_post.csv jika ada
+
     if EXISTING_POST_CSV.exists():
         df_existing = pd.read_csv(EXISTING_POST_CSV, keep_default_na=False)
         df_kw = df_existing[df_existing["keyword"].str.lower() == keyword.lower()]
@@ -335,7 +334,7 @@ def scrape_keyword(
                 print(f"[AUTO-SAVED] +{len(rows_to_save)} baris -> {raw_kw_csv.name}")
             return
 
-    # Jika belum ada di data_post.csv, cari langsung di Threads
+
     page = context.new_page()
     discovered_posts = {}
     processed_pks = set()
@@ -428,7 +427,7 @@ def run_scraper():
             channel="chrome",
             args=["--disable-blink-features=AutomationControlled", "--lang=id-ID"]
         )
-        # Set Locale, Timezone, dan Geolocation ke Jakarta, Indonesia!
+
         context = browser.new_context(
             storage_state=AUTH_STATE_FILE,
             viewport={"width": 1280, "height": 800},

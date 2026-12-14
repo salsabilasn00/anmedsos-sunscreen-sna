@@ -65,7 +65,7 @@ def export_series(
 
 
 def main() -> None:
-    # Homogeneous (feature_only)
+
     hom_sources = [
         (
             ym, s_d, e_d,
@@ -77,7 +77,7 @@ def main() -> None:
     ]
     export_series(hom_sources, FULL_NODE_ATTRS, OUT_TEMPORAL / "temporal_dynamic_feature_only.gexf")
 
-    # Heterogeneous (feature + 3 sentiment nodes)
+
     het_sources = [
         (
             ym, s_d, e_d,
@@ -89,7 +89,7 @@ def main() -> None:
     ]
     export_series(het_sources, FULL_NODE_ATTRS, OUT_TEMPORAL / "temporal_dynamic_with_3polarity.gexf")
 
-    # Homogeneous per sentimen (G+, G0, G-)
+
     for sent in POLARITIES:
         tag = sent.upper()
         s_dir = OUT_PER_SENTIMENT / tag

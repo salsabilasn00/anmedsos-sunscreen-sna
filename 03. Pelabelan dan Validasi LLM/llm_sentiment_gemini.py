@@ -1,6 +1,3 @@
-"""Batch sentiment labeling using Google Gemini API with multi-key rotation,
-checkpointing, Ground Truth evaluation, and split-part full labeling (supports large batches e.g. 300)."""
-
 import argparse
 import json
 import os
@@ -34,7 +31,6 @@ def score_to_polarity(score: int) -> str:
 
 
 def call_gemini_batch(api_keys: list[str], key_idx_ref: list[int], system_prompt: str, batch_rows: list[dict], model: str) -> dict[str, int]:
-    """Send one batch of clauses to Gemini API (rotates API key automatically on 429)."""
     use_v2_keys = '"score"' in system_prompt and '"sentiment_score"' not in system_prompt
     feat_key = "features" if use_v2_keys else "extracted_features"
     score_key = "score" if use_v2_keys else "sentiment_score"
@@ -150,7 +146,6 @@ def run_batch_inference(
     batch_size: int,
     sleep_s: float,
 ) -> pd.DataFrame:
-    """Run batched inference with automatic resume from checkpoint."""
     done_map: dict[str, int] = {}
     if os.path.exists(checkpoint_path):
         prev = pd.read_csv(checkpoint_path)
@@ -168,7 +163,7 @@ def run_batch_inference(
         preds = call_gemini_batch(api_keys, key_idx_ref, system_prompt, chunk, model=model)
         done_map.update(preds)
 
-        # Jika ada clause_id terlewat pada batch besar (misal 300), otomatis tambal sisanya!
+
         missing_chunk = [r for r in chunk if str(r["clause_id"]) not in done_map]
         if missing_chunk:
             print(f"  [Auto-Tambal] {len(missing_chunk)} clause_id terlewat di batch {b_idx + 1}, menambal...")
@@ -204,7 +199,6 @@ def run_batch_inference(
 
 
 def save_and_print_evaluation(eval_df: pd.DataFrame, prefix: str) -> None:
-    """Print & export classification_report.csv, confusion_matrix.png, and confusion_matrix.xlsx."""
     labels_5 = [-2, -1, 0, 1, 2]
     names_5 = ["Sangat Negatif (-2)", "Negatif (-1)", "Netral (0)", "Positif (+1)", "Sangat Positif (+2)"]
     acc_5 = accuracy_score(eval_df["ground_truth_score"], eval_df["llm_score"])

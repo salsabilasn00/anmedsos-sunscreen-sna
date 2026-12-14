@@ -1,5 +1,3 @@
-"""Batch sentiment labeling for Imbo's dataset using Google Gemini API & prompt_anot_llm_v2.txt."""
-
 import argparse
 import json
 import os
@@ -39,7 +37,6 @@ def call_gemini_batch(
     model: str,
     thinking_level: str = "LOW",
 ) -> dict[str, int]:
-    """Send one batch of clauses to Gemini REST API and return {clause_id: score}."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
 
     payload_items = [
@@ -131,7 +128,6 @@ def run_batch_inference(
     sleep_s: float,
     thinking_level: str = "LOW",
 ) -> pd.DataFrame:
-    """Run batched inference with automatic resume from checkpoint."""
     done_map: dict[str, int] = {}
     if os.path.exists(checkpoint_path):
         prev = pd.read_csv(checkpoint_path)
@@ -149,7 +145,7 @@ def run_batch_inference(
         preds = call_gemini_batch(api_key, system_prompt, chunk, model=model, thinking_level=thinking_level)
         done_map.update(preds)
 
-        # Retry any missing clause_ids in this chunk
+
         missing_chunk = [r for r in chunk if str(r["clause_id"]) not in done_map]
         if missing_chunk:
             print(f"  [Retry] {len(missing_chunk)} missing clause_ids in batch {b_idx + 1}, retrying...")
@@ -178,7 +174,6 @@ def run_batch_inference(
 
 
 def evaluate_against_ground_truth(eval_df: pd.DataFrame) -> None:
-    """Print 5-class and 3-polarity evaluation metrics against Ground Truth."""
     labels_5 = [-2, -1, 0, 1, 2]
     names_5 = ["Sangat Negatif (-2)", "Negatif (-1)", "Netral (0)", "Positif (+1)", "Sangat Positif (+2)"]
     print("\n=== EVALUASI GEMINI vs GROUND TRUTH: 5 KELAS (-2 s.d. +2) ===")

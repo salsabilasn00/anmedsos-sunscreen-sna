@@ -6,11 +6,6 @@ USER_DATA_DIR = Path("browser_profile")
 AUTH_STATE_FILE = Path("auth_state.json")
 
 def open_manual_login():
-    """
-    Membuka jendela browser Playwright agar pengguna dapat
-    login secara manual (bebas dari deteksi bot form-filling X).
-    Setelah login berhasil, session akan disimpan ke auth_state.json.
-    """
     print("\n=======================================================")
     print("[LOGIN MANUAL] Membuka jendela browser...")
     print("Petunjuk:")
@@ -32,12 +27,12 @@ def open_manual_login():
             ],
             "viewport": {"width": 1280, "height": 800}
         }
-        
+
         try:
-            # Coba menggunakan Google Chrome lokal jika terinstall
+
             context = p.chromium.launch_persistent_context(channel="chrome", **launch_args)
         except Exception:
-            # Fallback ke Chromium Playwright bawaan
+
             context = p.chromium.launch_persistent_context(**launch_args)
 
         page = context.pages[0] if context.pages else context.new_page()
@@ -45,11 +40,11 @@ def open_manual_login():
 
         input("\n>>> Setelah Anda BERHASIL LOGIN dan melihat halaman Beranda X, tekan [ENTER] di terminal ini... <<<\n")
 
-        # Simpan state ke auth_state.json
+
         context.storage_state(path=str(AUTH_STATE_FILE))
         print(f"\n[SUKSES] Sesi login berhasil disimpan ke {AUTH_STATE_FILE.resolve()}!")
         print("[INFO] Selanjutnya, Anda bisa langsung menjalankan 'python scraper.py' tanpa perlu login lagi.\n")
-        
+
         context.close()
 
 if __name__ == "__main__":

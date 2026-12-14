@@ -15,12 +15,10 @@ from auth import get_or_create_session, AUTH_STATE_FILE
 CONFIG_FILE = Path("config.json")
 
 def load_config() -> Dict[str, Any]:
-    """Membaca file konfigurasi dinamis."""
     with open(CONFIG_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
 def parse_metric(text: Optional[str]) -> int:
-    """Mengonversi format metrik teks seperti '1.2K', '3M', dll ke integer."""
     if not text:
         return 0
     text = text.strip().replace(",", "")
@@ -41,7 +39,6 @@ def parse_metric(text: Optional[str]) -> int:
         return 0
 
 def extract_tweet_data_from_article(article) -> Dict[str, Any]:
-    """Mengekstrak data standar, metrik, serta konteks 'Replying to' dari elemen article tweet."""
     data = {
         "username": "",
         "datetime": "",
@@ -54,7 +51,7 @@ def extract_tweet_data_from_article(article) -> Dict[str, Any]:
         "status_url": ""
     }
     try:
-        # 1. Username / handle
+
         user_elem = article.locator('[data-testid="User-Name"]').first
         if user_elem.count() > 0:
             user_text = user_elem.inner_text()
@@ -64,33 +61,32 @@ def extract_tweet_data_from_article(article) -> Dict[str, Any]:
             else:
                 data["username"] = user_text.split("\n")[0]
 
-        # 2. Datetime
+
         time_elem = article.locator("time").first
         if time_elem.count() > 0:
             data["datetime"] = time_elem.get_attribute("datetime") or ""
 
-        # 3. Konteks "Replying to" / "Membalas"
-        # Digunakan untuk membedakan komentar langsung vs balasan ke komentar
+
         replying_elem = article.locator('xpath=.//div[contains(text(), "Replying to") or contains(text(), "Membalas")]').first
         if replying_elem.count() > 0:
             rep_text = replying_elem.inner_text()
             data["replying_to"] = re.findall(r"@[\w_]+", rep_text)
         else:
-            # Cari dari anchor links yang ada di atas tweet text
+
             header_links = article.locator('a[href^="/"]').all()
             for hl in header_links:
                 href = hl.get_attribute("href") or ""
                 hl_text = hl.inner_text()
                 if hl_text.startswith("@") and href.startswith("/"):
-                    # Simpan kemungkinan reply target
+
                     pass
 
-        # 4. Content text
+
         text_elem = article.locator('[data-testid="tweetText"]').first
         if text_elem.count() > 0:
             data["content"] = text_elem.inner_text().strip()
 
-        # 5. URL
+
         links = article.locator('a[href*="/status/"]').all()
         for link in links:
             href = link.get_attribute("href")
@@ -98,7 +94,7 @@ def extract_tweet_data_from_article(article) -> Dict[str, Any]:
                 data["status_url"] = "https://x.com" + href.split("?")[0]
                 break
 
-        # 6. Metrics (Reply, Retweet, Like, Views)
+
         reply_elem = article.locator('[data-testid="reply"]').first
         if reply_elem.count() > 0:
             data["comments"] = parse_metric(reply_elem.inner_text())
@@ -139,7 +135,6 @@ def extract_tweet_data_from_article(article) -> Dict[str, Any]:
     return data
 
 def append_to_csv(rows: List[Dict[str, Any]], filepath: Path):
-    """Menyimpan data langsung secara inkremental ke file CSV (Real-Time Append)."""
     if not rows:
         return
     df = pd.DataFrame(rows)
@@ -151,10 +146,6 @@ def scrape_thread_conversations(
     post_url: str,
     main_post_user: str
 ) -> List[Dict[str, Any]]:
-    """
-    Mengekstrak seluruh percakapan thread dan mengaitkan Reply (Level 3)
-    ke Komentar yang tepat (Level 2) berdasarkan hierarki konteks balasan.
-    """
     conversations = []
     if not post_url:
         return conversations
@@ -167,11 +158,11 @@ def scrape_thread_conversations(
         stagnant_scrolls = 0
         max_stagnant_scrolls = 3
 
-        comments_list = []  # Menyimpan daftar komentar level 2
-        # Tiap item: { 'data': c_data, 'replies': [r_data, ...] }
+        comments_list = []
+
 
         while stagnant_scrolls < max_stagnant_scrolls:
-            # Periksa tombol ekspansi balasan
+
             expand_buttons = page.locator('button:has-text("Show replies"), button:has-text("Show more replies"), button:has-text("Balasan")').all()
             for btn in expand_buttons:
                 try:
@@ -184,7 +175,7 @@ def scrape_thread_conversations(
             articles = page.locator('article[data-testid="tweet"]').all()
             new_item_found = False
 
-            # Artikel index 0 adalah tweet utama
+
             thread_articles = articles[1:] if len(articles) > 1 else []
 
             for art in thread_articles:
@@ -202,26 +193,24 @@ def scrape_thread_conversations(
 
                 reply_targets = t_data.get("replying_to", [])
 
-                # Logika Penentuan Level:
-                # Kasus 1: Jika tweet ini membalas user dari komentar sebelumnya (bukan hanya membalas main OP),
-                # atau jika di atasnya ada komentar yang menunggu balasan, masukkan sebagai Level 3 Reply!
+
                 is_sub_reply = False
                 if comments_list:
                     last_comment = comments_list[-1]
                     last_comment_user = last_comment["data"]["username"]
 
-                    # Jika membalas username komentar sebelumnya:
+
                     if last_comment_user in reply_targets:
                         is_sub_reply = True
-                    # Atau jika OP utama (@dehaagusti) membalas tepat setelah sebuah komentar dari audiens:
+
                     elif t_data["username"] == main_post_user and last_comment_user != main_post_user:
                         is_sub_reply = True
 
                 if is_sub_reply and comments_list:
-                    # Masukkan sebagai Level 3 (Reply ke komentar sebelumnya)
+
                     comments_list[-1]["replies"].append(t_data)
                 else:
-                    # Masukkan sebagai Level 2 (Komentar baru ke postingan utama)
+
                     comments_list.append({
                         "data": t_data,
                         "replies": []
@@ -251,7 +240,6 @@ def scrape_keyword(
     use_exact_match: bool = False,
     search_mode: str = "top"
 ) -> int:
-    """Mengekstrak tweet dan menyusun hierarki Post -> Comment -> Reply dengan presisi."""
     page = context.new_page()
     total_rows_keyword = 0
 
@@ -261,12 +249,12 @@ def scrape_keyword(
         query += f" lang:{lang.strip()}"
 
     encoded_query = urllib.parse.quote(query)
-    
-    # Mode Pencarian: 'top' (paling relevan & engagement tinggi) vs 'live' (terbaru kronologis)
+
+
     if search_mode.lower() in ["live", "latest"]:
         search_url = f"https://x.com/search?q={encoded_query}&f=live"
     else:
-        # Default: Tab TOP (rekomendasi, review viral, diskusi otentik)
+
         search_url = f"https://x.com/search?q={encoded_query}"
 
     print(f"\n=======================================================")
@@ -300,7 +288,7 @@ def scrape_keyword(
                 print(f"\n[POST #{len(processed_urls)}] @{post_data['username']} | Views: {post_data['views']} | Likes: {post_data['likes']}")
                 print(f"Content: {post_data['content'][:70]}...")
 
-                # Buka halaman tweet detail di tab terpisah untuk mengambil percakapan berjenjang
+
                 detail_page = context.new_page()
                 comments_tree = scrape_thread_conversations(
                     page=detail_page,
@@ -309,7 +297,7 @@ def scrape_keyword(
                 )
                 detail_page.close()
 
-                # Susun rows untuk post ini sesuai relasi Post -> Comment -> Reply
+
                 current_post_rows = []
 
                 if not comments_tree:
@@ -379,7 +367,7 @@ def scrape_keyword(
                                     "content_reply": r_data["content"]
                                 })
 
-                # Simpan real-time ke file CSV
+
                 append_to_csv(current_post_rows, output_csv)
                 total_rows_keyword += len(current_post_rows)
                 print(f"[AUTO-SAVED] Berhasil menyimpan {len(current_post_rows)} baris terstruktur ke {output_csv.name}")
@@ -402,7 +390,6 @@ def scrape_keyword(
     return total_rows_keyword
 
 def run_scraper():
-    """Fungsi utama menjalankan scraping dengan struktur hierarki akurat."""
     config = load_config()
     keywords = config.get("keywords", [])
     start_date = config.get("start_date", "2024-04-01")
@@ -411,7 +398,7 @@ def run_scraper():
     use_exact_match = config.get("use_exact_match", False)
     search_mode = config.get("search_mode", "top")
     headless = config.get("headless", False)
-    
+
     output_dir = Path(config.get("output_dir", "data"))
     output_dir.mkdir(parents=True, exist_ok=True)
     output_csv = output_dir / config.get("output_csv", "sunscreen_reviews_raw.csv")

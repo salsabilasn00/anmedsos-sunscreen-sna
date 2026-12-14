@@ -49,7 +49,6 @@ def parse_post_object(post_obj: dict):
 
 
 def extract_all_posts_from_json(obj, bucket: list):
-    """Mengekstrak semua objek post/comment dari JSON di halaman detail."""
     if isinstance(obj, dict):
         if "thread_items" in obj and isinstance(obj["thread_items"], list):
             chain = []
@@ -72,7 +71,6 @@ def extract_all_posts_from_json(obj, bucket: list):
 
 
 def extract_comments_from_dom(page, main_username: str, main_content: str):
-    """Fallback membaca komentar langsung dari elemen HTML yang tampil di layar."""
     dom_comments = []
     time_els = page.locator("time[datetime]").all()
     for t_el in time_els:
@@ -93,7 +91,7 @@ def extract_comments_from_dom(page, main_username: str, main_content: str):
                 continue
 
             uname = lines[0].lstrip("@")
-            # Buang baris username, indikator waktu pendek, dan angka metrik di akhir
+
             body_lines = []
             for l in lines[1:]:
                 if re.match(r"^(\d+[smhdw]|\d+\s*(jam|mnt|dtk|hari|minggu)|\d+[KkMm]?)$", l, re.IGNORECASE):
@@ -136,14 +134,14 @@ def fetch_comments_for_post(page, post_url: str, main_user: str, main_content: s
         page.goto(post_url, timeout=45000, wait_until="domcontentloaded")
         time.sleep(3.5)
 
-        # Baca semua tag <script type="application/json"> menggunakan all_text_contents()
+
         for s in page.locator('script[type="application/json"]').all_text_contents():
             try:
                 extract_all_posts_from_json(json.loads(s), raw_chains)
             except Exception:
                 pass
 
-        # Scroll halaman tengah menggunakan JavaScript window.scrollBy
+
         for _ in range(4):
             page.evaluate("window.scrollBy(0, 1800)")
             time.sleep(1.8)
@@ -157,7 +155,7 @@ def fetch_comments_for_post(page, post_url: str, main_user: str, main_content: s
     finally:
         page.remove_listener("response", on_resp)
 
-    # Susun menjadi daftar komentar & sub-reply (buang post utamanya sendiri)
+
     structured = {}
     for chain in raw_chains:
         filtered = [p for p in chain if p["content"][:50] != main_content[:50]]
@@ -173,7 +171,6 @@ def fetch_comments_for_post(page, post_url: str, main_user: str, main_content: s
 
 
 def find_post_urls_map(context, keyword: str, target_contents: set) -> dict:
-    """Mencari URL untuk post yang ada di CSV atau ambil dari data_post.csv."""
     url_map = {}
     if Path("data_post.csv").exists():
         df_dp = pd.read_csv("data_post.csv", keep_default_na=False)
@@ -213,7 +210,7 @@ def run_fill_comments():
             df_raw = pd.read_csv(raw_kw_path, keep_default_na=False)
             df_unique_posts = df_raw.drop_duplicates(subset=["username_post", "content_post"]).copy()
 
-            # Hanya buka post yang comments_post > 0
+
             posts_with_comm = df_unique_posts[
                 pd.to_numeric(df_unique_posts["comments_post"], errors="coerce").fillna(0) > 0
             ]
@@ -223,7 +220,7 @@ def run_fill_comments():
 
             url_map = find_post_urls_map(context, kw, set(posts_with_comm["content_post"]))
 
-            # Jika keyword ke-2 belum ada post_url-nya di data_post.csv, cari cepat via search
+
             missing_urls = [
                 r for _, r in posts_with_comm.iterrows()
                 if r["content_post"] not in url_map
@@ -265,7 +262,7 @@ def run_fill_comments():
                         break
                 page.remove_listener("response", on_s)
 
-            # Bangun ulang baris raw dengan komentar lengkap
+
             new_raw_rows = []
             comm_idx = 0
             for _, post_row in df_unique_posts.iterrows():
@@ -319,7 +316,7 @@ def run_fill_comments():
                                 })
                                 new_raw_rows.append(r_copy)
 
-            # Simpan kembali ke sunscreen_reviews_raw_<slug>.csv & jalankan split_data
+
             pd.DataFrame(new_raw_rows).to_csv(raw_kw_path, index=False, encoding="utf-8-sig")
             split_raw_data(input_csv=str(raw_kw_path), output_dir=str(DATA_DIR))
 
